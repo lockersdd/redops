@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T22:32:33.829365+00:00",
-  "sources_ok": 14,
+  "generated_at": "2026-11-29T03:33:42.506732+00:00",
+  "sources_ok": 15,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -90,7 +89,7 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 180,
+  "total": 190,
   "articles": [
     {
       "id": "TheHa-48051ec0c682",
@@ -312,18 +311,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-136716",
+          "t": "CVE-2026-132165",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-132165",
+          "t": "CVE-2026-136716",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-136716",
-          "CVE-2026-132165"
+          "CVE-2026-132165",
+          "CVE-2026-136716"
         ],
         "ips": [],
         "hashes": []
@@ -388,18 +387,18 @@
       "sev": "critical",
       "tags": [
         {
-          "t": "CVE-2026-120705",
+          "t": "CVE-2026-129243",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-129243",
+          "t": "CVE-2026-120705",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-120705",
-          "CVE-2026-129243"
+          "CVE-2026-129243",
+          "CVE-2026-120705"
         ],
         "ips": [],
         "hashes": []
@@ -987,6 +986,196 @@
       "desc": "A Telegram network that mixes ordinary-looking job ads with overt intelligence recruitment and paid-crime offers. They tracked 88 accounts that published 3,089 recruitment posts between August 2024 and October 2026. The posts appeared in communities across Israel, the Gulf states, the UK and the US. Group-IB found the activity using its Threat Intelligence platform, which [&#8230;]\nThe post Fake T",
       "pubDate": "Fri, 27 Nov 2026 09:36:02 +0000",
       "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-1d0f9c62b936",
+      "title": "What Happens When You Mine Crypto in a Game Instead of Real Life?",
+      "link": "https://hackread.com/what-happens-when-you-mine-crypto-in-game/",
+      "desc": "Learn how crypto mining games work, how they differ from real cryptocurrency mining, and what to know about rewards, withdrawals, costs and risks.",
+      "pubDate": "Fri, 27 Nov 2026 11:01:03 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-3b5e181a7d6e",
+      "title": "Fake Car Diagnostic Tools on GitHub Target Repair Shops with Malware",
+      "link": "https://hackread.com/fake-car-diagnostic-tools-github-repair-shops-malware/",
+      "desc": "16 fake GitHub repositories were found using real automotive code and AI-written READMEs to lure technicians into installing malware that could steal automaker logins.",
+      "pubDate": "Fri, 27 Nov 2026 10:07:13 +0000",
+      "source": "HackRead",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-0eb1971d4391",
+      "title": "CS2 Scams in 2026: What Players Should Watch Out For",
+      "link": "https://hackread.com/cs2-scams-2026-what-players-should-watch-out-for/",
+      "desc": "Avoid CS2 scams in 2026, from fake Steam logins and trades to trade reversal tricks. Learn how to protect your Steam account and keep your skins safe.",
+      "pubDate": "Thu, 26 Nov 2026 20:48:54 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-6f3c64c1ccd3",
+      "title": "Facebook Ads for Fake Wallpapers Spread SYS010 Malware on Windows",
+      "link": "https://hackread.com/facebook-ads-fake-wallpapers-sys010-malware-windows/",
+      "desc": "Fake animated wallpaper ads on Facebook are being used to spread malware that targets Meta business accounts, steals&#8230;",
+      "pubDate": "Thu, 26 Nov 2026 17:09:09 +0000",
+      "source": "HackRead",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-f35b5aca3d3f",
+      "title": "905,672 Characters Under Black Rectangles: Why a Qualified Signature Can’t Vouch for a GDPR Export",
+      "link": "https://hackread.com/905672-characters-qualified-signature-gdpr-export/",
+      "desc": "A signed GDPR export left 905,672 characters readable beneath black boxes, showing why a valid PDF signature cannot verify redactions or completeness.",
+      "pubDate": "Thu, 26 Nov 2026 10:46:47 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-dc8cc9197052",
+      "title": "Hackers used Hugging Face’s AI site builder to create fake Microsoft login pages",
+      "link": "https://hackread.com/hackers-hugging-face-ai-site-builder-fake-microsoft-login-pages/",
+      "desc": "Researchers found 42 phishing pages on Hugging Face Spaces, 29 built via its DeepSite AI app. The pages impersonated Microsoft, PayPal and 26 other brands.",
+      "pubDate": "Thu, 26 Nov 2026 09:28:59 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-b33493785f1c",
+      "title": "1Password Says Hacker Copied Customer Account Data, Vaults Unaffected",
+      "link": "https://hackread.com/1password-attacker-copied-customer-account-data-vaults/",
+      "desc": "1Password says an attacker copied names, emails and some recovery tokens after accessing a staff GitHub account. Customer vaults were left unaffected.",
+      "pubDate": "Wed, 25 Nov 2026 21:19:49 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-d70903c32d39",
+      "title": "AI Can Write Code. Engineers Still Have to Decide What Ships",
+      "link": "https://hackread.com/ai-writes-code-engineers-decide-what-ships/",
+      "desc": "Senior roles drove most of the rebound in software job postings. See why employers value engineers who can review, test, and verify AI-generated code.",
+      "pubDate": "Wed, 25 Nov 2026 18:35:56 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-35ff104b5470",
+      "title": "FBI Helps Free Over 2,200 Trafficking Victims in Global Scam Crackdown",
+      "link": "https://hackread.com/fbi-helps-free-trafficking-victims-global-scam-crackdown/",
+      "desc": "US prosecutors took action against over 800 defendants in more than 400 fraud cases. The FBI reported restraining nearly $17 billion in illicit funds.",
+      "pubDate": "Wed, 25 Nov 2026 17:22:40 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-dee0a0dd7ddf",
+      "title": "Open database exposed 2 billion credential records, including session tokens",
+      "link": "https://hackread.com/database-exposed-credential-records-session-tokens/",
+      "desc": "Cybersecurity researcher Jeremiah Fowler found an open database with roughly 2 billion records, including passwords, browser cookies and session tokens. Access was restricted.",
+      "pubDate": "Wed, 25 Nov 2026 10:44:20 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
@@ -2266,18 +2455,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109618",
-          "CVE-2026-109619"
+          "CVE-2026-109619",
+          "CVE-2026-109618"
         ],
         "ips": [],
         "hashes": []
@@ -3266,18 +3455,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109618",
-          "CVE-2026-109619"
+          "CVE-2026-109619",
+          "CVE-2026-109618"
         ],
         "ips": [],
         "hashes": []
