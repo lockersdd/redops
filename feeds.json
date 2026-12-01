@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T13:06:52.311490+00:00",
-  "sources_ok": 15,
+  "generated_at": "2026-12-01T04:04:20.356421+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -48,8 +48,9 @@
       "articles": 15
     },
     "SANS ISC": {
-      "ok": true,
-      "articles": 10
+      "ok": false,
+      "articles": 0,
+      "error": "Invalid feed: <unknown>:2:0: syntax error"
     },
     "Schneier": {
       "ok": true,
@@ -89,8 +90,122 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 190,
+  "total": 180,
   "articles": [
+    {
+      "id": "TheHa-14f4d587a9f8",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "desc": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.\n\nThe two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+      "pubDate": "Tue, 01 Dec 2026 07:59:47 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-e1fd1288a110",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "desc": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.\n\nThe demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model.\n\nThe Web3 security services provider",
+      "pubDate": "Mon, 30 Nov 2026 23:23:41 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-3c10e994bbb9",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "desc": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.\n\nA typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+      "pubDate": "Mon, 30 Nov 2026 22:08:52 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-12a689d4cecb",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "desc": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.\n\nThe company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys.\n\nAnyone who keeps an AWS key in",
+      "pubDate": "Mon, 30 Nov 2026 21:32:56 +0530",
+      "source": "The Hacker News",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-bf860c496ddb",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "desc": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems.\n\nSome of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
+      "pubDate": "Mon, 30 Nov 2026 20:46:38 +0530",
+      "source": "The Hacker News",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-1e35d45883ba",
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "desc": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.\n\nThe maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16.\n\nThe flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
+      "pubDate": "Mon, 30 Nov 2026 17:53:02 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-c1ee485a8c78",
       "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
@@ -258,120 +373,6 @@
       "pubDate": "Fri, 27 Nov 2026 14:59:30 +0530",
       "source": "The Hacker News",
       "cat": "malware",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-99b1e69fbfaa",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "desc": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.\n\nThree of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-      "pubDate": "Fri, 27 Nov 2026 11:34:20 +0530",
-      "source": "The Hacker News",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-989e8ab82f16",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "desc": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT.\n\n\"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-      "pubDate": "Fri, 27 Nov 2026 11:18:20 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-2ff53705a203",
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "desc": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much.\n\nThen there’s the question of who gets to use what. Stolen logins are opening",
-      "pubDate": "Fri, 27 Nov 2026 01:09:57 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-919a0233eb0b",
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "desc": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025.\n\n\"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
-      "pubDate": "Thu, 26 Nov 2026 20:43:41 +0530",
-      "source": "The Hacker News",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-5c3764edeff4",
-      "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-      "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-      "desc": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about.\n\nAt Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user.\n\nHow an",
-      "pubDate": "Thu, 26 Nov 2026 16:27:55 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-654b8262d3be",
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "desc": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed.\n\n\"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
-      "pubDate": "Thu, 26 Nov 2026 16:27:25 +0530",
-      "source": "The Hacker News",
-      "cat": "breaches",
       "sev": "critical",
       "tags": [],
       "iocs": {
@@ -574,6 +575,63 @@
       "ts": 0
     },
     {
+      "id": "Securi-e77a571f183d",
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "desc": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it.\nThe post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek.",
+      "pubDate": "Mon, 30 Nov 2026 18:55:41 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-91a6d99944d4",
+      "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+      "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+      "desc": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.\nThe post &#8216;4HTTP2SHELL&#8217; Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+      "pubDate": "Mon, 30 Nov 2026 18:38:45 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-8cc0c47595ec",
+      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "desc": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases.\nThe post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek.",
+      "pubDate": "Mon, 30 Nov 2026 18:27:07 +0000",
+      "source": "SecurityWeek",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Securi-9a8a11c520e6",
       "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
       "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
@@ -707,12 +765,12 @@
       "ts": 0
     },
     {
-      "id": "Securi-f147f27abcd0",
-      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-      "desc": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code.\nThe post SAP Confirms Cyberattack, Source Code Reportedly Compromised   appeared first on SecurityWeek.",
-      "pubDate": "Fri, 27 Nov 2026 07:36:14 +0000",
-      "source": "SecurityWeek",
+      "id": "GBHack-cef0b384faf4",
+      "title": "Hackers Offer Bundles of Alleged WordPress Plugin Zero-Days on Underground Markets",
+      "link": "https://gbhackers.com/wordpress-zero-days/",
+      "desc": "WordPress appeared in 15% of the zero-day ads recorded between January and October 2026. Only Microsoft ranked higher, with 32% of listings. Nearly all of the WordPress ads targeted third-party plugins, and only one targeted the core platform. Sellers bundled exploits in volume: one ad offered five vulnerabilities in the LiteSpeed Cache plugin, and another [&#8230;]\nThe post Hackers Offer Bundles ",
+      "pubDate": "Mon, 30 Nov 2026 12:01:27 +0000",
+      "source": "GBHackers",
       "cat": "threats",
       "sev": "critical",
       "tags": [],
@@ -726,43 +784,17 @@
       "ts": 0
     },
     {
-      "id": "Securi-2ff1e4e20ae7",
-      "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-      "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-      "desc": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information.\nThe post FIFA Says It Has Been Victim of a Cyberattack Accessing &#8216;Personal and Business Information&#8217; appeared first on SecurityWeek.",
-      "pubDate": "Thu, 26 Nov 2026 17:06:55 +0000",
-      "source": "SecurityWeek",
+      "id": "GBHack-976e9e2fda4d",
+      "title": "GrapheneOS Delays Google Pixel 11 Support Over Missing Hardware Security Protection",
+      "link": "https://gbhackers.com/grapheneos-delays-google-pixel-11-support/",
+      "desc": "GrapheneOS has put Google Pixel 11 support on the back burner, saying the phone launched without support for Arm’s Memory Tagging Extension. The security-focused Android project also raised a separate concern about how Google signs the operating system for verified boot. In its public update, GrapheneOS said it had not decided how to handle the [&#8230;]\nThe post GrapheneOS Delays Google Pixel 11 ",
+      "pubDate": "Mon, 30 Nov 2026 11:30:59 +0000",
+      "source": "GBHackers",
       "cat": "threats",
-      "sev": "high",
+      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-888ae77cd3c3",
-      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-      "desc": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root.\nThe post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek.",
-      "pubDate": "Thu, 26 Nov 2026 13:04:06 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-103406",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-103406"
-        ],
         "ips": [],
         "hashes": []
       },
@@ -811,7 +843,7 @@
     {
       "id": "GBHack-b5a44debcb9d",
       "title": "Jagex Security Breach Exposes RuneScape Player Accounts to Credential Theft Risks",
-      "link": "https://gbhackers.com/jagex-security-breach-exposes-runescape-player-accounts-to-credential-theft-risks/",
+      "link": "https://gbhackers.com/jagex-security-breach/",
       "desc": "Jagex disclosed unauthorized access to some of its systems on November 28, 2026, warning that attackers may have accessed RuneScape players’ email addresses, password hashes, and authenticator token information. The company said it contained the intrusion, temporarily took login servers offline, and reset all authentication tokens before restoring access to the game. Its official incident [&#8230;",
       "pubDate": "Mon, 30 Nov 2026 09:18:45 +0000",
       "source": "GBHackers",
@@ -937,13 +969,51 @@
       "ts": 0
     },
     {
-      "id": "GBHack-872af18343c4",
-      "title": "Azalea Agent Malware Targets Ukrainian Government Through Fake Military Funding Emails",
-      "link": "https://gbhackers.com/azalea-agent-malware/",
-      "desc": "A spear-phishing campaign against Ukrainian government bodies. It uses a fake military funding letter to deliver Azalea Agent 1.21.3, a .NET remote access trojan sold as malware-as-a-service. The email was sent from an account on the government domain sm.gov.ua to recipients on dn.gov.ua, the Donetsk regional government domain. It was framed as a forwarded message [&#8230;]\nThe post Azalea Agent M",
-      "pubDate": "Mon, 30 Nov 2026 05:23:13 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
+      "id": "HackRe-d38b69d03aa2",
+      "title": "SAP Investigates Security Incident After Reports of GitHub Code Tampering",
+      "link": "https://hackread.com/sap-security-incident-github-code-tampering/",
+      "desc": "SAP investigates reports of source code tampering on GitHub and says it has found no evidence that hackers accessed any of its customer business data.",
+      "pubDate": "Tue, 01 Dec 2026 00:03:17 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-ebe50b0aaf16",
+      "title": "How to Test AI Agents Before and After Deployment",
+      "link": "https://hackread.com/how-to-test-ai-agents-befor-after-deployment/",
+      "desc": "Learn how to test AI agents before and after deployment, check access controls and turn production failures into tests you can run before each update.",
+      "pubDate": "Mon, 30 Nov 2026 22:54:50 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-7edbbe2382c2",
+      "title": "React2Keys Campaign Steals Over 50,000 Credentials Using React2Shell Flaw",
+      "link": "https://hackread.com/react2keys-steals-50000-credentials-react2shell-flaw/",
+      "desc": "CloudSEK says React2Keys campaign exploited React2Shell to steal over 50,000 credentials, including cloud and AI keys, from more than 19,000 victims.",
+      "pubDate": "Mon, 30 Nov 2026 20:50:10 +0000",
+      "source": "HackRead",
+      "cat": "threats",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -956,13 +1026,13 @@
       "ts": 0
     },
     {
-      "id": "GBHack-9f0da161bcd4",
-      "title": "New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records",
-      "link": "https://gbhackers.com/new-balance-japan-data-breach/",
-      "desc": "New Balance Japan disclosed on November 26, 2026, that up to 3.74 million customer records from its official online store may have been exposed after an unauthorized party accessed KARTE, a customer analytics and marketing platform operated by Plaid Inc. The company’s breach notice said Plaid reported the intrusion and that a subsequent investigation found [&#8230;]\nThe post New Balance Japan Data",
-      "pubDate": "Mon, 30 Nov 2026 05:14:52 +0000",
-      "source": "GBHackers",
-      "cat": "breaches",
+      "id": "HackRe-005af4fdabc5",
+      "title": "TrojanPony Campaign Uses Notepad++ Updater to Spread MopsStealer",
+      "link": "https://hackread.com/trojanpony-notepad-updater-mopsstealer/",
+      "desc": "AIR Research Lab found 487 public GitHub repositories carrying the campaign's malicious code, which uses a signed Notepad++ updater to install MopsStealer and steal developer credentials.",
+      "pubDate": "Mon, 30 Nov 2026 15:17:17 +0000",
+      "source": "HackRead",
+      "cat": "malware",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -1075,82 +1145,6 @@
       "link": "https://hackread.com/905672-characters-qualified-signature-gdpr-export/",
       "desc": "A signed GDPR export left 905,672 characters readable beneath black boxes, showing why a valid PDF signature cannot verify redactions or completeness.",
       "pubDate": "Thu, 26 Nov 2026 10:46:47 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-dc8cc9197052",
-      "title": "Hackers used Hugging Face’s AI site builder to create fake Microsoft login pages",
-      "link": "https://hackread.com/hackers-hugging-face-ai-site-builder-fake-microsoft-login-pages/",
-      "desc": "Researchers found 42 phishing pages on Hugging Face Spaces, 29 built via its DeepSite AI app. The pages impersonated Microsoft, PayPal and 26 other brands.",
-      "pubDate": "Thu, 26 Nov 2026 09:28:59 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-b33493785f1c",
-      "title": "1Password Says Hacker Copied Customer Account Data, Vaults Unaffected",
-      "link": "https://hackread.com/1password-attacker-copied-customer-account-data-vaults/",
-      "desc": "1Password says an attacker copied names, emails and some recovery tokens after accessing a staff GitHub account. Customer vaults were left unaffected.",
-      "pubDate": "Wed, 25 Nov 2026 21:19:49 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-d70903c32d39",
-      "title": "AI Can Write Code. Engineers Still Have to Decide What Ships",
-      "link": "https://hackread.com/ai-writes-code-engineers-decide-what-ships/",
-      "desc": "Senior roles drove most of the rebound in software job postings. See why employers value engineers who can review, test, and verify AI-generated code.",
-      "pubDate": "Wed, 25 Nov 2026 18:35:56 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-35ff104b5470",
-      "title": "FBI Helps Free Over 2,200 Trafficking Victims in Global Scam Crackdown",
-      "link": "https://hackread.com/fbi-helps-free-trafficking-victims-global-scam-crackdown/",
-      "desc": "US prosecutors took action against over 800 defendants in more than 400 fraud cases. The FBI reported restraining nearly $17 billion in illicit funds.",
-      "pubDate": "Wed, 25 Nov 2026 17:22:40 +0000",
       "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
@@ -2813,184 +2807,13 @@
       "ts": 0
     },
     {
-      "id": "SANSI-e5483b3c0bd0",
-      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-      "link": "https://isc.sans.edu/diary/rss/33558",
-      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "pubDate": "Mon, 30 Nov 2026 02:00:03 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-3d572103910a",
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "link": "https://isc.sans.edu/diary/rss/33556",
-      "desc": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit more than simply obfuscate code: obfuscator&#x5b;.&#x5d;tools.&#xd;",
-      "pubDate": "Sun, 29 Nov 2026 21:02:10 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-0572cfb26450",
-      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
-      "link": "https://isc.sans.edu/diary/rss/33544",
-      "desc": "The \"SANS 2026 Holiday Hack Challenge&#xe2;&#x201e;&#xa2;: The Pyramid on the Ice\" is now open and can be found here.&#xd;",
-      "pubDate": "Sun, 29 Nov 2026 09:24:12 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-701717cfc799",
-      "title": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
-      "link": "https://isc.sans.edu/diary/rss/33542",
-      "desc": "YARA-X&&#x23;x26;&#x23;39&&#x23;x26;&#x23;x3b;s 1.24.0 release brings 8 improvements and 15 bugfixes.&#xd;",
-      "pubDate": "Sun, 29 Nov 2026 09:23:32 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-2ba34d8fde59",
-      "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
-      "link": "https://isc.sans.edu/diary/rss/33540",
-      "desc": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.&#xd;",
-      "pubDate": "Sun, 29 Nov 2026 09:21:14 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-9e6560594f22",
-      "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
-      "link": "https://isc.sans.edu/diary/rss/33554",
-      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "pubDate": "Wed, 25 Nov 2026 02:00:03 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-7c7e6c1df597",
-      "title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "link": "https://isc.sans.edu/diary/rss/33550",
-      "desc": "This subnet is assigned to a web hosting and virtual private server (VPS) provider BANATSYNC SRL with AS198364, located in Timisoara, Romania. This graph shows the DShield sensor activity over the past 90 days for this subnet and it is still ongoing as of this writing.&#xd;",
-      "pubDate": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-a2abdcb76963",
-      "title": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
-      "link": "https://isc.sans.edu/diary/rss/33552",
-      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "pubDate": "Tue, 24 Nov 2026 02:00:04 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-9e6c2aa2c626",
-      "title": "ISC Stormcast For Monday, November 23rd, 2026 https://isc.sans.edu/podcastdetail/10190, (Mon, Nov 23rd)",
-      "link": "https://isc.sans.edu/diary/rss/33548",
-      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "pubDate": "Mon, 23 Nov 2026 02:00:04 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-9d576cd6adb8",
-      "title": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
-      "link": "https://isc.sans.edu/diary/rss/33530",
-      "desc": "BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023.&#xd;",
-      "pubDate": "Sun, 22 Nov 2026 18:40:18 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
+      "id": "Schnei-08c96eee946f",
+      "title": "Will AI Break Cryptography This Week?",
+      "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "desc": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models.\nMeanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography.\nI have no inside knowledg",
+      "pubDate": "2026-11-30T17:45:16Z",
+      "source": "Schneier",
+      "cat": "tools",
       "sev": "medium",
       "tags": [],
       "iocs": {
@@ -3163,25 +2986,6 @@
       "source": "Schneier",
       "cat": "tools",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Schnei-7f62280a47d9",
-      "title": "Formal Verification of the Signal Protocol Using AI",
-      "link": "https://www.schneier.com/blog/archives/2026/11/formal-verification-of-the-signal-protocol-using-ai.html",
-      "desc": "This seems like a good thing:\nGoogle Deepmind researchers used agentic AI to mathematically prove, or “formally verify,” a number of the Signal protocol’s key cryptographic guarantees­a landmark development for the widely used cryptography and AI itself.\nConducted as a sort of proof-of-concept project in just four weeks, the work is significant in two ways. It serves as further independent validat",
-      "pubDate": "2026-11-17T12:05:43Z",
-      "source": "Schneier",
-      "cat": "tools",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
