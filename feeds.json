@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:59:26.399187+00:00",
+  "generated_at": "2026-12-05T10:30:46.912617+00:00",
   "sources_ok": 15,
   "sources_total": 20,
   "source_status": {
@@ -91,6 +91,51 @@
   },
   "total": 190,
   "articles": [
+    {
+      "id": "TheHa-9a98bc6ec612",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "desc": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\n\nThe spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+      "pubDate": "Sat, 05 Dec 2026 11:25:22 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-5e2c620255cf",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3)",
+      "pubDate": "Sat, 05 Dec 2026 11:21:09 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-80325",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-80325"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-af8e823905c1",
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -341,44 +386,6 @@
       "pubDate": "Thu, 03 Dec 2026 22:34:49 +0530",
       "source": "The Hacker News",
       "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-94dc4cdda54f",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "desc": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n\"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "pubDate": "Thu, 03 Dec 2026 19:43:09 +0530",
-      "source": "The Hacker News",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-4a5b470d4267",
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "desc": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale.\n\nEven organizations using phishing-resistant MFA can",
-      "pubDate": "Thu, 03 Dec 2026 18:04:55 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -778,6 +785,101 @@
       "ts": 0
     },
     {
+      "id": "GBHack-80640b742994",
+      "title": "Hackers Deploy New PhantomNet Backdoor to Target Government and Enterprise Networks",
+      "link": "https://gbhackers.com/new-phantomnet-backdoor/",
+      "desc": "Hackers deployed an updated PhantomNet backdoor in Russia’s HelloNet espionage campaign, using a WebAssembly loader to maintain access and modular plugins to execute commands and transfer files. Kaspersky researchers Anton Kargin and Konstantin Isakov identified the variant at fewer than ten Russian organizations, all in government, science, or education. Enterprise victims were confirmed in the [",
+      "pubDate": "Sat, 05 Dec 2026 08:46:10 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-1b8cfb34c256",
+      "title": "Hackers Use 1,075 YouTube Videos to Spread Malicious Chrome Extensions Targeting Roblox Players",
+      "link": "https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions/",
+      "desc": "A newly identified 1,075 YouTube videos promoting malicious Chrome extensions disguised as Roblox utilities. Published across 334 channels, the videos amassed 3.57 million views by November 23, 2026, a measure of campaign reach rather than confirmed infections. In a December 4 report, researcher Alexey Bukhteyev said the videos advertised multi-account managers, shaders, and tools for [&#8230;]\nTh",
+      "pubDate": "Sat, 05 Dec 2026 08:08:38 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-82ea5d914bef",
+      "title": "AWS Launches Open-Source Credential Daemon to Protect Cloud Credentials From AI Agent Attacks",
+      "link": "https://gbhackers.com/aws-launches-open-source-credential-daemon/",
+      "desc": "Amazon Web Services released AWS Credential Daemon (credsd) on December 4, 2026, to protect cloud credentials on developer workstations. Licensed under Apache 2.0, the daemon encrypts long-lived secrets at rest, refreshes sign-in sessions in the background, and issues short-lived AWS credentials on demand without returning the underlying secrets. AWS Command Line Interface integration is in [&#823",
+      "pubDate": "Sat, 05 Dec 2026 07:47:30 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-6d09d8041db6",
+      "title": "Microsoft Edge to Introduce Merkle Tree Certificates for Post-Quantum Authentication",
+      "link": "https://gbhackers.com/microsoft-edge-merkle-tree-certificates/",
+      "desc": "Microsoft plans to introduce Merkle Tree Certificates (MTCs) in Edge in early 2027, bringing post-quantum server authentication to HTTPS. In its December 4 announcement, the Edge team also set a March 15, 2027 deadline to stop trusting certificate chains containing a certification authority (CA) certificate with an ECDSA P-256 public key. Edge will display a [&#8230;]\nThe post Microsoft Edge to In",
+      "pubDate": "Sat, 05 Dec 2026 07:30:44 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-0afa45363571",
+      "title": "Hackers Exploit GeoVision Camera Software to Deploy XMRig Cryptominer on Windows Systems",
+      "link": "https://gbhackers.com/exploit-geovision-camera-software/",
+      "desc": "Attackers abused internet-exposed GeoVision camera management software to execute commands on Windows hosts, tamper with Microsoft Defender, and deploy the XMRig cryptominer. Huntress reported malicious activity across 10 customer accounts covering 13 organizations in multiple industries, with most incidents occurring from November 8 through November 10, 2026. Investigators traced execution to Geo",
+      "pubDate": "Sat, 05 Dec 2026 07:07:14 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-3755f1419ae3",
       "title": "Let’s Encrypt to Introduce Post-Quantum TLS Certificates in February 2027",
       "link": "https://gbhackers.com/lets-encrypt-post-quantum-tls-certificates/",
@@ -869,101 +971,6 @@
       "source": "GBHackers",
       "cat": "threats",
       "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-15b54a7bf89b",
-      "title": "Multiple Synology NAS Vulnerabilities Let Hackers Steal Sensitive Files and Disrupt Services",
-      "link": "https://gbhackers.com/multiple-synology-nas-vulnerabilities/",
-      "desc": "Synology has released patches for eight vulnerabilities in the Central Management System package for DiskStation Manager. These vulnerabilities could expose sensitive files, allow unauthorized file modifications, or disrupt services on affected network-attached storage devices. One flaw does not require user login, while the others require authenticated access. Notably, four SQL injection vulnerab",
-      "pubDate": "Fri, 04 Dec 2026 12:18:31 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-d980f3a0f566",
-      "title": "Hackers Use Trusted Canon Software to Secretly Run Malware on Windows Computers",
-      "link": "https://gbhackers.com/trusted-canon-software/",
-      "desc": "A newly documented intrusion chain, which investigators call PhantomScan, abuses a signed Canon scanning utility to load a malicious DLL on Windows x64 systems. The name labels this investigated chain only. It is not an established malware family or an attributed threat actor. The attachment was a password-protected RAR archive access, with the password given [&#8230;]\nThe post Hackers Use Trusted",
-      "pubDate": "Fri, 04 Dec 2026 11:52:40 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-fef598a0348e",
-      "title": "CJDoor Malware Could Let Hackers Take Control of Linux Devices While Hiding Network Traffic",
-      "link": "https://gbhackers.com/cjdoor-malware-attack/",
-      "desc": "CJDoor, a Linux backdoor that abuses the open-source cjdns mesh networking suite. It gives attackers encrypted, inbound-only control of compromised devices, so infected hosts never beacon to a fixed command server. In July 2026, Cisco Talos documented UAT-7810, an actor that builds Operational Relay Box (ORB) networks. Its work includes expanding the LapDogs ORB network, [&#8230;]\nThe post CJDoor ",
-      "pubDate": "Fri, 04 Dec 2026 11:07:48 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-847bae46c984",
-      "title": "Lunex Stealer Uses Fake Google Translate Extension to Steal Passwords and Control PCs",
-      "link": "https://gbhackers.com/fake-google-translate/",
-      "desc": "A new Lunex Stealer delivery chain drops the MSI installer and starts with a 22 MB JScript file. It ends with a rogue &#8220;Google Translate&#8221; browser extension that gives operators remote control of the PC. ThreatDown says it has mainly seen the campaign hit European hospitality organizations, and it assesses spear phishing as a plausible [&#8230;]\nThe post Lunex Stealer Uses Fake Google Tr",
-      "pubDate": "Fri, 04 Dec 2026 09:36:16 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-500994c095e3",
-      "title": "Woolworths Data Breach Exposes Database Containing 14 Million Customer Records",
-      "link": "https://gbhackers.com/woolworths-data-breach/",
-      "desc": "Woolworths announced on Friday that cybercriminals gained unauthorized access to a database containing personal information of approximately 14 million Australian customers and members. As a precaution, the supermarket operator restricted access to its Everyday Rewards app and website after discovering the intruders had also accessed loyalty program information. Woolworths Data Breach The exposed ",
-      "pubDate": "Fri, 04 Dec 2026 09:29:47 +0000",
-      "source": "GBHackers",
-      "cat": "breaches",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -2450,18 +2457,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109618",
-          "CVE-2026-109619"
+          "CVE-2026-109619",
+          "CVE-2026-109618"
         ],
         "ips": [],
         "hashes": []
@@ -3438,18 +3445,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109618",
-          "CVE-2026-109619"
+          "CVE-2026-109619",
+          "CVE-2026-109618"
         ],
         "ips": [],
         "hashes": []
