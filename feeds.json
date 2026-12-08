@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:39:35.955818+00:00",
+  "generated_at": "2026-12-08T10:16:22.851015+00:00",
   "sources_ok": 15,
   "sources_total": 20,
   "source_status": {
@@ -91,6 +91,70 @@
   },
   "total": 190,
   "articles": [
+    {
+      "id": "TheHa-e707c030f3fc",
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "desc": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found.\n\nSo far, \"we have not identified evidence that",
+      "pubDate": "Tue, 08 Dec 2026 14:18:17 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-7a16fbb9e4f9",
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "desc": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+      "pubDate": "Tue, 08 Dec 2026 13:14:42 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-1769f161b615",
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.\n\n\"Microsoft Exchange Server",
+      "pubDate": "Tue, 08 Dec 2026 11:40:57 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-145693",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-145693"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-36b73cb73423",
       "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
@@ -341,77 +405,6 @@
       "ts": 0
     },
     {
-      "id": "TheHa-1958b2cfe0b0",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "desc": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n\n\n  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
-      "pubDate": "Sat, 05 Dec 2026 16:34:59 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-58072",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-58072"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-9a98bc6ec612",
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "desc": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\n\nThe spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-      "pubDate": "Sat, 05 Dec 2026 11:25:22 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-5e2c620255cf",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3)",
-      "pubDate": "Sat, 05 Dec 2026 11:21:09 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-80325",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-80325"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
       "id": "Krebs-0df768af8edf",
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
       "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
@@ -602,6 +595,25 @@
       "ts": 0
     },
     {
+      "id": "Securi-39668007a590",
+      "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+      "link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+      "desc": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.\nThe post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 08:57:35 +0000",
+      "source": "SecurityWeek",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Securi-0c539f171d21",
       "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
       "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
@@ -780,12 +792,178 @@
       "ts": 0
     },
     {
-      "id": "Securi-3d73d4e5c842",
-      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-      "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-      "desc": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.\nThe post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek.",
-      "pubDate": "Fri, 04 Dec 2026 15:13:53 +0000",
-      "source": "SecurityWeek",
+      "id": "GBHack-143e187b62b1",
+      "title": "AI Agent Exploits Hex.pm Vulnerability to Gain Remote Access to Web Servers",
+      "link": "https://gbhackers.com/ai-agent-exploits-hex-pm-vulnerability/",
+      "desc": "A security researcher used an AI agent to exploit a vulnerability in Hex.pm. The agent executed commands on six production web servers by targeting the live service instead of a local test instance. In a follow-up statement on December 7, Hex maintainer Eric Meadows-Jönsson said investigators found no evidence that user data was accessed. However, [&#8230;]\nThe post AI Agent Exploits Hex.pm Vulner",
+      "pubDate": "Tue, 08 Dec 2026 08:36:28 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-6ba0b1270128",
+      "title": "Multiple 7-Zip Vulnerabilities Expose Linux Systems to Memory Corruption and Data Leakage",
+      "link": "https://gbhackers.com/multiple-7-zip-vulnerabilities/",
+      "desc": "Six memory-safety vulnerabilities in older 7-Zip releases and the legacy p7zip Unix port can corrupt memory, crash the archive utility, or expose parts of its process memory. Security researcher Sujit Jaunjal published the findings on December 7, 2026, in an OSS-Security disclosure. Mainline 7-Zip 24.05 and later contain fixes for all six flaws, but some [&#8230;]\nThe post Multiple 7-Zip Vulnerabi",
+      "pubDate": "Tue, 08 Dec 2026 08:30:51 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-8d7d4855b4a8",
+      "title": "Microsoft Warns Outdated Windows Devices Will Stop Receiving Security Updates in 2027",
+      "link": "https://gbhackers.com/microsoft-warns-outdated-windows-devices/",
+      "desc": "Microsoft has warned that outdated Windows devices will lose access to Windows Update in 2027 unless they install the necessary security updates for an upcoming certificate rotation. The certificates expire on May 17 and June 19, 2027. Once they expire, affected devices will no longer receive any updates from the service, including security patches. Most [&#8230;]\nThe post Microsoft Warns Outdated",
+      "pubDate": "Tue, 08 Dec 2026 07:17:11 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-e46bc6172a7d",
+      "title": "HashiCorp Warns Terraform and Vault Users to Avoid Automatic Updates After Security Breach",
+      "link": "https://gbhackers.com/hashicorp-security-breach/",
+      "desc": "HashiCorp users are being urged to freeze automatic upgrades after attackers hijacked two company bot accounts and reportedly stole release-signing credentials from its GitHub build environment. The intrusion began on December 5, 2026, and Aikido Security disclosed it on December 7. The branches carried GitHub Actions workflows and test files built to harvest CI/CD secrets [&#8230;]\nThe post Hashi",
+      "pubDate": "Tue, 08 Dec 2026 06:47:41 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-7765f229473f",
+      "title": "Microsoft Exchange Server Zero-Day Under Active Exploitation as 212,000 OWA Instances Remain Exposed Online",
+      "link": "https://gbhackers.com/microsoft-exchange-server-zero-day-3/",
+      "desc": "Microsoft has confirmed active exploitation of a critical zero-day in Outlook on the web (Outlook Web Access, or OWA), and Censys counted nearly 212,000 internet-facing OWA web properties. Microsoft disclosed CVE-2026-145693 on December 6, 2026, and assigned it a CVSS v3.1 base score of 9.3. No dedicated security update was available as of December 7. [&#8230;]\nThe post Microsoft Exchange Server Z",
+      "pubDate": "Tue, 08 Dec 2026 05:39:19 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-145693",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-145693"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-8f111718b7d5",
+      "title": "Hackers Create 214 GitHub Accounts in 39 Minutes to Spread Malware Through Fake Windows Apps",
+      "link": "https://gbhackers.com/github-accounts-creation/",
+      "desc": "A coordinated campaign used 214 freshly registered GitHub accounts to publish 215 empty repositories posing as popular Windows software. The repositories were bait for a ClickFix attack access, in which victims run the malicious command themselves. The network was documented by the developer of Upstar, a service that ranks GitHub repositories by star velocity. The [&#8230;]\nThe post Hackers Create",
+      "pubDate": "Tue, 08 Dec 2026 05:06:06 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-01a30bef2e76",
+      "title": "Critical TeamViewer Vulnerability Allows Hackers to Execute Remote Code Without Authentication",
+      "link": "https://gbhackers.com/critical-teamviewer-vulnerability/",
+      "desc": "TeamViewer has addressed a critical vulnerability in its Remote, Tensor, and ONE clients. This vulnerability could allow an unauthenticated attacker to execute code on affected devices over a network. The flaw, identified as CVE-2026-125690, has a maximum CVSS 3.1 score of 10.0. The National Vulnerability Database published the entry on December 7, 2026. TeamViewer has [&#8230;]\nThe post Critical ",
+      "pubDate": "Tue, 08 Dec 2026 04:57:49 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-125690",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-125690"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-faebd325eb00",
+      "title": "Nestlé Faces $80 Million Ransom Demand as Hackers Threaten to Leak 360,000 Files",
+      "link": "https://gbhackers.com/nestle-faces-80-million-ransom-demand/",
+      "desc": "Nestlé is investigating a potential cybersecurity incident after a group calling itself Emperador claimed it stole 360,000 files from the Swiss food and beverage company. The group is demanding an $80 million ransom in Bitcoin or Monero and has threatened to publish the stolen data by December 26, 2026. Nestlé informed AFP that it has [&#8230;]\nThe post Nestlé Faces $80 Million Ransom Demand as Ha",
+      "pubDate": "Tue, 08 Dec 2026 04:57:39 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-0790608e2ad1",
+      "title": "Hackers Use AI to Exploit Apereo CAS Vulnerability and Steal 9,000 MFA Secrets",
+      "link": "https://gbhackers.com/apereo-cas-vulnerability/",
+      "desc": "An unknown threat actor used LLM-assisted workflows to compromise Apereo Central Authentication Service (CAS) deployments three times in five days. CrowdStrike Counter Adversary Operations tracked the intrusions between October 4 and 9, 2026. Each one moved faster and showed greater technical sophistication than the last. The initial vector was not observed directly. Every attacker command [&#8230",
+      "pubDate": "Tue, 08 Dec 2026 04:39:31 +0000",
+      "source": "GBHackers",
       "cat": "threats",
       "sev": "high",
       "tags": [],
@@ -807,191 +985,6 @@
       "source": "GBHackers",
       "cat": "breaches",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-58a3fbb334c3",
-      "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
-      "link": "https://gbhackers.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/",
-      "desc": "NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain exposure to PHP2Shell, one month after the disclosure of two critical remote code execution vulnerabilities affecting the widely used PHP programming language. While the number of exposed [&#8230;]\nT",
-      "pubDate": "Mon, 07 Dec 2026 14:13:06 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-7db23614099f",
-      "title": "Telegram RCE Vulnerability Lets Hackers Execute Malicious Code via Voice Messages",
-      "link": "https://gbhackers.com/telegram-rce-vulnerability/",
-      "desc": "Security researchers revealed a vulnerability in Telegram on December 7, 2026, that could let an attacker execute malicious code when a recipient plays a voice message. Researcher Kirill Firsov noted that the flaw affected all versions of Telegram, including those for iOS and Android, before a fix was implemented. He urged users to update their [&#8230;]\nThe post Telegram RCE Vulnerability Lets Ha",
-      "pubDate": "Mon, 07 Dec 2026 13:34:31 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-6dfef4689328",
-      "title": "Mozilla Firefox Use-After-Free Vulnerability Lets Attackers Crash Browsers via Malicious Web Pages",
-      "link": "https://gbhackers.com/mozilla-firefox-use-after-free-vulnerability/",
-      "desc": "Mozilla patched a use-after-free vulnerability in Firefox’s WebRender graphics component that lets a malicious web page crash an affected browser process. Tracked as CVE-2026-124906, the flaw was discovered by Yendric Van Roey and Yarne Ramakers during work on a web-based LaTeX editor. The researchers demonstrated a crash but did not identify a way to execute [&#8230;]\nThe post Mozilla Firefox Use",
-      "pubDate": "Mon, 07 Dec 2026 11:46:15 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-124906",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-124906"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-eb0d1a404fb5",
-      "title": "NSA Considers Sweeping Restrictions on AI-Powered Cryptography Research",
-      "link": "https://gbhackers.com/nsa-considers-sweeping-restrictions-on-ai/",
-      "desc": "The US National Security Agency (NSA) is considering implementing restrictions on AI-powered cryptography research. These measures could include requiring security clearances for sensitive projects, limiting what commercial AI users can investigate, and giving the agency the first opportunity to review significant code-breaking discoveries. Reuters reported these proposals on December 6, citing tw",
-      "pubDate": "Mon, 07 Dec 2026 11:40:07 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-fc4d966e3627",
-      "title": "Hackers Steal HashiCorp Release Keys, Putting Terraform and Vault Updates at Risk",
-      "link": "https://gbhackers.com/hashicorp-release-keys/",
-      "desc": "Attackers used two HashiCorp bot accounts to steal CI/CD secrets, including release-signing credentials, from at least six repositories. They have not published a malicious release yet. The next release of an affected project is the main risk. On 5 December, the accounts hc-github-team-secure-vault-core and hashibot-web pushed malicious branches to 12 repositories under the HashiCorp GitHub [&#823",
-      "pubDate": "Mon, 07 Dec 2026 10:52:53 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-5410aa6ea193",
-      "title": "Hackers Exploit NVIDIA GPU Driver Vulnerability to Breach NHN Cloud Data Center",
-      "link": "https://gbhackers.com/hackers-exploit-nvidia-gpu-driver-vulnerability/",
-      "desc": "NHN Cloud confirmed that an attacker exploited a vulnerability in an NVIDIA graphics processing unit driver to breach its Gwangju, South Korea, data center. The attacker gained unauthorized access to a container, and investigators later found malware on some hypervisors and evidence that customer virtual servers communicated with an external system. As of December 7, [&#8230;]\nThe post Hackers Exp",
-      "pubDate": "Mon, 07 Dec 2026 10:50:28 +0000",
-      "source": "GBHackers",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-44a80311605b",
-      "title": "Cyberattack Forces LG Energy Solution to Shut Down All Global Production Facilities",
-      "link": "https://gbhackers.com/cyberattack-forces-lg-energy-solution-to-shut-down/",
-      "desc": "LG Energy Solution temporarily halted production at all its manufacturing facilities worldwide after confirming an external cyberattack in the early hours of December 6, 2026. The South Korean battery maker announced the suspension on December 7, saying it had blocked network systems as a precaution to prevent further damage. The shutdown covers domestic and overseas [&#8230;]\nThe post Cyberattack",
-      "pubDate": "Mon, 07 Dec 2026 10:31:37 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-9083ad3bf8bf",
-      "title": "Microsoft Active Directory Vulnerability Allows Hackers to Hijack Kerberos Service Tickets",
-      "link": "https://gbhackers.com/microsoft-active-directory-vulnerability/",
-      "desc": "A vulnerability in Microsoft Active Directory Domain Services can let an authenticated attacker with delegated permissions hijack newly issued Kerberos service tickets. Tracked as CVE-2026-118148, the authorization flaw affects how the directory associates computer objects with standalone managed service accounts. A researcher reported that a vulnerable Windows Server 2025 domain controller issued",
-      "pubDate": "Mon, 07 Dec 2026 10:01:44 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-118148",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-118148"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-12efe09389af",
-      "title": "Parrot OS 7.5 Released With New Hacking Tools, Linux Kernel 7.2.11 and Hyprland Desktop",
-      "link": "https://gbhackers.com/parrot-os-7-5-released-with-new-hacking-tools/",
-      "desc": "Parrot Security released Parrot OS 7.5 on December 5, 2026. This update includes new security tools, the Linux kernel version 7.2.11, and a live image featuring the Hyprland desktop environment. While KDE Plasma remains the default desktop for the Home and Security editions, this new live image offers users an alternative workspace without altering the [&#8230;]\nThe post Parrot OS 7.5 Released Wit",
-      "pubDate": "Mon, 07 Dec 2026 09:35:06 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -2478,18 +2471,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109619",
-          "CVE-2026-109618"
+          "CVE-2026-109618",
+          "CVE-2026-109619"
         ],
         "ips": [],
         "hashes": []
@@ -2841,6 +2834,25 @@
       "ts": 0
     },
     {
+      "id": "SANSI-e6de99ad22dc",
+      "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+      "link": "https://isc.sans.edu/diary/rss/33586",
+      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "pubDate": "Tue, 08 Dec 2026 02:00:03 GMT",
+      "source": "SANS ISC",
+      "cat": "vulns",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "SANSI-31290f2dd33b",
       "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
       "link": "https://isc.sans.edu/diary/rss/33584",
@@ -3005,25 +3017,6 @@
       "link": "https://isc.sans.edu/diary/rss/33572",
       "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "pubDate": "Thu, 03 Dec 2026 02:00:03 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-2fb438d80cc2",
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "link": "https://isc.sans.edu/diary/rss/33570",
-      "desc": "People who&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on &#x25;&#x25;port:22&#x25;&#x25; have been trying two of those usernames, claude and openclaw, far more often than before.&#xd;",
-      "pubDate": "Wed, 02 Dec 2026 20:15:39 GMT",
       "source": "SANS ISC",
       "cat": "vulns",
       "sev": "medium",
@@ -3466,18 +3459,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109619",
-          "CVE-2026-109618"
+          "CVE-2026-109618",
+          "CVE-2026-109619"
         ],
         "ips": [],
         "hashes": []
