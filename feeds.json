@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T10:16:22.851015+00:00",
-  "sources_ok": 15,
+  "generated_at": "2026-12-08T22:01:37.266220+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -56,8 +56,9 @@
       "articles": 10
     },
     "ESET Blog": {
-      "ok": true,
-      "articles": 15
+      "ok": false,
+      "articles": 0,
+      "error": "Invalid feed: <unknown>:7:126: not well-formed (invalid token)"
     },
     "HaveIBeenPwned": {
       "ok": true,
@@ -89,8 +90,129 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 190,
+  "total": 175,
   "articles": [
+    {
+      "id": "TheHa-aa1772dd61fe",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "desc": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+      "pubDate": "Tue, 08 Dec 2026 22:11:03 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-4fe1bc384619",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "desc": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.\n\nLast week, Fortra said it took immediate precautionary measures,",
+      "pubDate": "Tue, 08 Dec 2026 19:01:48 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-f7a5dd9173f8",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "desc": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.\n\nIts Australian parent company, Megaport, halted trading in its",
+      "pubDate": "Tue, 08 Dec 2026 18:20:20 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-c28ce7d71263",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "desc": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.\n  See what your web app exposes. Start your 30-day free trial →\n\nThe systems in these attacks were familiar:",
+      "pubDate": "Tue, 08 Dec 2026 17:09:46 +0530",
+      "source": "The Hacker News",
+      "cat": "redteam",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-fbb478816802",
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "desc": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.\n\nThe bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+      "pubDate": "Tue, 08 Dec 2026 16:50:18 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-143532",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-143532"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-c94ad846bcfb",
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "desc": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+      "pubDate": "Tue, 08 Dec 2026 16:19:13 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-e707c030f3fc",
       "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
@@ -263,134 +385,6 @@
       "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
       "desc": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.\n\nTargets of the spear-phishing attacks primarily include government entities, telecommunications",
       "pubDate": "Mon, 07 Dec 2026 13:58:10 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-bfa402fecd64",
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "desc": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.\n\nThe flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
-      "pubDate": "Mon, 07 Dec 2026 11:46:21 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-145693",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-145693"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-abc60a7240fa",
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "desc": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.\n\nThe vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication.\n\nAt a high level, the issue allows authorization rules on the API to be bypassed,",
-      "pubDate": "Mon, 07 Dec 2026 11:12:14 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-129817",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-129817"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-eb4b27e20724",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "desc": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\n\"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
-      "pubDate": "Sat, 05 Dec 2026 23:42:30 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-c2c5c471b0ea",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "desc": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
-      "pubDate": "Sat, 05 Dec 2026 22:58:53 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-cde2d08d322e",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "desc": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "pubDate": "Sat, 05 Dec 2026 16:47:01 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-a78cd1f788fa",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "desc": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
-      "pubDate": "Sat, 05 Dec 2026 16:46:48 +0530",
       "source": "The Hacker News",
       "cat": "threats",
       "sev": "high",
@@ -595,12 +589,278 @@
       "ts": 0
     },
     {
-      "id": "Securi-39668007a590",
-      "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-      "link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
-      "desc": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.\nThe post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek.",
-      "pubDate": "Tue, 08 Dec 2026 08:57:35 +0000",
+      "id": "Securi-834de8c5a74a",
+      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+      "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+      "desc": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.\nThe post Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 18:58:50 +0000",
       "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-e3682514d9e2",
+      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+      "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+      "desc": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.\nThe post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 16:29:40 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-f9a73a9c34ba",
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+      "desc": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.\nThe post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-faa05859afec",
+      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+      "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "desc": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.\nThe post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 15:02:56 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-c3719d821588",
+      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+      "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+      "desc": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.\nThe post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 13:29:32 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-8a10c9b743fb",
+      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+      "link": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+      "desc": "Transnet Port Terminals said a key operating system was taken offline after the attack.\nThe post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-a7a2339124af",
+      "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+      "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+      "desc": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.\nThe post Cybersecurity M&#038;A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 11:53:13 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-05701c828fef",
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+      "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+      "desc": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”.\nThe post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 10:50:20 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-946e2b130db5",
+      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+      "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+      "desc": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.\nThe post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 10:40:24 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-479143d32de1",
+      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+      "desc": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company.\nThe post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek.",
+      "pubDate": "Tue, 08 Dec 2026 10:30:19 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-0b1327673c9f",
+      "title": "Claude and OpenClaw AI Agent Accounts Targeted in Massive SSH Brute-Force Campaign",
+      "link": "https://gbhackers.com/claude-and-openclaw-ai-agent-accounts-targeted/",
+      "desc": "Automated SSH bots are attempting to guess passwords for Linux accounts named &#8220;claude&#8221; and &#8220;openclaw,&#8221; which puts internet-facing servers that host AI agents at risk. This activity targets local operating system accounts rather than cloud accounts or vulnerabilities in the AI products themselves. If an intruder successfully logs in, they could access the agent’s files [&#82",
+      "pubDate": "Tue, 08 Dec 2026 12:41:44 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-67b0c7b63fd9",
+      "title": "North Korean Hackers Use Fake PDF Documents to Take Over Computers in Japan",
+      "link": "https://gbhackers.com/fake-pdf-documents/",
+      "desc": "North Korea-linked threat actors are using fake PDF documents as lures to compromise computers in Japan and the wider region. The tactic is a long-running part of Pyongyang&#8217;s espionage toolkit. Recent research shows it is growing more automated and more tailored to Japanese-speaking targets. Researchers at South Korean firm Genians recently documented a Kimsuky campaign [&#8230;]\nThe post No",
+      "pubDate": "Tue, 08 Dec 2026 12:13:21 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-c94c1cd37256",
+      "title": "Woolworths Shuts Down Online Shopping and Rewards Services Following Fresh Cyberattack",
+      "link": "https://gbhackers.com/woolworths-shuts-down-online-shopping/",
+      "desc": "Woolworths Group temporarily suspended online shopping and Everyday Rewards services on December 8, 2026, after discovering potentially unauthorized activity across several systems. This shutdown impacts Woolworths Supermarkets in Australia and New Zealand, as well as the discount retailer BIG W and the rapid delivery service Milkrun. The company said it has isolated the affected systems [&#8230;]",
+      "pubDate": "Tue, 08 Dec 2026 11:28:59 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-070b26037e35",
+      "title": "Hackers Use ARTEX AI in Rapid Cyberattacks That Target Payment Data and Login Credentials",
+      "link": "https://gbhackers.com/artex-ai-powered-attacks/",
+      "desc": "Threat actors are using ARTEX, an open-source, LLM-driven penetration-testing framework, to run fast, noisy intrusions. Recent cases involve stolen payment data, harvested credentials, and tampered build pipelines. Huntress says it has linked at least four incidents to the framework since November 15. Developer &#8220;Autumn-27&#8221; published ARTEX on GitHub in July. The framework builds a graph",
+      "pubDate": "Tue, 08 Dec 2026 10:57:04 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-a88c4390711a",
+      "title": "Australia Post Data Breach Exposes Personal Information of Over 5 Million Australians",
+      "link": "https://gbhackers.com/australia-post-data-breach/",
+      "desc": "Australia Post has reported a cyberattack that compromised the personal information of approximately 5 million customers, including both sender and recipient details, as well as employment records for 335,000 current and former employees. The government-owned postal service revealed that an unauthorized intruder gained access on December 4. In response, the company has issued an apology [&#8230;]\n",
+      "pubDate": "Tue, 08 Dec 2026 10:52:32 +0000",
+      "source": "GBHackers",
       "cat": "breaches",
       "sev": "high",
       "tags": [],
@@ -614,12 +874,12 @@
       "ts": 0
     },
     {
-      "id": "Securi-0c539f171d21",
-      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-      "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
-      "desc": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US.\nThe post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek.",
-      "pubDate": "Mon, 07 Dec 2026 14:26:42 +0000",
-      "source": "SecurityWeek",
+      "id": "GBHack-63226d611f36",
+      "title": "WhatsApp Rolls Out AI-Powered Scam Alert Feature to Detect Fraudulent Messages From Unknown Senders",
+      "link": "https://gbhackers.com/whatsapp-rolls-out-ai-powered-scam-alert-feature/",
+      "desc": "WhatsApp began rolling out its Scam Alert feature on December 8, 2026. This optional warning alerts users when an incoming message from someone outside their contacts appears to be fraudulent. The feature uses a machine learning model on the recipient’s phone, so it doesn&#8217;t send messages to a server for analysis. Initially, WhatsApp is introducing [&#8230;]\nThe post WhatsApp Rolls Out AI-Pow",
+      "pubDate": "Tue, 08 Dec 2026 10:44:47 +0000",
+      "source": "GBHackers",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
@@ -633,96 +893,13 @@
       "ts": 0
     },
     {
-      "id": "Securi-f18149a2eab2",
-      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-      "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-      "desc": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.\nThe post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek.",
-      "pubDate": "Mon, 07 Dec 2026 13:25:47 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-7b3454e72e92",
-      "title": "US Power Giant NRG Reveals Customer Data Theft",
-      "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-      "desc": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.\nThe post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.",
-      "pubDate": "Mon, 07 Dec 2026 12:49:10 +0000",
-      "source": "SecurityWeek",
+      "id": "GBHack-5c9dc6b23cd5",
+      "title": "Hackers Use QuartzLine Malware Hidden in PDF Reader to Steal Chrome Browsing History",
+      "link": "https://gbhackers.com/quartzline-malware-attack/",
+      "desc": "A trojanized PDF viewer called QuartzLine is being used to persist on Windows endpoints and steal Chrome browsing history quietly. TrendAI™ Research tracked the campaign in October 2026. It hit education, local government, and healthcare organizations hardest. The installers carried plausible version numbers, including Quartzline_1.7050.43.exe. Chrome downloaded them from pre-signed cloud storage ",
+      "pubDate": "Tue, 08 Dec 2026 09:53:36 +0000",
+      "source": "GBHackers",
       "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-4c6ae824ac82",
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-      "desc": "Hackers exploited a vulnerability in third-party, open source software to access its systems.\nThe post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
-      "pubDate": "Mon, 07 Dec 2026 12:00:38 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-a43f3c06f269",
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-      "desc": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.\nThe post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek.",
-      "pubDate": "Mon, 07 Dec 2026 11:03:36 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-139934",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-139934"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-73498e9dd6f6",
-      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-      "desc": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.\nThe post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
-      "pubDate": "Mon, 07 Dec 2026 10:49:47 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -735,50 +912,12 @@
       "ts": 0
     },
     {
-      "id": "Securi-95f532f0e89f",
-      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-      "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-      "desc": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.\nThe post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek.",
-      "pubDate": "Mon, 07 Dec 2026 09:35:00 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-13f3de3203c7",
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-      "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-      "desc": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.\nThe post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
-      "pubDate": "Mon, 07 Dec 2026 07:48:45 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-1959fe582cbf",
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-      "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-      "desc": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.\nThe post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek.",
-      "pubDate": "Sat, 05 Dec 2026 18:48:22 +0000",
-      "source": "SecurityWeek",
+      "id": "GBHack-3dd6521dd926",
+      "title": "Fortra Releases Cobalt Strike 4.13.1 and Announces License Reissuance Following Security Incident",
+      "link": "https://gbhackers.com/fortra-license-reissuance-following-security-incident/",
+      "desc": "Fortra announced the release of Cobalt Strike version 4.13.1 and began reissuing licenses to all customers. This follows the company taking its download server offline and revoking existing keys. Fortra characterized the incident as an AI-driven cybersecurity event, although it did not provide details on how AI was involved. The company currently believes customer information [&#8230;]\nThe post Fo",
+      "pubDate": "Tue, 08 Dec 2026 09:01:04 +0000",
+      "source": "GBHackers",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
@@ -830,12 +969,31 @@
       "ts": 0
     },
     {
-      "id": "GBHack-8d7d4855b4a8",
-      "title": "Microsoft Warns Outdated Windows Devices Will Stop Receiving Security Updates in 2027",
-      "link": "https://gbhackers.com/microsoft-warns-outdated-windows-devices/",
-      "desc": "Microsoft has warned that outdated Windows devices will lose access to Windows Update in 2027 unless they install the necessary security updates for an upcoming certificate rotation. The certificates expire on May 17 and June 19, 2027. Once they expire, affected devices will no longer receive any updates from the service, including security patches. Most [&#8230;]\nThe post Microsoft Warns Outdated",
-      "pubDate": "Tue, 08 Dec 2026 07:17:11 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-8117e2042eb6",
+      "title": "South Africa’s Transnet Port Terminals Run at 70% Capacity After Cyberattack",
+      "link": "https://hackread.com/south-africa-transnet-port-terminals-cyberattack/",
+      "desc": "South Africa’s Transnet resumed cargo handling at all five container terminals after a cyberattack, but operations remain at roughly 70% of capacity.",
+      "pubDate": "Tue, 08 Dec 2026 19:14:06 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-32a089c2633a",
+      "title": "Researchers Flag 301 Accounts in Online Trade of Unauthorised Weight Loss Drugs",
+      "link": "https://hackread.com/researchers-flag-sellers-online-weight-loss-drug-market/",
+      "desc": "Vetric identifies 301 social media accounts selling weight loss drugs and injections across 4 countries, using coded listings and private chats to reach buyers.",
+      "pubDate": "Tue, 08 Dec 2026 17:09:00 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
@@ -849,14 +1007,14 @@
       "ts": 0
     },
     {
-      "id": "GBHack-e46bc6172a7d",
-      "title": "HashiCorp Warns Terraform and Vault Users to Avoid Automatic Updates After Security Breach",
-      "link": "https://gbhackers.com/hashicorp-security-breach/",
-      "desc": "HashiCorp users are being urged to freeze automatic upgrades after attackers hijacked two company bot accounts and reportedly stole release-signing credentials from its GitHub build environment. The intrusion began on December 5, 2026, and Aikido Security disclosed it on December 7. The branches carried GitHub Actions workflows and test files built to harvest CI/CD secrets [&#8230;]\nThe post Hashi",
-      "pubDate": "Tue, 08 Dec 2026 06:47:41 +0000",
-      "source": "GBHackers",
-      "cat": "breaches",
-      "sev": "high",
+      "id": "HackRe-abc9550a237b",
+      "title": "Fraud Moves at Machine Speed Now. Compliance Is Learning to Match It.",
+      "link": "https://hackread.com/fraud-moves-machine-speed-compliance-learning-match/",
+      "desc": "AI-powered crypto scams are accelerating fraud, forcing exchanges and financial institutions to adopt real-time detection, prevention and compliance tools.",
+      "pubDate": "Tue, 08 Dec 2026 13:35:50 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -868,38 +1026,12 @@
       "ts": 0
     },
     {
-      "id": "GBHack-7765f229473f",
-      "title": "Microsoft Exchange Server Zero-Day Under Active Exploitation as 212,000 OWA Instances Remain Exposed Online",
-      "link": "https://gbhackers.com/microsoft-exchange-server-zero-day-3/",
-      "desc": "Microsoft has confirmed active exploitation of a critical zero-day in Outlook on the web (Outlook Web Access, or OWA), and Censys counted nearly 212,000 internet-facing OWA web properties. Microsoft disclosed CVE-2026-145693 on December 6, 2026, and assigned it a CVSS v3.1 base score of 9.3. No dedicated security update was available as of December 7. [&#8230;]\nThe post Microsoft Exchange Server Z",
-      "pubDate": "Tue, 08 Dec 2026 05:39:19 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-145693",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-145693"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-8f111718b7d5",
-      "title": "Hackers Create 214 GitHub Accounts in 39 Minutes to Spread Malware Through Fake Windows Apps",
-      "link": "https://gbhackers.com/github-accounts-creation/",
-      "desc": "A coordinated campaign used 214 freshly registered GitHub accounts to publish 215 empty repositories posing as popular Windows software. The repositories were bait for a ClickFix attack access, in which victims run the malicious command themselves. The network was documented by the developer of Upstar, a service that ranks GitHub repositories by star velocity. The [&#8230;]\nThe post Hackers Create",
-      "pubDate": "Tue, 08 Dec 2026 05:06:06 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-7945e7e2eb14",
+      "title": "New LawfulRAT Uses Hidden Mac Screens to Control Signed-In Browser Sessions",
+      "link": "https://hackread.com/lawfulrat-hidden-mac-screens-control-browser-sessions/",
+      "desc": "New Mac malware LawfulRAT can control Chromium browsers on a hidden display and use existing sign-ins to access accounts without asking for passwords.",
+      "pubDate": "Tue, 08 Dec 2026 12:01:23 +0000",
+      "source": "HackRead",
       "cat": "malware",
       "sev": "high",
       "tags": [],
@@ -913,78 +1045,14 @@
       "ts": 0
     },
     {
-      "id": "GBHack-01a30bef2e76",
-      "title": "Critical TeamViewer Vulnerability Allows Hackers to Execute Remote Code Without Authentication",
-      "link": "https://gbhackers.com/critical-teamviewer-vulnerability/",
-      "desc": "TeamViewer has addressed a critical vulnerability in its Remote, Tensor, and ONE clients. This vulnerability could allow an unauthenticated attacker to execute code on affected devices over a network. The flaw, identified as CVE-2026-125690, has a maximum CVSS 3.1 score of 10.0. The National Vulnerability Database published the entry on December 7, 2026. TeamViewer has [&#8230;]\nThe post Critical ",
-      "pubDate": "Tue, 08 Dec 2026 04:57:49 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-70e8f66e242c",
+      "title": "Tracing and Fixing the Source of WordPress Hacks With Durabl",
+      "link": "https://hackread.com/tracing-fixing-source-of-wordpress-hacks-durabl/",
+      "desc": "Learn how Durabl helps investigate WordPress hacks using file monitoring, Claude Code Security and WAF activity to identify and fix security weaknesses.",
+      "pubDate": "Tue, 08 Dec 2026 11:31:32 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-125690",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-125690"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-faebd325eb00",
-      "title": "Nestlé Faces $80 Million Ransom Demand as Hackers Threaten to Leak 360,000 Files",
-      "link": "https://gbhackers.com/nestle-faces-80-million-ransom-demand/",
-      "desc": "Nestlé is investigating a potential cybersecurity incident after a group calling itself Emperador claimed it stole 360,000 files from the Swiss food and beverage company. The group is demanding an $80 million ransom in Bitcoin or Monero and has threatened to publish the stolen data by December 26, 2026. Nestlé informed AFP that it has [&#8230;]\nThe post Nestlé Faces $80 Million Ransom Demand as Ha",
-      "pubDate": "Tue, 08 Dec 2026 04:57:39 +0000",
-      "source": "GBHackers",
-      "cat": "breaches",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-0790608e2ad1",
-      "title": "Hackers Use AI to Exploit Apereo CAS Vulnerability and Steal 9,000 MFA Secrets",
-      "link": "https://gbhackers.com/apereo-cas-vulnerability/",
-      "desc": "An unknown threat actor used LLM-assisted workflows to compromise Apereo Central Authentication Service (CAS) deployments three times in five days. CrowdStrike Counter Adversary Operations tracked the intrusions between October 4 and 9, 2026. Each one moved faster and showed greater technical sophistication than the last. The initial vector was not observed directly. Every attacker command [&#8230",
-      "pubDate": "Tue, 08 Dec 2026 04:39:31 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-91ef31710538",
-      "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
-      "link": "https://gbhackers.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/",
-      "desc": "New York, USA, December 7th, 2026, CyberNewswire Former Microsoft, CyberArk, and SafeBreach executives join as company accelerates machine and agent identity security strategy heading into 2027. AppViewX, the leading machine and agent identity security company built for the AI and quantum enterprise, today announced the appointment of Vasu Jakkal to its Board of Directors, Raman [&#8230;]\nThe post",
-      "pubDate": "Mon, 07 Dec 2026 14:15:07 +0000",
-      "source": "GBHackers",
-      "cat": "breaches",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -1080,101 +1148,6 @@
       "source": "HackRead",
       "cat": "threats",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-e0e2a67f11c7",
-      "title": "AI Calling and Consent: The Compliance Risks Businesses Miss",
-      "link": "https://hackread.com/ai-calling-consent-compliance-risks-businesses-miss/",
-      "desc": "Learn how AI calling consent, TCPA compliance, written permissions and opt-out requirements help businesses avoid legal risks and regulatory violations.",
-      "pubDate": "Mon, 07 Dec 2026 00:25:00 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-3b56ae20a4a4",
-      "title": "Bronx Man Arrested in $6 Million Fake Coinbase Support Scam",
-      "link": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
-      "desc": "U.S. prosecutors charged a Bronx man in a fake Coinbase support scam that allegedly stole more than $6 million in crypto from over 50 Coinbase users.",
-      "pubDate": "Sat, 05 Dec 2026 00:30:35 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-2875ef5c9609",
-      "title": "How to Deploy a Healthcare Fax API Without Exposing Legacy Lines",
-      "link": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
-      "desc": "Learn how to deploy a healthcare fax API without exposing legacy fax lines, from securing EHR connections and callbacks to planning a gradual cutover.",
-      "pubDate": "Fri, 04 Dec 2026 18:49:18 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-d1abeacaba28",
-      "title": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
-      "link": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
-      "desc": "Woolworths confirms breach of a database holding about 14 million Australian customer and member records. The number affected is still being assessed.",
-      "pubDate": "Fri, 04 Dec 2026 15:45:17 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-95276f26fb07",
-      "title": "Top 8 GEO Agencies for Sports & Fitness Brands Winning in AI Search",
-      "link": "https://hackread.com/top-geo-agencies-sports-fitness-brands-ai-search/",
-      "desc": "Compare 8 GEO agencies for sports and fitness brands looking to improve AI search visibility through technical SEO, content, digital PR and ecommerce.",
-      "pubDate": "Fri, 04 Dec 2026 13:52:54 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "critical",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -2231,6 +2204,25 @@
       "ts": 0
     },
     {
+      "id": "Sophos-ef2f1a641309",
+      "title": "Agentic AI framework drives web application attack",
+      "link": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
+      "desc": "&lt;p&gt;The attack exploited a vulnerable internet-facing web application and used legitimate SQL Server functionality to execute commands, move between systems, and establish persistence&lt;/p&gt;Categories: Threat ResearchTags: Agentic AI, AI",
+      "pubDate": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "source": "Sophos Research",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Sophos-11e3f525ae53",
       "title": "Access granted: Backstage at an ARTEX financial campaign",
       "link": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
@@ -2530,14 +2522,52 @@
       "ts": 0
     },
     {
-      "id": "Sophos-dfbaf00903eb",
-      "title": "Graph reconnaissance and ServiceNow user enumeration in a modern identity intrusion",
-      "link": "https://www.sophos.com/en-us/blog/graph-reconnaissance-and-servicenow-user-enumeration-in-a-modern-identity-intrusion",
-      "desc": "No novelty required to be effectiveCategories: Threat Research, X-ops, Sophos SecOpsTags: incident response",
-      "pubDate": "Mon, 19 Oct 2026 00:00:00 GMT",
-      "source": "Sophos Research",
+      "id": "Malwar-229c02ec2dbc",
+      "title": "Update TeamViewer now to fix a 10-out-of-10 security flaw",
+      "link": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
+      "desc": "A critical flaw in TeamViewer could let attackers run code on your device. Check for the app even if you only used it once for tech support.",
+      "pubDate": "Tue, 08 Dec 2026 15:37:20 GMT",
+      "source": "Malwarebytes",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Malwar-ce9a08d0e307",
+      "title": "UK’s under-16 social media ban: Which sites will it cover and will kids be safer?",
+      "link": "https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer",
+      "desc": "The UK has set a date for its under-16 social media ban. Will it really help, and what will it mean for everyone else?",
+      "pubDate": "Tue, 08 Dec 2026 12:31:16 GMT",
+      "source": "Malwarebytes",
       "cat": "malware",
       "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Malwar-528dec36ed7f",
+      "title": "DoorDash customers’ and drivers’ details stolen in AI-assisted attack",
+      "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack",
+      "desc": "Some reports claim data linked the breach could include up to 274 million email addresses. Here's what to watch out for.",
+      "pubDate": "Tue, 08 Dec 2026 11:30:11 GMT",
+      "source": "Malwarebytes",
+      "cat": "malware",
+      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -2777,51 +2807,13 @@
       "ts": 0
     },
     {
-      "id": "Malwar-868c77ee0055",
-      "title": "Meta says its glasses hide faces. Privacy groups say otherwise",
-      "link": "https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
-      "desc": "A Dutch consumer group disputes Meta’s claim that its glasses hide faces before sending images.",
-      "pubDate": "Tue, 01 Dec 2026 17:02:44 GMT",
-      "source": "Malwarebytes",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Malwar-f67070e14780",
-      "title": "Can AI break post-quantum encryption? Here’s what Anthropic found",
-      "link": "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found",
-      "desc": "AI claims to have found a \"galactic\" weakness in future-proof encryption. We explain what that means for you.",
-      "pubDate": "Tue, 01 Dec 2026 12:51:20 GMT",
-      "source": "Malwarebytes",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Malwar-07497d0ef276",
-      "title": "Hackers trigger password resets in College Board breach",
-      "link": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
-      "desc": "College Board suspects hackers used AI tools to gain access to its account registration and financial aid systems.",
-      "pubDate": "Mon, 30 Nov 2026 12:16:32 GMT",
-      "source": "Malwarebytes",
-      "cat": "malware",
+      "id": "SANSI-9102b4082bef",
+      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "link": "https://isc.sans.edu/diary/rss/33588",
+      "desc": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two other vulnerabilities were already made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.&#xd;",
+      "pubDate": "Tue, 08 Dec 2026 21:45:23 GMT",
+      "source": "SANS ISC",
+      "cat": "vulns",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -3012,13 +3004,13 @@
       "ts": 0
     },
     {
-      "id": "SANSI-a6de27ae579f",
-      "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-      "link": "https://isc.sans.edu/diary/rss/33572",
-      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "pubDate": "Thu, 03 Dec 2026 02:00:03 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
+      "id": "Schnei-c00944261804",
+      "title": "What Apple Knows About Its Users",
+      "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "desc": "Interesting:\nWhat if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the ma",
+      "pubDate": "2026-12-08T12:07:27Z",
+      "source": "Schneier",
+      "cat": "tools",
       "sev": "medium",
       "tags": [],
       "iocs": {
@@ -3190,322 +3182,6 @@
       "pubDate": "2026-11-30T12:03:29Z",
       "source": "Schneier",
       "cat": "tools",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Schnei-874b8b791730",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "link": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-      "desc": "The two have an interesting history.\nAs usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.\nBlog moderation policy.",
-      "pubDate": "2026-11-27T22:01:25Z",
-      "source": "Schneier",
-      "cat": "tools",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-ccd4302e6ad4",
-      "title": "My IoT devices are no longer supported – is my smart home safe?",
-      "link": "https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/",
-      "desc": "End-of-life smart devices can be a security risk if left unmanaged – here’s what to do instead",
-      "pubDate": "Thu, 19 Nov 2026 08:00:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-e64ab2557637",
-      "title": "Who was that trying to phone me just now? How one-ring phone scams work",
-      "link": "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/",
-      "desc": "Sometimes it only takes one ring to get your attention – here’s how to keep “wangiri” scammers at bay",
-      "pubDate": "Wed, 18 Nov 2026 10:00:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-31c98b639212",
-      "title": "Is it safe to upload my passport or ID online?",
-      "link": "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/",
-      "desc": "Sometimes we have no choice but to share some of our most sensitive identification documents and biometrics with third-party services. Here’s how to minimize the risk.",
-      "pubDate": "Mon, 16 Nov 2026 09:55:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-65dd74a43ae8",
-      "title": "GTA VI isn’t out yet – and the scams are already in full swing",
-      "link": "https://www.welivesecurity.com/en/cybersecurity/gta-vi-isnt-out-yet-scams-full-swing/",
-      "desc": "Cybercriminals attempt to cash in on the hype around the game, luring fans with malware-laced downloads and ‘early access’ that doesn’t exist",
-      "pubDate": "Fri, 13 Nov 2026 10:00:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-80952204731f",
-      "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
-      "link": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
-      "desc": "ESET Research describes Turla’s Cereal toolset, featuring a novel Exchange email collection module, a unique C&amp;C mechanism, and sophisticated .NET execution tricks",
-      "pubDate": "Tue, 10 Nov 2026 09:57:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-69cf4ed5951b",
-      "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
-      "link": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
-      "desc": "ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method",
-      "pubDate": "Wed, 04 Nov 2026 09:55:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-bec8431bef3c",
-      "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
-      "link": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/",
-      "desc": "ESET researchers uncover Gorbag, a Russia-aligned group using simple infostealers to harvest data from Ukrainian organizations near the front line",
-      "pubDate": "Tue, 03 Nov 2026 09:50:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-e582e5023fc3",
-      "title": "When confusion reigns, trusted vendors must guide their SMB customers",
-      "link": "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/",
-      "desc": "SMBs need guided onboarding and supervised protection to optimize their investments",
-      "pubDate": "Mon, 02 Nov 2026 09:55:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-fec591c56d4d",
-      "title": "This month in security with Tony Anscombe – October 2026 edition",
-      "link": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/",
-      "desc": "The PHP2Shell disclosure and other major cybersecurity news this month brought into relief the need for well-thought-out cyber-readiness plans",
-      "pubDate": "Fri, 30 Oct 2026 15:03:14 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-104b0b72401d",
-      "title": "Amatera: How the prolific infostealer works and spreads",
-      "link": "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/",
-      "desc": "The malware that topped ESET’s infostealer detections in Latin America in the first half of 2026 is an example of how cybercrime has professionalized",
-      "pubDate": "Thu, 29 Oct 2026 08:00:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-d95ff6a5af69",
-      "title": "Lessons from cybersecurity Black Week",
-      "link": "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/",
-      "desc": "A critical PHP flaw, leaked Linux kernel reports, a poisoned LiteLLM release, and more, all in seven days. Which threats called for immediate action, and which generated more noise than real danger?",
-      "pubDate": "Wed, 28 Oct 2026 10:33:51 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-996df0d3f269",
-      "title": "ESET APT Activity Report Q2 2026–Q3 2026",
-      "link": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/",
-      "desc": "An overview of the activities of selected APT groups investigated and analyzed by ESET Research in Q2 2026 and Q3 2026",
-      "pubDate": "Wed, 28 Oct 2026 09:45:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-10b5a60ec183",
-      "title": "PHP2Shell: What to know about two critical PHP flaws",
-      "link": "https://www.welivesecurity.com/en/videos/php2shell-what-know-two-critical-php-flaws/",
-      "desc": "Here's the lowdown on CVE-2026-109618 and CVE-2026-109619, as well as what website owners and IT teams should do to stay safe – all in a little more than two minutes",
-      "pubDate": "Mon, 26 Oct 2026 13:25:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-109618",
-          "cls": "cve"
-        },
-        {
-          "t": "CVE-2026-109619",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-109618",
-          "CVE-2026-109619"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-5d9c3628d385",
-      "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration",
-      "link": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
-      "desc": "ESET researchers uncover MythicRatatoskr – a previously unknown Go-based backdoor hiding its C&amp;C server inside the Yggdrasil mesh network – that paved the way for a destructive attack against a Ukrainian grain firm",
-      "pubDate": "Thu, 22 Oct 2026 08:45:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "ESETB-891869422787",
-      "title": "Is the ad a scam? How to tell before you click",
-      "link": "https://www.welivesecurity.com/en/social-media/is-ad-scam-how-tell-before-click/",
-      "desc": "You can trust a social media platform and still get scammed by an ad running on it",
-      "pubDate": "Tue, 20 Oct 2026 09:00:00 +0000",
-      "source": "ESET Blog",
-      "cat": "malware",
       "sev": "medium",
       "tags": [],
       "iocs": {
