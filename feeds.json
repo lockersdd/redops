@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:01:37.266220+00:00",
+  "generated_at": "2026-12-09T06:59:13.976268+00:00",
   "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
@@ -92,6 +92,25 @@
   },
   "total": 175,
   "articles": [
+    {
+      "id": "TheHa-6d17569be168",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "desc": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.\n\n\"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+      "pubDate": "Wed, 09 Dec 2026 10:22:38 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-aa1772dd61fe",
       "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
@@ -380,14 +399,14 @@
       "ts": 0
     },
     {
-      "id": "TheHa-89d04d2fcad7",
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "desc": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.\n\nTargets of the spear-phishing attacks primarily include government entities, telecommunications",
-      "pubDate": "Mon, 07 Dec 2026 13:58:10 +0530",
-      "source": "The Hacker News",
+      "id": "Krebs-3714ebd57220",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "desc": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+      "pubDate": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "source": "Krebs on Security",
       "cat": "threats",
-      "sev": "high",
+      "sev": "critical",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -559,25 +578,6 @@
       "source": "Krebs on Security",
       "cat": "malware",
       "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Krebs-a8215d694c93",
-      "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-      "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-      "desc": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.",
-      "pubDate": "Wed, 14 Oct 2026 14:22:49 +0000",
-      "source": "Krebs on Security",
-      "cat": "malware",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -779,6 +779,134 @@
       "ts": 0
     },
     {
+      "id": "GBHack-6b1e532133fc",
+      "title": "Microsoft Teams Vulnerability Allows Hackers to Hijack Android User Accounts via Malicious Notifications",
+      "link": "https://gbhackers.com/microsoft-teams-vulnerability-2/",
+      "desc": "Microsoft patched an elevation-of-privilege vulnerability in Teams for Android that could let an authenticated attacker obtain another meeting participant’s authentication tokens through a malicious in-meeting notification. Tracked as CVE-2026-122783, the flaw requires user interaction. Microsoft released the fix on December 8, 2026, rated the vulnerability Important, and reported no known exploit",
+      "pubDate": "Wed, 09 Dec 2026 06:00:39 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-122783",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-122783"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-deb3cf242a88",
+      "title": "Microsoft IIS NemesIIS Vulnerability Allows Remote Code Execution With a Single HTTP Request",
+      "link": "https://gbhackers.com/microsoft-iis-nemesiis-vulnerability/",
+      "desc": "Microsoft released security updates on December 8, 2026, for NemesIIS, a critical vulnerability in .NET Framework that can let an unauthenticated attacker execute code on an affected Microsoft Internet Information Services server with a single HTTP request. Tracked as CVE-2026-142748, the vulnerability has a CVSS base score of 9.8 and requires no user interaction. Microsoft [&#8230;]\nThe post Micr",
+      "pubDate": "Wed, 09 Dec 2026 05:42:52 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-142748",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-142748"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-f734ca2eb3cb",
+      "title": "Microsoft Warns Hackers Are Abusing OpenCode AI to Steal Browser Cookies and Target Crypto Users",
+      "link": "https://gbhackers.com/opencode-ai-abuse/",
+      "desc": "A ClickFix campaign that targets cryptocurrency users. It installs a malicious browser extension and turns OpenCode, a legitimate AI coding agent, into an attacker-controlled data-theft tool. Victims searching for cryptocurrency prices land on a compromised site that shows a reCAPTCHA imitation hosted at wln[.]ink. The page tells them to press Win+R, paste the clipboard contents, [&#8230;]\nThe pos",
+      "pubDate": "Wed, 09 Dec 2026 05:28:18 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-2d577a1c0dfd",
+      "title": "Microsoft December 2026 Patch Tuesday Addresses Over 1,300 Vulnerabilities, Including Four Zero-Days",
+      "link": "https://gbhackers.com/microsoft-december-2026-patch-tuesday/",
+      "desc": "Microsoft released its December 2026 Patch Tuesday updates on December 8, addressing 1,326 vulnerabilities across Windows, Office, Exchange Server, SharePoint, SQL Server, Azure products, and developer tools. Microsoft publicly disclosed two flaws before fixes became available. Microsoft rated both Important and reported no detected exploitation at publication. The tally counts vulnerabilities Mic",
+      "pubDate": "Wed, 09 Dec 2026 05:15:10 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-5194383d4f82",
+      "title": "LawfulRAT Malware Could Let Hackers Secretly Control Macs and Steal Passwords and Crypto Wallet Data",
+      "link": "https://gbhackers.com/lawfulrat-malware-attack/",
+      "desc": "LawfulRAT, a Rust-based macOS remote access trojan and infostealer. It poses as a system installer, persists through several mechanisms, and gives operators hidden control of a victim&#8217;s desktop and browser. Jamf found the sample during routine VirusTotal monitoring, and no antivirus engine flagged it at the time. LawfulRAT ships as a 3.2 MB disk image [&#8230;]\nThe post LawfulRAT Malware Cou",
+      "pubDate": "Wed, 09 Dec 2026 04:58:52 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-033ea5e78714",
+      "title": "Critical Ivanti Vulnerabilities Let Hackers Execute Remote Code and Bypass Administrator Authentication",
+      "link": "https://gbhackers.com/critical-ivanti-vulnerabilities/",
+      "desc": "Ivanti disclosed six vulnerabilities in IT Service Management and Virtual Traffic Manager on December 8, 2026. The most severe flaw lets an unauthenticated remote attacker execute code on a vulnerable IT Service Management server. A separate critical flaw lets an unauthenticated remote attacker bypass the Virtual Traffic Manager administrator login and gain full administrative access. [&#8230;]\nTh",
+      "pubDate": "Wed, 09 Dec 2026 04:57:22 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-0b1327673c9f",
       "title": "Claude and OpenClaw AI Agent Accounts Targeted in Massive SSH Brute-Force Campaign",
       "link": "https://gbhackers.com/claude-and-openclaw-ai-agent-accounts-targeted/",
@@ -855,108 +983,13 @@
       "ts": 0
     },
     {
-      "id": "GBHack-a88c4390711a",
-      "title": "Australia Post Data Breach Exposes Personal Information of Over 5 Million Australians",
-      "link": "https://gbhackers.com/australia-post-data-breach/",
-      "desc": "Australia Post has reported a cyberattack that compromised the personal information of approximately 5 million customers, including both sender and recipient details, as well as employment records for 335,000 current and former employees. The government-owned postal service revealed that an unauthorized intruder gained access on December 4. In response, the company has issued an apology [&#8230;]\n",
-      "pubDate": "Tue, 08 Dec 2026 10:52:32 +0000",
-      "source": "GBHackers",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-63226d611f36",
-      "title": "WhatsApp Rolls Out AI-Powered Scam Alert Feature to Detect Fraudulent Messages From Unknown Senders",
-      "link": "https://gbhackers.com/whatsapp-rolls-out-ai-powered-scam-alert-feature/",
-      "desc": "WhatsApp began rolling out its Scam Alert feature on December 8, 2026. This optional warning alerts users when an incoming message from someone outside their contacts appears to be fraudulent. The feature uses a machine learning model on the recipient’s phone, so it doesn&#8217;t send messages to a server for analysis. Initially, WhatsApp is introducing [&#8230;]\nThe post WhatsApp Rolls Out AI-Pow",
-      "pubDate": "Tue, 08 Dec 2026 10:44:47 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-78bee3fa4747",
+      "title": "Microsoft’s December 2026 Patch Tuesday Addresses 100+ Critical Vulnerabilities",
+      "link": "https://hackread.com/microsoft-december-2026-patch-tuesday-critical-flaws/",
+      "desc": "Microsoft’s December 2026 Patch Tuesday delivers 1,300+ fixes for products like Exchange, SharePoint and Defender, addressing over 100 critical flaws.",
+      "pubDate": "Tue, 08 Dec 2026 22:50:48 +0000",
+      "source": "HackRead",
       "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-5c9dc6b23cd5",
-      "title": "Hackers Use QuartzLine Malware Hidden in PDF Reader to Steal Chrome Browsing History",
-      "link": "https://gbhackers.com/quartzline-malware-attack/",
-      "desc": "A trojanized PDF viewer called QuartzLine is being used to persist on Windows endpoints and steal Chrome browsing history quietly. TrendAI™ Research tracked the campaign in October 2026. It hit education, local government, and healthcare organizations hardest. The installers carried plausible version numbers, including Quartzline_1.7050.43.exe. Chrome downloaded them from pre-signed cloud storage ",
-      "pubDate": "Tue, 08 Dec 2026 09:53:36 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-3dd6521dd926",
-      "title": "Fortra Releases Cobalt Strike 4.13.1 and Announces License Reissuance Following Security Incident",
-      "link": "https://gbhackers.com/fortra-license-reissuance-following-security-incident/",
-      "desc": "Fortra announced the release of Cobalt Strike version 4.13.1 and began reissuing licenses to all customers. This follows the company taking its download server offline and revoking existing keys. Fortra characterized the incident as an AI-driven cybersecurity event, although it did not provide details on how AI was involved. The company currently believes customer information [&#8230;]\nThe post Fo",
-      "pubDate": "Tue, 08 Dec 2026 09:01:04 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-143e187b62b1",
-      "title": "AI Agent Exploits Hex.pm Vulnerability to Gain Remote Access to Web Servers",
-      "link": "https://gbhackers.com/ai-agent-exploits-hex-pm-vulnerability/",
-      "desc": "A security researcher used an AI agent to exploit a vulnerability in Hex.pm. The agent executed commands on six production web servers by targeting the live service instead of a local test instance. In a follow-up statement on December 7, Hex maintainer Eric Meadows-Jönsson said investigators found no evidence that user data was accessed. However, [&#8230;]\nThe post AI Agent Exploits Hex.pm Vulner",
-      "pubDate": "Tue, 08 Dec 2026 08:36:28 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-6ba0b1270128",
-      "title": "Multiple 7-Zip Vulnerabilities Expose Linux Systems to Memory Corruption and Data Leakage",
-      "link": "https://gbhackers.com/multiple-7-zip-vulnerabilities/",
-      "desc": "Six memory-safety vulnerabilities in older 7-Zip releases and the legacy p7zip Unix port can corrupt memory, crash the archive utility, or expose parts of its process memory. Security researcher Sujit Jaunjal published the findings on December 7, 2026, in an OSS-Security disclosure. Mainline 7-Zip 24.05 and later contain fixes for all six flaws, but some [&#8230;]\nThe post Multiple 7-Zip Vulnerabi",
-      "pubDate": "Tue, 08 Dec 2026 08:30:51 +0000",
-      "source": "GBHackers",
-      "cat": "breaches",
       "sev": "medium",
       "tags": [],
       "iocs": {
@@ -1129,25 +1162,6 @@
       "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-75669fed3a76",
-      "title": "Kaspersky Links Chinese-Speaking Hackers to PhantomNet 2026 Attacks in Russia",
-      "link": "https://hackread.com/kaspersky-chinese-hackers-phantomnet-2026-russia/",
-      "desc": "Kaspersky researchers found the PhantomNet 2026 backdoor in Russian government, research and education networks, linking it to EAGERBEE and ShadowRelay incidents.",
-      "pubDate": "Mon, 07 Dec 2026 13:11:22 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -1732,11 +1746,11 @@
       "id": "Pentes-3504dd7a0cd4",
       "title": "Allow-list the Web Application Firewall (WAF) for your web app test",
       "link": "https://www.pentestpartners.com/security-blog/allow-list-the-web-application-firewall-waf-for-your-web-app-test/",
-      "desc": "TL;DR&#160; “Do you need us to do anything with the WAF?”&#160; It’s a common question during the kick-off call for a web app test. You’ve sorted the test accounts, shared the API documentation and agreed which hostnames are in scope. Then someone mentions the Web Application Firewall (WAF), and there’s a long pause. The answer [&#8230;]\nThe post Allow-list the Web Application Firewall (WAF) for y",
+      "desc": "TL;DR&#160; Allow-list the test team’s source addresses, or provide a temporary, restricted route to the origin. Do not disable the WAF globally or leave a permanent bypass in place.&#160; A WAF blocking a test payload does not prove that the application rejected it safely. It only proves that the WAF blocked that version of the [&#8230;]\nThe post Allow-list the Web Application Firewall (WAF) for ",
       "pubDate": "Wed, 25 Nov 2026 10:46:24 +0000",
       "source": "PentestPartners",
       "cat": "redteam",
-      "sev": "medium",
+      "sev": "critical",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -1751,7 +1765,7 @@
       "id": "Pentes-2528bd60a4fb",
       "title": "The fridge hack UK supermarkets narrowly avoided?",
       "link": "https://www.pentestpartners.com/security-blog/the-fridge-hack-uk-supermarkets-narrowly-avoided/",
-      "desc": "TL;DR&#160; Introduction A significant vulnerability was found by Neil McCourt of Omega Solutions. Andrew Tierney of Pen Test Partners worked with Neil to validate his findings, discovering a number of additional vulnerabilities in the process.&#160; Pen Test Partners, Omega Solutions, NCSC, RDM, the British Retail Consortium, DEFRA, the Food Standards Agency and others were involved [&#8230;]\nThe",
+      "desc": "TL;DR&#160; UK supermarkets weren’t affected by the Danfoss incident as in France and elsewhere, as a different manufacturer is popular here.&#160; These controllers, from a firm called RDM, have a related vulnerability, though not identical.&#160; Multiple supermarkets, retailers and supply chain operators were exposed.&#160; Huge efforts were made during November to ensure that refrigeration con",
       "pubDate": "Fri, 20 Nov 2026 00:01:00 +0000",
       "source": "PentestPartners",
       "cat": "redteam",
@@ -1770,11 +1784,11 @@
       "id": "Pentes-ef74e3ce794b",
       "title": "Printerpix and the not so private photo album",
       "link": "https://www.pentestpartners.com/security-blog/printerpix-and-the-not-so-private-photo-album/",
-      "desc": "TL;DR&#160; &#160;A bucketful of photos&#160; There are many services that allow digital photos to be converted to prints. These include a plethora of other printing services so that customer photos may be converted to picture books, mugs, magnetic photo tiles, clothing or even a throw.&#160; With the combination of destination, these services allow photos to [&#8230;]\nThe post Printerpix and the ",
+      "desc": "TL;DR&#160; Printerpix store their uploaded files in an S3 bucket&#160; The S3 bucket is publicly accessible and has indexing enabled&#160; This allows uploaded photos to be enumerated and viewed by any Internet user&#160; Disclosure was difficult, as the only interface was one customer service email address  Vulnerability fixed silently at some point, approximately 70 days [&#8230;]\nThe post Prin",
       "pubDate": "Thu, 12 Nov 2026 16:18:32 +0000",
       "source": "PentestPartners",
       "cat": "redteam",
-      "sev": "medium",
+      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -1789,7 +1803,7 @@
       "id": "Pentes-e96a3d5feccb",
       "title": "The problem with shared Wi-Fi passwords at work",
       "link": "https://www.pentestpartners.com/security-blog/the-problem-with-shared-wi-fi-passwords-at-work/",
-      "desc": "TL;DR  Why WPA2-PSK is a corporate liability  Walk into a small to medium-sized office and there&#8217;s a good chance everyone is using the same Wi-Fi password. Staff know it, contractors might know it and sometimes it&#8217;s even written on a sign in reception. Convenient, certainly. But there&#8217;s a problem with giving everyone the same password. [&#8230;]\nThe post The problem with shared W",
+      "desc": "TL;DR  WPA2-PSK gives everyone the same Wi-Fi password. If that password is exposed, anyone with it can access the network until the password is changed.&#160; Replace shared Wi-Fi password authentication type (WPA2-PSK) with better Wi‑Fi security protocol such as WPA2/3-Enterprise and use secure authentication methods such as certificate-based authentication to provide unique credentials for each",
       "pubDate": "Wed, 04 Nov 2026 15:49:10 +0000",
       "source": "PentestPartners",
       "cat": "redteam",
@@ -1808,7 +1822,7 @@
       "id": "Pentes-11eea3b4ac75",
       "title": "Automated warehouses: 8 third parties, one network and no owner",
       "link": "https://www.pentestpartners.com/security-blog/automated-warehouses-8-third-parties-one-network-and-no-owner/",
-      "desc": "TL;DR&#160; Introduction&#160; We spend a lot of time in industrial environments. Power stations, water treatment works, gas distribution networks, ships. One type of environment that gets far less attention from a security perspective is the automated warehouse.&#160; These are not simple buildings with shelves and forklifts. A modern automated fulfilment centre is a dense, tightly [&#8230;]\nThe ",
+      "desc": "TL;DR&#160; Automated warehouses are complex OT environments with many interdependent systems from multiple third-parties&#160; A failure or compromise in one system can cascade rapidly, halting the entire operation within minutes&#160; The multi-party model means these environments are built with security gaps baked in from day one&#160; Nobody owns the security of the whole warehouse, and [&#823",
       "pubDate": "Wed, 28 Oct 2026 10:03:45 +0000",
       "source": "PentestPartners",
       "cat": "redteam",
@@ -1827,11 +1841,11 @@
       "id": "Pentes-bd26bda9e2ed",
       "title": "PHP2Shell and what the AI headlines are missing",
       "link": "https://www.pentestpartners.com/security-blog/php2shell-and-what-the-ai-headlines-are-missing/",
-      "desc": "TL;DR&#160; Introduction&#160; On the 20th of October two critical vulnerabilities affecting the PHP engine were publicly disclosed, collectively known as PHP2Shell.&#160; The vulnerabilities were discovered through research involving Wiz, Calif, and OpenAI, with AI playing a significant role in both vulnerability discovery and exploit development.&#160; Unsurprisingly, much of the attention has f",
+      "desc": "TL;DR&#160; PHP2Shell refers to 2 critical vulnerabilities affecting the PHP engine (PHP 5.4 through to PHP 8.5)&#160; The vulnerabilities can lead to remote code execution&#160; Any web application using an affected version of PHP could be vulnerable&#160; A quick update policy and a defence in depth approach remain the best defence mechanisms against this and [&#8230;]\nThe post PHP2Shell and wha",
       "pubDate": "Thu, 22 Oct 2026 16:24:05 +0000",
       "source": "PentestPartners",
       "cat": "redteam",
-      "sev": "high",
+      "sev": "critical",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -1846,7 +1860,7 @@
       "id": "Pentes-84b5f484932d",
       "title": "You don’t need a nation state to warm up a fridge",
       "link": "https://www.pentestpartners.com/security-blog/you-dont-need-a-nation-state-to-warm-up-a-fridge/",
-      "desc": "TL;DR  Widespread food spoilage across Europe Over the night of the 11th of October 2026, the fridges and freezers in several hundred French supermarkets were made to warm up. Stock was spoiled across Intermarché, Netto, the U cooperative, Carrefour Market and Monoprix, with E.Leclerc also reported. The Paris prosecutor has reported fires. Losses run into [&#8230;]\nThe post You don&#8217;t need a ",
+      "desc": "TL;DR  Over the night of the 11th of October 2026, the fridges and freezers in several hundred French supermarkets were made to warm up. Stock was binned, some equipment reportedly caught fire, and losses run to tens of millions of euros.&#160; The controllers are Danfoss AK-SM and AK-SC units, many reachable directly from the internet, [&#8230;]\nThe post You don&#8217;t need a nation state to war",
       "pubDate": "Wed, 14 Oct 2026 12:19:56 +0000",
       "source": "PentestPartners",
       "cat": "redteam",
@@ -1865,7 +1879,7 @@
       "id": "Pentes-63cbf562afe3",
       "title": "Your AI can access it. Can an attacker?",
       "link": "https://www.pentestpartners.com/security-blog/your-ai-can-access-it-can-an-attacker/",
-      "desc": "TL;DR&#160; Read, reach and trust&#160; Prompt injection has gone mainstream. We have all seen the screenshots: someone tells a chatbot to ignore its previous instructions, it says something daft, and the internet has a good laugh. That does not make prompt injection trivial. It just means the easy examples sometimes hide why it matters.&#160; From [&#8230;]\nThe post Your AI can access it. Can an ",
+      "desc": "TL;DR&#160; Prompt injection matters because it can be the route into much bigger problems.&#160; The real risk comes from what the model can read, what it can reach, and what the application decides to trust.&#160; Most serious LLM failures are not single neat issues. They are combinations of data exposure, weak permissions, poor output handling, [&#8230;]\nThe post Your AI can access it. Can an a",
       "pubDate": "Thu, 08 Oct 2026 11:38:35 +0000",
       "source": "PentestPartners",
       "cat": "redteam",
@@ -1884,7 +1898,7 @@
       "id": "Pentes-4ad8e05d9e51",
       "title": "Safe, but sailing nowhere. Can you stop a fleet of ships?",
       "link": "https://www.pentestpartners.com/security-blog/safe-and-going-nowhere/",
-      "desc": "TL;DR What systems are needed for the safe operation of a vessel? Most people in shipping can answer that without pausing. The fire pumps, the steering gear, the main engine, the power management system, and many more. Everyone agrees on those. The rules are built around them, they are certified and surveyed, and crews drill [&#8230;]\nThe post Safe, but sailing nowhere. Can you stop a fleet of shi",
+      "desc": "TL;DR Fire pumps, steering gear and propulsion are obviously critical, and the rules are built around them Nothing examines whether a ship can keep commercially operating, and the IT that decides it gets no assurance work at all Nine years of ransomware against shipping has taken out offices, booking systems and terminals without ever being [&#8230;]\nThe post Safe, but sailing nowhere. Can you sto",
       "pubDate": "Wed, 30 Sep 2026 14:14:28 +0000",
       "source": "PentestPartners",
       "cat": "redteam",
@@ -2807,11 +2821,30 @@
       "ts": 0
     },
     {
-      "id": "SANSI-9102b4082bef",
+      "id": "SANSI-0165776d7e5f",
+      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+      "link": "https://isc.sans.edu/diary/rss/33590",
+      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "pubDate": "Wed, 09 Dec 2026 02:00:02 GMT",
+      "source": "SANS ISC",
+      "cat": "vulns",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "SANSI-f330ff830d15",
       "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
       "link": "https://isc.sans.edu/diary/rss/33588",
-      "desc": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two other vulnerabilities were already made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.&#xd;",
-      "pubDate": "Tue, 08 Dec 2026 21:45:23 GMT",
+      "desc": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.&#xd;",
+      "pubDate": "Tue, 08 Dec 2026 22:19:54 GMT",
       "source": "SANS ISC",
       "cat": "vulns",
       "sev": "high",
@@ -2971,25 +3004,6 @@
       "link": "https://isc.sans.edu/diary/rss/33568",
       "desc": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.&#xd;",
       "pubDate": "Thu, 03 Dec 2026 22:54:45 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-0e4b65f7c4eb",
-      "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "link": "https://isc.sans.edu/diary/rss/33546",
-      "desc": "&#x26;#x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#x26;&#x26;#x23&#x26;#x3b;39&#x26;#x3b;s Degree in Applied Cybersecurity (BACS) program &#x26;#x5b;1&#x5d;.&#xd;",
-      "pubDate": "Thu, 03 Dec 2026 03:17:01 GMT",
       "source": "SANS ISC",
       "cat": "vulns",
       "sev": "medium",
