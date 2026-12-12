@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T21:15:12.495917+00:00",
-  "sources_ok": 14,
+  "generated_at": "2026-12-12T11:21:54.621977+00:00",
+  "sources_ok": 15,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -90,8 +89,46 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 180,
+  "total": 190,
   "articles": [
+    {
+      "id": "TheHa-870d6dfc564c",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "desc": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "pubDate": "Sat, 12 Dec 2026 15:40:06 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-6176b50eb51f",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "desc": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
+      "pubDate": "Sat, 12 Dec 2026 15:14:28 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-625176a6e834",
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
@@ -375,44 +412,6 @@
       "ts": 0
     },
     {
-      "id": "TheHa-e986ff668466",
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-      "desc": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.\n\nThe attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
-      "pubDate": "Thu, 10 Dec 2026 23:13:18 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-2ccd21e11f90",
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "desc": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.\n\nHis exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches.\n\nThe flaws sit in how the kernel handles network",
-      "pubDate": "Thu, 10 Dec 2026 21:53:21 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
       "id": "Krebs-85b87d7f42cb",
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
@@ -603,6 +602,25 @@
       "ts": 0
     },
     {
+      "id": "Securi-f68e9a695823",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "desc": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.\nThe post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek.",
+      "pubDate": "Sat, 12 Dec 2026 10:06:50 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Securi-cff8d163eaa3",
       "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
       "link": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
@@ -781,14 +799,90 @@
       "ts": 0
     },
     {
-      "id": "Securi-838bc885061f",
-      "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-      "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-      "desc": "The information of White House personnel, federal judges and congressional staff was compromised.\nThe post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek.",
-      "pubDate": "Fri, 11 Dec 2026 08:15:39 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "medium",
+      "id": "GBHack-53a8ec429faf",
+      "title": "Russian Hackers Deploy ShadowWraith and FrostyStash Malware to Maintain Covert Access to Windows Systems",
+      "link": "https://gbhackers.com/deploy-shadowwraith-and-frostystash-malware/",
+      "desc": "Russia’s Secret Blizzard espionage operation uses two distinct .NET malware families to maintain covert access to Windows systems. ShadowWraith compiles operator-supplied code in memory, while FrostyStash distributes command execution and network communications across separate processes. The findings expand Microsoft’s analysis of the group’s modular peer-to-peer botnet, Kazuar, and show how its o",
+      "pubDate": "Sat, 12 Dec 2026 06:23:00 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-eda021837d10",
+      "title": "New COBA Malware Hides Inside Microsoft-Signed DLLs to Target Ukrainian Government and Defense Organizations",
+      "link": "https://gbhackers.com/coba-malware-microsoft-signed-dlls/",
+      "desc": "A newly uncovered phishing campaign targets Ukrainian government and defense organizations with COBA, a Windows backdoor concealed inside Microsoft-signed Visual C++ runtime DLLs. Active since at least September 2026, the operation evolved from PowerShell downloaders to a native implant that receives commands over encrypted WebSocket connections. In its December 10 report, ExaTrack identified thre",
+      "pubDate": "Sat, 12 Dec 2026 06:14:07 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-1184bd0d0671",
+      "title": "Hackers Deploy RMM Malware to Steal Passwords and Bypass MFA on Windows Systems",
+      "link": "https://gbhackers.com/rmm-malware-steal-passwords-windows/",
+      "desc": "A newly disclosed custom remote monitoring and management (RMM) malware framework harvests Windows credentials and gives operators covert desktop access. In its December 9 report, the Cyderes team identified approximately 200 real infected hosts across several countries. The exposed operator panel listed more than 30,000 registered agents, including sandbox instances, so registrations are not a [&",
+      "pubDate": "Sat, 12 Dec 2026 05:47:59 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-cd0ad8b124cb",
+      "title": "Ryanair Data Breach Exposes Personal and Booking Details of 500,000 Passengers",
+      "link": "https://gbhackers.com/ryanair-data-breach/",
+      "desc": "Ryanair confirmed on Friday, December 11, 2026, that a breach at third-party payment service provider APEXX exposed personal data belonging to approximately 500,000 passengers. The affected records included passenger names, contact details, and booking reference numbers. Ryanair said no payment information was accessed and that the incident occurred within APEXX’s environment, not within the airli",
+      "pubDate": "Sat, 12 Dec 2026 05:33:32 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-8df8b53fccdf",
+      "title": "Deloitte Data Breach Exposes Sensitive US Employee Payroll Information",
+      "link": "https://gbhackers.com/deloitte-data-breach/",
+      "desc": "Deloitte confirmed on December 11 that an unauthorized third party accessed internal data linked to US employee payroll records, exposing personal information about some staff. The accounting and consulting firm said the incident did not affect clients or client systems. Deloitte did not disclose how many employees were affected or which data fields were involved. [&#8230;]\nThe post Deloitte Data ",
+      "pubDate": "Sat, 12 Dec 2026 05:25:26 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -895,81 +989,12 @@
       "ts": 0
     },
     {
-      "id": "GBHack-9de9484ab115",
-      "title": "New Lattice Malware Lets Hackers Take Remote Control of Windows PCs and Steal Passwords",
-      "link": "https://gbhackers.com/lattice-malware-attack/",
-      "desc": "A previously undocumented Windows loader called Lattice is delivering remote access Trojans (RATs) to compromised PCs. Malwarebytes researchers say it lets attackers watch screens, copy files, and capture keystrokes. Lattice is written mainly in C and Go and arrives through several wrappers, including MSI, BAT, HTA, Deno and Node.js scripts. Comments in the source code [&#8230;]\nThe post New Latti",
-      "pubDate": "Fri, 11 Dec 2026 08:44:26 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-dc3abaeb5111",
-      "title": "Critical Hikvision Vulnerabilities Allow Remote Command Execution Without Authentication",
-      "link": "https://gbhackers.com/critical-hikvision-vulnerabilities/",
-      "desc": "Hikvision disclosed four vulnerabilities in HikCentral Professional, including a critical flaw that enables remote attackers to execute arbitrary commands without authentication. Another access control issue can grant administrative permissions without requiring a login. The Hikvision Security Response Center detailed these issues in advisory HSRC-202612-01 and recommended that customers obtain pa",
-      "pubDate": "Fri, 11 Dec 2026 08:38:49 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-73cf6e910490",
-      "title": "pgAdmin 4 Discloses 14 Vulnerabilities Allowing Authentication Bypass and Credential Theft",
-      "link": "https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/",
-      "desc": "The pgAdmin Development Team released version 9.20 of pgAdmin 4 on December 10, 2026. This update addresses 14 vulnerabilities in the open-source graphical management tool for PostgreSQL, identified as CVE-2026-145782 through CVE-2026-145795. These vulnerabilities could allow attackers to bypass authentication, access another user&#8217;s secrets, or execute operating system commands under certain",
-      "pubDate": "Fri, 11 Dec 2026 08:27:26 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-145795",
-          "cls": "cve"
-        },
-        {
-          "t": "CVE-2026-145782",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-145795",
-          "CVE-2026-145782"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-09d27e8f8bae",
-      "title": "Hackers Upgrade PhantomPulse Malware to Run Hidden PowerShell Commands on Windows",
-      "link": "https://gbhackers.com/phantompulse-malware-attack/",
-      "desc": "The operators of PHANTOMPULSE, a Windows remote access trojan, have patched the flaw that let defenders hijack its command-and-control (C2) channel. They also added a PowerShell capability that runs inside the implant&#8217;s own process, so powershell.exe never appears in the process tree. Elastic Security Labs documented the changes after its earlier research exposed the weakness. [&#8230;]\nThe ",
-      "pubDate": "Fri, 11 Dec 2026 07:05:50 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-8968ed9196ee",
+      "title": "Google: China-Linked PLUME CASTLE Hackers Deploy Update-Resistant Malware",
+      "link": "https://hackread.com/google-china-plume-castle-hackers-update-malware/",
+      "desc": "Google reveals how China-linked PLUME CASTLE hackers deploy malware that survives Citrix NetScaler firmware updates and targets corporate Windows servers.",
+      "pubDate": "Fri, 11 Dec 2026 19:31:04 +0000",
+      "source": "HackRead",
       "cat": "malware",
       "sev": "high",
       "tags": [],
@@ -983,12 +1008,164 @@
       "ts": 0
     },
     {
-      "id": "GBHack-2691c3def995",
-      "title": "VAPOR PANDA Uses ARTEX AI to Automate Exploits, Steal Credentials, and Deploy Backdoors",
-      "link": "https://gbhackers.com/vapor-panda-cyberattacks/",
-      "desc": "The China-nexus adversary VAPOR PANDA has widened its use of the ARTEX agentic offensive framework. It now targets about 290 organizations in nearly 60 countries and territories, which makes it one of the largest agentic framework campaigns to date. The original October 2026 report described activity starting October 17 against more than 200 organizations. That [&#8230;]\nThe post VAPOR PANDA Uses ",
-      "pubDate": "Fri, 11 Dec 2026 06:14:59 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-ed1cdff93815",
+      "title": "‘God Mode’ Border System Flaws Exposed Millions of Travel Records in 6 Countries",
+      "link": "https://hackread.com/god-mode-border-system-flaws-exposed-travel-records/",
+      "desc": "God Mode border system flaws exposed millions of traveler records across six countries, including those of Bill Gates, Sam Altman and other public figures.",
+      "pubDate": "Fri, 11 Dec 2026 16:14:05 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-a9dc9bdfb347",
+      "title": "Hackers Target Unemployment Systems in 17 US States, Disrupt Online Portals",
+      "link": "https://hackread.com/hackers-unemployment-systems-us-states-disrupt-portals/",
+      "desc": "Cyberattacks hit unemployment systems in 17 US states, forcing portal shutdowns, exposing claimant data and prompting a federal fraud investigation.",
+      "pubDate": "Fri, 11 Dec 2026 15:24:20 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-1940860d30d2",
+      "title": "Getty Images Loses UK Copyright Appeal Against Stability AI",
+      "link": "https://hackread.com/getty-images-loses-uk-copyright-appeal-stability-ai/",
+      "desc": "Getty Images loses its UK copyright appeal against Stability AI as the court rules that distributing Stable Diffusion does not infringe its copyright.",
+      "pubDate": "Fri, 11 Dec 2026 13:55:10 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-e469f897ab3e",
+      "title": "How Virtual Brand Hosts Are Changing the Economics of Content Production",
+      "link": "https://hackread.com/virtual-brand-hosts-conomics-of-content-production/",
+      "desc": "Sit inside a creative planning meeting at almost any consumer brand right now, and you will hear the&#8230;",
+      "pubDate": "Thu, 10 Dec 2026 20:31:30 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-9b000ffac45b",
+      "title": "Hackers Exploit Critical NemesIIS Flaw to Breach Microsoft IIS Servers",
+      "link": "https://hackread.com/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers/",
+      "desc": "Attackers are exploiting the critical NemesIIS flaw in Microsoft IIS. See which servers need patching and how to check for signs of a past compromise.",
+      "pubDate": "Thu, 10 Dec 2026 19:24:47 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-12a2ed089ffc",
+      "title": "Why Motion Has Become the Baseline Language of Modern Brand Storytelling",
+      "link": "https://hackread.com/motion-baseline-language-modern-brand-storytelling/",
+      "desc": "See how brands use motion design to show products, guide viewers and keep a consistent style on websites, in apps and on social feeds without clutter.",
+      "pubDate": "Thu, 10 Dec 2026 18:17:20 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-f1e5385b5c93",
+      "title": "Hackers Pose as Unhappy Customers in Emails to Deliver PureHVNC Malware",
+      "link": "https://hackread.com/hackers-pose-customers-emails-purehvnc-malware/",
+      "desc": "Fake customer complaint emails use bogus Google Drive links to deliver PureHVNC, giving attackers remote access to Windows PCs if the download is run.",
+      "pubDate": "Thu, 10 Dec 2026 17:41:40 +0000",
+      "source": "HackRead",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-6040b4573cad",
+      "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+      "link": "https://hackread.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/",
+      "desc": "Toronto, Canada, 10th December 2026, CyberNewswire",
+      "pubDate": "Thu, 10 Dec 2026 17:30:06 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-1efaae335f3e",
+      "title": "How to Protect Your Investment Accounts From Cyber Theft",
+      "link": "https://hackread.com/how-to-protect-investment-accounts-cyber-theft/",
+      "desc": "Learn how to protect your investment accounts from phishing and SIM swaps, keep crypto keys offline and respond to unauthorised trades or withdrawals.",
+      "pubDate": "Thu, 10 Dec 2026 16:56:48 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "high",
       "tags": [],
@@ -2351,18 +2528,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109619",
-          "CVE-2026-109618"
+          "CVE-2026-109618",
+          "CVE-2026-109619"
         ],
         "ips": [],
         "hashes": []
@@ -2769,18 +2946,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-105519",
+          "t": "CVE-2026-142748",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-142748",
+          "t": "CVE-2026-105519",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-105519",
-          "CVE-2026-142748"
+          "CVE-2026-142748",
+          "CVE-2026-105519"
         ],
         "ips": [],
         "hashes": []
@@ -2854,6 +3031,25 @@
       "pubDate": "Wed, 09 Dec 2026 02:00:02 GMT",
       "source": "SANS ISC",
       "cat": "vulns",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Schnei-8f6b28f7547c",
+      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+      "desc": "Nice photo.\nAs usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.\nBlog moderation policy.",
+      "pubDate": "2026-12-11T22:06:33Z",
+      "source": "Schneier",
+      "cat": "tools",
       "sev": "medium",
       "tags": [],
       "iocs": {
@@ -3026,25 +3222,6 @@
       "source": "Schneier",
       "cat": "tools",
       "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Schnei-4236c05d48a8",
-      "title": "Location Detection Using Quantum Mechanics",
-      "link": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-      "desc": "Totally impractical, but interesting:\nHere&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each verifier sends random bits to the locati",
-      "pubDate": "2026-12-02T12:04:37Z",
-      "source": "Schneier",
-      "cat": "tools",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -3294,18 +3471,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109619",
-          "CVE-2026-109618"
+          "CVE-2026-109618",
+          "CVE-2026-109619"
         ],
         "ips": [],
         "hashes": []
