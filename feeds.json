@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:27:23.101120+00:00",
+  "generated_at": "2026-12-17T23:47:30.952724+00:00",
   "sources_ok": 15,
   "sources_total": 20,
   "source_status": {
@@ -91,6 +91,25 @@
   },
   "total": 190,
   "articles": [
+    {
+      "id": "TheHa-22813f05d5a7",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "desc": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.\n\nThe project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "pubDate": "Fri, 18 Dec 2026 01:18:21 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-283e251a044a",
       "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
@@ -356,32 +375,6 @@
       "iocs": {
         "cves": [
           "CVE-2026-142383"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-043aebde9c09",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "desc": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
-      "pubDate": "Thu, 17 Dec 2026 00:56:51 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-145930",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-145930"
         ],
         "ips": [],
         "hashes": []
@@ -996,6 +989,25 @@
       "ts": 0
     },
     {
+      "id": "HackRe-dae7caa303e2",
+      "title": "Booking.com Warns Passport and ID Data Is at Risk After Vendor Breach",
+      "link": "https://hackread.com/booking-com-passport-id-data-risk-after-vendor-breach/",
+      "desc": "Booking.com warns customers that passport details, ID images and verification results may have been accessed in a breach at a third-party ID provider.",
+      "pubDate": "Thu, 17 Dec 2026 23:43:17 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "HackRe-db4c65956763",
       "title": "5 Cyber Range Platforms to Consider in 2026",
       "link": "https://hackread.com/cyber-range-platforms-2026/",
@@ -1156,25 +1168,6 @@
       "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-525b53779e1e",
-      "title": "Top UK Brands The Range, Gumtree, Travelodge and Sainsbury’s Disclose Breaches",
-      "link": "https://hackread.com/uk-brands-range-travelodge-gumtree-sainsburys-breaches/",
-      "desc": "UK data breach disclosures involve The Range, Wilko, Homebase, Bathstore, Travelodge, Premier Inn, Sainsbury’s, AJ Bell, Tesco, Gumtree and Hargreaves Lansdown.",
-      "pubDate": "Wed, 16 Dec 2026 13:01:25 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -3454,18 +3447,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109619",
-          "CVE-2026-109618"
+          "CVE-2026-109618",
+          "CVE-2026-109619"
         ],
         "ips": [],
         "hashes": []
