@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:57:55.503841+00:00",
+  "generated_at": "2026-12-17T20:27:23.101120+00:00",
   "sources_ok": 15,
   "sources_total": 20,
   "source_status": {
@@ -92,8 +92,27 @@
   "total": 190,
   "articles": [
     {
-      "id": "TheHa-d444b25ce913",
-      "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+      "id": "TheHa-283e251a044a",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "desc": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "pubDate": "Fri, 18 Dec 2026 00:25:47 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-b5d2eba46635",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
       "desc": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
       "pubDate": "Thu, 17 Dec 2026 20:25:00 +0530",
@@ -228,11 +247,11 @@
       "id": "TheHa-799aa0a04fbe",
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
       "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "desc": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\n\"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+      "desc": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years.\n\n\"These releases are part of PHP's",
       "pubDate": "Thu, 17 Dec 2026 14:17:35 +0530",
       "source": "The Hacker News",
       "cat": "threats",
-      "sev": "medium",
+      "sev": "critical",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -363,32 +382,6 @@
       "iocs": {
         "cves": [
           "CVE-2026-145930"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-b681c6a00021",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "desc": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.\n\nThe company said it learned of the attacks in",
-      "pubDate": "Thu, 17 Dec 2026 00:19:03 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-131524",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-131524"
         ],
         "ips": [],
         "hashes": []
@@ -575,6 +568,25 @@
       "desc": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised ",
       "pubDate": "Tue, 03 Nov 2026 02:24:31 +0000",
       "source": "Krebs on Security",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-fb4979f22f85",
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "desc": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.\nThe post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek.",
+      "pubDate": "Thu, 17 Dec 2026 18:35:51 +0000",
+      "source": "SecurityWeek",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
@@ -780,12 +792,31 @@
       "ts": 0
     },
     {
-      "id": "Securi-9eeb78b62aa1",
-      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-      "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-      "desc": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details.\nThe post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.",
-      "pubDate": "Wed, 16 Dec 2026 12:30:20 +0000",
-      "source": "SecurityWeek",
+      "id": "GBHack-30c9a7958334",
+      "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+      "link": "https://gbhackers.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+      "desc": "New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. OffSec, the world’s leading provider of cybersecurity training and certifications, expects that [&#8230;]\nThe post OffSec Offer",
+      "pubDate": "Thu, 17 Dec 2026 15:32:27 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-cb745055d3f4",
+      "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+      "link": "https://gbhackers.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
+      "desc": "Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of devices assessed. AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to [&#8230;]\nThe post AI",
+      "pubDate": "Thu, 17 Dec 2026 15:32:05 +0000",
+      "source": "GBHackers",
       "cat": "threats",
       "sev": "high",
       "tags": [],
@@ -965,24 +996,17 @@
       "ts": 0
     },
     {
-      "id": "GBHack-fa2e5c3eae75",
-      "title": "Critical SAP NetWeaver Authentication Bypass Vulnerability Actively Exploited in the Wild",
-      "link": "https://gbhackers.com/critical-sap-netweaver-authentication-bypass-vulnerability/",
-      "desc": "Attackers are actively targeting CVE-2026-120017, a critical authentication bypass in the SAML 2.0 service provider used by SAP NetWeaver AS ABAP and ABAP Platform. The flaw carries a maximum CVSS score of 10.0 and can let an unauthenticated attacker impersonate an existing ABAP user, including a privileged administrator. SAP released a fix through Security Note [&#8230;]\nThe post Critical SAP Net",
-      "pubDate": "Thu, 17 Dec 2026 11:14:46 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-db4c65956763",
+      "title": "5 Cyber Range Platforms to Consider in 2026",
+      "link": "https://hackread.com/cyber-range-platforms-2026/",
+      "desc": "Compare five cyber range platforms for SOC teams, from live-fire team exercises to instructor-led missions, and learn how to build a readiness program.",
+      "pubDate": "Thu, 17 Dec 2026 18:51:19 +0000",
+      "source": "HackRead",
       "cat": "threats",
-      "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-120017",
-          "cls": "cve"
-        }
-      ],
+      "sev": "medium",
+      "tags": [],
       "iocs": {
-        "cves": [
-          "CVE-2026-120017"
-        ],
+        "cves": [],
         "ips": [],
         "hashes": []
       },
@@ -991,12 +1015,12 @@
       "ts": 0
     },
     {
-      "id": "GBHack-b17659796c83",
-      "title": "Hackers Steal 896GB of Data From Five Clinics, Destroy Databases and Expose Patient Records",
-      "link": "https://gbhackers.com/896gb-of-data-stolen/",
-      "desc": "A threat actor operating under the WhiteArmor extortion brand stole about 896 GB from five Colombian healthcare institutions. All five run the same electronic health record platform, UROSOFT. Between 6 and 19 November 2026 the operator exfiltrated patient data and then destroyed the databases and backups of three victims. The attacker&#8217;s server held records on [&#8230;]\nThe post Hackers Steal",
-      "pubDate": "Thu, 17 Dec 2026 11:14:32 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-67a45145939f",
+      "title": "Fake Holiday Party Invites Are Tricking Windows Users Into Installing ScreenConnect",
+      "link": "https://hackread.com/fake-holiday-party-invites-windows-users-screenconnect/",
+      "desc": "Fake Paperless Post, Evite and Punchbowl invitations are distributing legitimate ScreenConnect installers, allowing attackers to access victims' Windows PCs.",
+      "pubDate": "Thu, 17 Dec 2026 17:09:12 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "high",
       "tags": [],
@@ -1150,44 +1174,6 @@
       "pubDate": "Wed, 16 Dec 2026 13:01:25 +0000",
       "source": "HackRead",
       "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-1e3472a70f3e",
-      "title": "Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk",
-      "link": "https://hackread.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/",
-      "desc": "NEW YORK CITY, NY, 16th December 2026, CyberNewswire",
-      "pubDate": "Wed, 16 Dec 2026 12:35:06 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-bbb9d37e746e",
-      "title": "NemesIIS Attacks: Logs Show 150 Web Shells on 92 Servers, Including US Govt Systems",
-      "link": "https://hackread.com/nemesiis-logs-web-shells-servers-us-govt-systems/",
-      "desc": "Attackers exploiting NemesIIS planted 150 web shells on 92 servers, among them US government systems, according to attacker logs reviewed by SOCRadar.",
-      "pubDate": "Tue, 15 Dec 2026 18:42:45 +0000",
-      "source": "HackRead",
-      "cat": "threats",
       "sev": "high",
       "tags": [],
       "iocs": {
