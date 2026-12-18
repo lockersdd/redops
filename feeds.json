@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:41:26.350183+00:00",
+  "generated_at": "2026-12-18T20:57:50.550726+00:00",
   "sources_ok": 15,
   "sources_total": 20,
   "source_status": {
@@ -91,6 +91,51 @@
   },
   "total": 190,
   "articles": [
+    {
+      "id": "TheHa-e4bd3c77f133",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "desc": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "pubDate": "Fri, 18 Dec 2026 23:15:31 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-d6407a8ed0ca",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "desc": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\nThe list of exploited vulnerabilities is below -\n\n\n  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "pubDate": "Fri, 18 Dec 2026 23:14:35 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-146888",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-146888"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-204e0249d63c",
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -353,44 +398,6 @@
       "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
       "desc": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
       "pubDate": "Thu, 17 Dec 2026 20:25:00 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-3c1f33814c70",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "desc": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.\n\nAt the heart of the attack lie AI agent skills,",
-      "pubDate": "Thu, 17 Dec 2026 20:19:19 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-901104f2a6de",
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "desc": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.\n\nEthereum's developers are",
-      "pubDate": "Thu, 17 Dec 2026 19:54:20 +0530",
       "source": "The Hacker News",
       "cat": "threats",
       "sev": "high",
@@ -1003,6 +1010,44 @@
       "ts": 0
     },
     {
+      "id": "HackRe-167e8803acff",
+      "title": "1Password Says Fake Job Interview Led to November Data Breach",
+      "link": "https://hackread.com/1password-fake-job-interview-november-data-breach/",
+      "desc": "1Password says a fake job interview led to its November data breach. The attacker stole customer account records, but encrypted vaults were left untouched.",
+      "pubDate": "Fri, 18 Dec 2026 19:51:54 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-77b93a5d9b5f",
+      "title": "Hackers Pose as IT Support on Microsoft Teams to Steal SharePoint Files",
+      "link": "https://hackread.com/hackers-it-support-microsoft-teams-sharepoint-files/",
+      "desc": "Fake IT support calls on Microsoft Teams led to SharePoint data theft at two organisations. Cynet found signs of Microsoft 365 sessions being reused.",
+      "pubDate": "Fri, 18 Dec 2026 17:31:56 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "HackRe-c35fc7cf411b",
       "title": "DOJ Confirms Cyberattack on Legacy System; Researchers Link It to NemesIIS",
       "link": "https://hackread.com/doj-cyberattack-legacy-system-nemesiis/",
@@ -1144,44 +1189,6 @@
       "source": "HackRead",
       "cat": "threats",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-a6e1c8bc282a",
-      "title": "Trend Micro Resets Partner Portal Passwords After NemesIIS Breach",
-      "link": "https://hackread.com/trend-micro-partner-portal-passwords-nemesiis-breach/",
-      "desc": "Trend Micro reset all affected partner portal passwords after a NemesIIS attack exposed customer names, company names, email addresses, and usernames.",
-      "pubDate": "Thu, 17 Dec 2026 11:36:12 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-4b7ca4bb9a31",
-      "title": "The Blind Spot in Rapid Releases That Leaves Apps Exposed",
-      "link": "https://hackread.com/blind-spot-rapid-releases-leaves-apps-exposed/",
-      "desc": "Fast releases can miss security regressions in unchanged code. Learn how to test shared components and critical user flows without delaying a release.",
-      "pubDate": "Wed, 16 Dec 2026 21:10:00 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -2558,6 +2565,25 @@
       "ts": 0
     },
     {
+      "id": "Malwar-5faf9683e806",
+      "title": "A not-so-secret key exposed every Govee smart device on the planet",
+      "link": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+      "desc": "From smart lights to kettles and water timers, 37.6 million Govee devices were vulnerable to remote takeover.",
+      "pubDate": "Fri, 18 Dec 2026 17:10:47 GMT",
+      "source": "Malwarebytes",
+      "cat": "malware",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Malwar-4c6fc2b088fc",
       "title": "Booking.com data breach puts customers’ passports and IDs at risk",
       "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
@@ -2813,25 +2839,6 @@
       "source": "Malwarebytes",
       "cat": "malware",
       "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Malwar-4da6ff7c2791",
-      "title": "Ledger flaw could let attackers spend your bitcoin remotely",
-      "link": "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely",
-      "desc": "Ledger says some bitcoin owners need to move their funds, even if they’ve already updated the app. Here’s who’s affected.",
-      "pubDate": "Mon, 14 Dec 2026 12:28:52 GMT",
-      "source": "Malwarebytes",
-      "cat": "malware",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
