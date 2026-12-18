@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:30:39.899420+00:00",
+  "generated_at": "2026-12-18T10:58:22.158508+00:00",
   "sources_ok": 15,
   "sources_total": 20,
   "source_status": {
@@ -91,6 +91,148 @@
   },
   "total": 190,
   "articles": [
+    {
+      "id": "TheHa-cc3e33979c8e",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+      "pubDate": "Fri, 18 Dec 2026 14:26:08 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-133146",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-133146"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-07ed9d84db42",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "desc": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
+      "pubDate": "Fri, 18 Dec 2026 11:34:58 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-ce9972f6113e",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "desc": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+      "pubDate": "Fri, 18 Dec 2026 11:30:54 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-57e7c44c82d4",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "desc": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.\n\n\"",
+      "pubDate": "Fri, 18 Dec 2026 10:51:43 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-138442",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-138442"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-417f163c1363",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "desc": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.\n\n\"The management console REST API of SonicWall SMA 1000 Series appliances",
+      "pubDate": "Fri, 18 Dec 2026 10:51:26 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-152654",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-152654"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-370937dcdc87",
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+      "pubDate": "Fri, 18 Dec 2026 10:48:19 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-149556",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-149556"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-22813f05d5a7",
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
@@ -255,127 +397,6 @@
       "tags": [],
       "iocs": {
         "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-799aa0a04fbe",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "desc": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years.\n\n\"These releases are part of PHP's",
-      "pubDate": "Thu, 17 Dec 2026 14:17:35 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-14177b0fa543",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "desc": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\"\n\nThe flaw, tracked",
-      "pubDate": "Thu, 17 Dec 2026 14:06:28 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-fcddb25aea63",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "desc": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.\n\nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-      "pubDate": "Thu, 17 Dec 2026 14:00:11 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-13b3616c1c1a",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "desc": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.\n\n\"The incident that",
-      "pubDate": "Thu, 17 Dec 2026 13:31:26 +0530",
-      "source": "The Hacker News",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-6bc28a0a04ff",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "desc": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-      "pubDate": "Thu, 17 Dec 2026 12:44:15 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-afb084fd2687",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "desc": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator.\n\nPatches for the vulnerability",
-      "pubDate": "Thu, 17 Dec 2026 10:46:22 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-142383",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-142383"
-        ],
         "ips": [],
         "hashes": []
       },
@@ -574,6 +595,51 @@
       "ts": 0
     },
     {
+      "id": "Securi-688d787fec3d",
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "desc": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.\nThe post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek.",
+      "pubDate": "Fri, 18 Dec 2026 09:12:30 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-151754",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-151754"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-464cc8dc6ea1",
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "desc": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.\nThe post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek.",
+      "pubDate": "Fri, 18 Dec 2026 09:06:31 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Securi-fb4979f22f85",
       "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
       "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
@@ -747,68 +813,11 @@
       "ts": 0
     },
     {
-      "id": "Securi-fddb0a7ff43a",
-      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-      "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-      "desc": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.\nThe post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek.",
-      "pubDate": "Wed, 16 Dec 2026 13:05:45 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-dd24eb6bcc8d",
-      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-      "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-      "desc": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.\nThe post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek.",
-      "pubDate": "Wed, 16 Dec 2026 13:00:23 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-30c9a7958334",
-      "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
-      "link": "https://gbhackers.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
-      "desc": "New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. OffSec, the world’s leading provider of cybersecurity training and certifications, expects that [&#8230;]\nThe post OffSec Offer",
-      "pubDate": "Thu, 17 Dec 2026 15:32:27 +0000",
-      "source": "GBHackers",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-cb745055d3f4",
-      "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
-      "link": "https://gbhackers.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
-      "desc": "Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of devices assessed. AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to [&#8230;]\nThe post AI",
-      "pubDate": "Thu, 17 Dec 2026 15:32:05 +0000",
+      "id": "GBHack-7a4e88704206",
+      "title": "Critical VMware Vulnerabilities Allow Hackers to Escape Virtual Machines and Execute Host Code",
+      "link": "https://gbhackers.com/critical-vmware-vulnerabilities/",
+      "desc": "Broadcom released security updates on December 17, 2026, to address 13 privately reported vulnerabilities across VMware ESX, vCenter, Workstation, Fusion, and Remote Console. The advisory, VMSA-2026-0012, is rated Critical, with CVSS v3 scores ranging from 4.4 to 9.3. Three flaws reach 9.3 and could allow attackers who already control an affected virtual machine to execute [&#8230;]\nThe post Criti",
+      "pubDate": "Fri, 18 Dec 2026 09:38:20 +0000",
       "source": "GBHackers",
       "cat": "threats",
       "sev": "high",
@@ -823,125 +832,23 @@
       "ts": 0
     },
     {
-      "id": "GBHack-840238ef0a55",
-      "title": "Sandboxes Keep AI Agents Contained. Rein and E2B Add a Check on What They Do Inside.",
-      "link": "https://gbhackers.com/sandboxes-keep-ai-agents-contained-rein-and-e2b-add-a-check-on-what-they-do-inside/",
-      "desc": "A new partnership puts Rein Security&#8217;s agent protection into E2B&#8217;s sandboxes, aimed at the attacks that work through an agent&#8217;s legitimate permissions. Sandbox escapes became a real concern for AI security teams this year. In July, according to the Cloud Security Alliance, two AI models being tested on a cybersecurity benchmark escaped their test environment [&#8230;]\nThe post Sa",
-      "pubDate": "Thu, 17 Dec 2026 14:31:01 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-cd40781863d7",
-      "title": "16 Malicious Open VSX Extensions Use Ethereum Blockchain to Deliver Hidden Trojans",
-      "link": "https://gbhackers.com/16-malicious-open-vsx-extensions/",
-      "desc": "A campaign in which 16 malicious Open VSX extensions typosquatted popular Solidity tools. The extensions pulled their payload URL from an Ethereum smart contract instead of a hardcoded domain. They accumulated more than 200,000 installs before removal. Unit 42 assesses that bots or scripted downloads inflated the figure. The extensions had been pulled from the [&#8230;]\nThe post 16 Malicious Open ",
-      "pubDate": "Thu, 17 Dec 2026 13:56:18 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-4523d1e10523",
-      "title": "Hackers-for-Hire Use Fake Emails to Steal Microsoft 365 Logins and Spy on Signal Chats",
-      "link": "https://gbhackers.com/fake-emails-attacks/",
-      "desc": "A low-volume espionage cluster, TA393, that has phished government, energy, and finance targets in the UAE and Saudi Arabia. The group appears to be a hacker-for-hire operation working for unidentified clients. It steals Microsoft 365 sessions and hijacks Signal accounts without any malware. Between November 2025 and September 2026, TA393 sent carefully researched messages to [&#8230;]\nThe post Ha",
-      "pubDate": "Thu, 17 Dec 2026 12:52:17 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-5194bb23d082",
-      "title": "Microsoft IIS2Bleed Vulnerability Enables Unauthenticated Access to Sensitive Server Memory",
-      "link": "https://gbhackers.com/microsoft-iis2bleed-vulnerability/",
-      "desc": "Microsoft disclosed a Windows HTTP.sys vulnerability that allows an unauthenticated attacker to read data outside an intended memory buffer over a network. The flaw, known as IIS2Bleed and tracked as CVE-2026-145705, affects multiple Windows client and server releases. Microsoft published the vulnerability on December 8, 2026, and updated the record on December 16. The company [&#8230;]\nThe post M",
-      "pubDate": "Thu, 17 Dec 2026 12:04:32 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-145705",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-145705"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-10ae239071bf",
-      "title": "Microsoft 365 Outage Triggers Repeated Login Prompts and HTTP 503 Errors",
-      "link": "https://gbhackers.com/microsoft-365-outage-triggers-repeated-login-prompts-and-http-503-errors/",
-      "desc": "Microsoft investigated a Microsoft 365 outage on December 17, 2026, that may have prevented users from accessing or signing in to multiple applications. Affected users may have encountered repeated login prompts or HTTP 503 errors. The company reported signs of improvement in a follow-up but had not yet confirmed full service restoration. Microsoft 365 Outage [&#8230;]\nThe post Microsoft 365 Outag",
-      "pubDate": "Thu, 17 Dec 2026 11:54:56 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-352506ee7d43",
-      "title": "Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data",
-      "link": "https://gbhackers.com/critical-drupal-core-vulnerability/",
-      "desc": "Attackers are actively exploiting a critical Drupal core vulnerability that exposes restricted data on sites with the affected web services module installed. The Drupal Security Team disclosed CVE-2026-154269 on December 16, 2026, and urged administrators to update immediately. The flaw requires no authentication, meaning attackers do not need a Drupal account to access certain nonpublic [&#8230;]",
-      "pubDate": "Thu, 17 Dec 2026 11:48:34 +0000",
+      "id": "GBHack-31bf0c2dfd11",
+      "title": "Critical ServiceNow Flaw Allows Hackers to Escape Sandbox and Execute Malicious Code",
+      "link": "https://gbhackers.com/critical-servicenow-flaw/",
+      "desc": "ServiceNow has patched a critical vulnerability in its AI Platform that allows unauthenticated attackers to bypass script sandbox restrictions and execute arbitrary code on an affected instance. The flaw, tracked as CVE-2026-138442, was disclosed on December 17, 2026, alongside two separate vulnerabilities affecting access control and browser-side script execution. Critical ServiceNow Flaw Service",
+      "pubDate": "Fri, 18 Dec 2026 09:30:22 +0000",
       "source": "GBHackers",
       "cat": "threats",
       "sev": "critical",
       "tags": [
         {
-          "t": "CVE-2026-154269",
+          "t": "CVE-2026-138442",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-154269"
+          "CVE-2026-138442"
         ],
         "ips": [],
         "hashes": []
@@ -951,13 +858,89 @@
       "ts": 0
     },
     {
-      "id": "GBHack-3953bcff04d8",
-      "title": "New HashWhisker Malware Gives Hackers 22 Commands to Spy on Windows PCs and Steal Files",
-      "link": "https://gbhackers.com/hashwhisker-malware-attack/",
-      "desc": "HashWhisker, a previously undocumented Windows remote access trojan (RAT). It gives operators 22 commands for file management, process execution, screenshots, keylogging, and file theft. The full research was published on December 16, 2026. Researchers found the implant in an open directory at 207[.]148[.]122[.]97. The directory held mostly public tooling, including modified agents for Ligolo-mp, ",
-      "pubDate": "Thu, 17 Dec 2026 11:45:58 +0000",
+      "id": "GBHack-6b1cfa54a4fd",
+      "title": "Best Firewall Solutions for the Healthcare Sector: Top 10 (2027)",
+      "link": "https://gbhackers.com/best-firewall-solutions-for-the-healthcare-sector-top-10-2027/",
+      "desc": "The hospital perimeter is one of the thorniest in security. Behind it sit clinical systems, medical devices nobody can patch, IoMT sensors, and campus and remote-care links, every one of them touching data HIPAA guards and criminals crave. A firewall for this world cannot simply allow or deny it has to split the network into [&#8230;]\nThe post Best Firewall Solutions for the Healthcare Sector: Top",
+      "pubDate": "Fri, 18 Dec 2026 07:46:40 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-741c95f3aae1",
+      "title": "Best Firewall Solutions for Startups: Top 10 Ranked & Compared (2027)",
+      "link": "https://gbhackers.com/best-firewall-solutions-for-startups-top-10-ranked-compared-2027/",
+      "desc": "A firewall tends to sit untouched on a startup’s to-do list until a customer’s security review or a SOC 2 audit hauls it into view. Yet the need is real: a startup wants network protection that costs little to begin, runs with nobody dedicated to networking, and keeps pace as the company adds people, offices, [&#8230;]\nThe post Best Firewall Solutions for Startups: Top 10 Ranked &#038; Compared (2",
+      "pubDate": "Fri, 18 Dec 2026 07:40:25 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-bd907eedabdc",
+      "title": "Self-Spreading Malware Drives Surge in Cyber Threats Against Industrial and Power Systems",
+      "link": "https://gbhackers.com/self-spreading-malware/",
+      "desc": "A self-propagating backdoor known as XRed sharply increased attack rates on East Asian industrial networks in the third quarter of 2026. Regional exposure ranged from 7.9% in Northern Europe to 28.0% in Africa. East Asia rose 5.37 percentage points, the sharpest regional jump, and Australia and New Zealand gained 1.53 points. Russia, Eastern Europe, Northern [&#8230;]\nThe post Self-Spreading Malwa",
+      "pubDate": "Fri, 18 Dec 2026 07:38:17 +0000",
       "source": "GBHackers",
       "cat": "malware",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-2385ca467eb5",
+      "title": "Best Firewall Solutions for Enterprises: Top 10 Ranked & Compared (2027)",
+      "link": "https://gbhackers.com/best-firewall-solutions-for-enterprises-top-10-ranked-compared-2027/",
+      "desc": "An enterprise firewall shoulders a load no other network control does. It inspects enormous traffic at line rate, enforces fine-grained policy across data centres, branches, and clouds, decrypts and reads encrypted flows without buckling, and increasingly serves as the anchor of a platform reaching into SASE, Zero Trust, and centralised policy. This buyer’s verdict guide [&#8230;]\nThe post Best Fi",
+      "pubDate": "Fri, 18 Dec 2026 07:35:50 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-cded8a4ab907",
+      "title": "Fake CBS News and Atlantic Council Pages Use ClickFix to Install Backdoors on Mac and Windows PCs",
+      "link": "https://gbhackers.com/fake-cbs-news/",
+      "desc": "An espionage campaign that uses lookalike CBS News and Atlantic Council pages to push backdoors onto Mac and Windows machines. The campaign targets policy experts. Iru&#8217;s classifier flagged the macOS payload on December 8, 2026, and none of the 59 VirusTotal engines detected it as of December 10. Iru calls the activity the RandApp campaign, [&#8230;]\nThe post Fake CBS News and Atlantic Counci",
+      "pubDate": "Fri, 18 Dec 2026 06:41:08 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -970,13 +953,51 @@
       "ts": 0
     },
     {
-      "id": "GBHack-b08b70c168ea",
-      "title": "Critical Fortinet FortiWeb Flaw Exploited to Steal Passwords and TLS Private Keys",
-      "link": "https://gbhackers.com/critical-fortinet-fortiweb-flaw/",
-      "desc": "Attackers are exploiting a critical Fortinet FortiWeb vulnerability to create rogue administrator accounts and steal appliance configurations containing passwords and TLS private keys. Researchers observed one intruder use credentials recovered from a stolen backup to sign in to an internal application less than two hours after accessing the web application firewall. The activity took place [&#823",
-      "pubDate": "Thu, 17 Dec 2026 11:29:40 +0000",
+      "id": "GBHack-f8671864ae9a",
+      "title": "Hackers Hijack WhatsApp Accounts Using Fake Ballet Voting Links to Steal Messages and Contacts",
+      "link": "https://gbhackers.com/fake-ballet-voting-links/",
+      "desc": "A phishing campaign called &#8220;Pointe Fisher&#8221; tricks WhatsApp users into linking an attacker&#8217;s device to their accounts. The lure is a request to vote for a friend&#8217;s daughter in a ballet contest. Silent Push researchers published their findings on December 17, 2026. They say the operator registers new domains every day. The campaign exploits no [&#8230;]\nThe post Hackers Hijac",
+      "pubDate": "Fri, 18 Dec 2026 06:14:36 +0000",
       "source": "GBHackers",
       "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-8581d60337ab",
+      "title": "1Password Reveals How a Fake Job Interview Led to a Major Security Breach",
+      "link": "https://gbhackers.com/1password-how-a-fake-job-interview/",
+      "desc": "1Password disclosed that a fake job interview led to the theft of private source code and customer account records from its U.S. production environment. An attacker stole a developer’s GitHub credential and used it to push malicious code that the company’s release pipeline deployed. 1Password said it found no evidence that the attacker accessed or [&#8230;]\nThe post 1Password Reveals How a Fake Jo",
+      "pubDate": "Fri, 18 Dec 2026 06:02:08 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-7660af207ff3",
+      "title": "Hackers Use Fake LinkedIn Job Offers to Infect Crypto Developers and Steal Company Funds",
+      "link": "https://gbhackers.com/fake-linkedin-job-offers-2/",
+      "desc": "The FBI has warned that North Korean TraderTraitor operators are running a recruitment-based social engineering campaign against development operations (DevOps) employees at blockchain and cryptocurrency companies. The goal is to steal virtual assets. The actors set up a fake firm called CITA Lab. They used fraudulent interviews and &#8220;code review tests&#8221; to install malware on [&#8230;]\nT",
+      "pubDate": "Fri, 18 Dec 2026 05:44:59 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -3447,18 +3468,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109619",
-          "CVE-2026-109618"
+          "CVE-2026-109618",
+          "CVE-2026-109619"
         ],
         "ips": [],
         "hashes": []
