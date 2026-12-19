@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:39:01.685143+00:00",
+  "generated_at": "2026-12-19T16:41:35.514740+00:00",
   "sources_ok": 15,
   "sources_total": 20,
   "source_status": {
@@ -602,6 +602,44 @@
       "ts": 0
     },
     {
+      "id": "Securi-d8a51a2de71b",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "desc": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.\nThe post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek.",
+      "pubDate": "Sat, 19 Dec 2026 12:58:06 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-af1fba5da687",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "desc": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.\nThe post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.",
+      "pubDate": "Sat, 19 Dec 2026 12:24:27 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Securi-af4a8a556b2e",
       "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
       "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
@@ -757,44 +795,6 @@
       "source": "SecurityWeek",
       "cat": "threats",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-fb4979f22f85",
-      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-      "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-      "desc": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.\nThe post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek.",
-      "pubDate": "Thu, 17 Dec 2026 18:35:51 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-4ed78439a73b",
-      "title": "Redis Development Systems Hacked, Customer Data Exposed",
-      "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-      "desc": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.\nThe post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek.",
-      "pubDate": "Thu, 17 Dec 2026 14:41:17 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -3468,18 +3468,18 @@
       "sev": "high",
       "tags": [
         {
-          "t": "CVE-2026-109619",
+          "t": "CVE-2026-109618",
           "cls": "cve"
         },
         {
-          "t": "CVE-2026-109618",
+          "t": "CVE-2026-109619",
           "cls": "cve"
         }
       ],
       "iocs": {
         "cves": [
-          "CVE-2026-109619",
-          "CVE-2026-109618"
+          "CVE-2026-109618",
+          "CVE-2026-109619"
         ],
         "ips": [],
         "hashes": []
