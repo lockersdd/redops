@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T16:41:35.514740+00:00",
-  "sources_ok": 15,
+  "generated_at": "2026-12-19T20:04:39.438876+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,8 +20,9 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": true,
-      "articles": 10
+      "ok": false,
+      "articles": 0,
+      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
     },
     "Exploit-DB": {
       "ok": true,
@@ -89,7 +90,7 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 190,
+  "total": 180,
   "articles": [
     {
       "id": "TheHa-a04008dc13ec",
@@ -999,196 +1000,6 @@
       "source": "GBHackers",
       "cat": "threats",
       "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-c09a7122692a",
-      "title": "Best VPN Free Trials for Students: Try Before You Spend Your Budget",
-      "link": "https://hackread.com/best-vpn-free-trials-for-students/",
-      "desc": "Here are the best free trial VPN deals for US college students. Compare NordVPN, Surfshark, CyberGhost, and ExpressVPN in terms of features and trial terms.",
-      "pubDate": "Sat, 19 Dec 2026 02:01:18 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-167e8803acff",
-      "title": "1Password Says Fake Job Interview Led to November Data Breach",
-      "link": "https://hackread.com/1password-fake-job-interview-november-data-breach/",
-      "desc": "1Password says a fake job interview led to its November data breach. The attacker stole customer account records, but encrypted vaults were left untouched.",
-      "pubDate": "Fri, 18 Dec 2026 19:51:54 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-77b93a5d9b5f",
-      "title": "Hackers Pose as IT Support on Microsoft Teams to Steal SharePoint Files",
-      "link": "https://hackread.com/hackers-it-support-microsoft-teams-sharepoint-files/",
-      "desc": "Fake IT support calls on Microsoft Teams led to SharePoint data theft at two organisations. Cynet found signs of Microsoft 365 sessions being reused.",
-      "pubDate": "Fri, 18 Dec 2026 17:31:56 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-c35fc7cf411b",
-      "title": "DOJ Confirms Cyberattack on Legacy System; Researchers Link It to NemesIIS",
-      "link": "https://hackread.com/doj-cyberattack-legacy-system-nemesiis/",
-      "desc": "The US DOJ confirms a cyberattack hit a legacy system. Gambit Security links the incident to NemesIIS and reports access to AWS vulnerability reports.",
-      "pubDate": "Fri, 18 Dec 2026 15:05:41 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-f4754dca60b7",
-      "title": "“No Algorithm is Permanent”: Coinspaid Dev’s Engineering Approach to Post-Quantum Security",
-      "link": "https://hackread.com/algorithm-coinspaid-devs-engineering-quantum-security/",
-      "desc": "The company calls for crypto-agility, coordinated industry action and responsible communication following recent advances in AI-assisted cryptographic research.",
-      "pubDate": "Fri, 18 Dec 2026 00:12:22 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-dae7caa303e2",
-      "title": "Booking.com Warns Passport and ID Data Is at Risk After Vendor Breach",
-      "link": "https://hackread.com/booking-com-passport-id-data-risk-after-vendor-breach/",
-      "desc": "Booking.com warns customers that passport details, ID images and verification results may have been accessed in a breach at a third-party ID provider.",
-      "pubDate": "Thu, 17 Dec 2026 23:43:17 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-db4c65956763",
-      "title": "5 Cyber Range Platforms to Consider in 2026",
-      "link": "https://hackread.com/cyber-range-platforms-2026/",
-      "desc": "Compare five cyber range platforms for SOC teams, from live-fire team exercises to instructor-led missions, and learn how to build a readiness program.",
-      "pubDate": "Thu, 17 Dec 2026 18:51:19 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-67a45145939f",
-      "title": "Fake Holiday Party Invites Are Tricking Windows Users Into Installing ScreenConnect",
-      "link": "https://hackread.com/fake-holiday-party-invites-windows-users-screenconnect/",
-      "desc": "Fake Paperless Post, Evite and Punchbowl invitations are distributing legitimate ScreenConnect installers, allowing attackers to access victims' Windows PCs.",
-      "pubDate": "Thu, 17 Dec 2026 17:09:12 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-9e071d2f13d6",
-      "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
-      "link": "https://hackread.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
-      "desc": "New York, United States, 17th December 2026, CyberNewswire",
-      "pubDate": "Thu, 17 Dec 2026 14:15:37 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-647f92404e81",
-      "title": "MetLife Confirms Data Breach at US Group Benefits Portals",
-      "link": "https://hackread.com/metlife-confirms-data-breach-us-group-benefits-portals/",
-      "desc": "MetLife, a major global financial services and insurance company headquartered in New York City, restored its US Group&#8230;",
-      "pubDate": "Thu, 17 Dec 2026 13:40:58 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
