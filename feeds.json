@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T01:13:42.150060+00:00",
-  "sources_ok": 13,
+  "generated_at": "2026-12-22T07:49:25.692602+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -91,8 +90,91 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 165,
+  "total": 175,
   "articles": [
+    {
+      "id": "TheHa-b7601ac98bfa",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "desc": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+      "pubDate": "Tue, 22 Dec 2026 13:03:08 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-5c987da8b202",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "desc": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.\n\nThe iPhone maker said the issue was addressed by restricting",
+      "pubDate": "Tue, 22 Dec 2026 08:09:40 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-145459",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-145459"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-111792a80e55",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "desc": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.\n\nThe campaign is being tracked by the tech giant under the moniker Storm-3429.\n\n\"The activity involved unauthorized access and use of application credentials used to access",
+      "pubDate": "Tue, 22 Dec 2026 07:58:11 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-588e3808c780",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "desc": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert.\n\n\"We are treating this matter as a high priority and are working",
+      "pubDate": "Tue, 22 Dec 2026 07:56:28 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-df0307bea0aa",
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
@@ -189,8 +271,8 @@
       "ts": 0
     },
     {
-      "id": "TheHa-e476f04d8476",
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "id": "TheHa-5f162d187915",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
       "desc": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.\n\nA coding agent that installs one of the skills is",
       "pubDate": "Mon, 21 Dec 2026 17:59:54 +0530",
@@ -295,89 +377,6 @@
       "tags": [],
       "iocs": {
         "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-3ca2d2790156",
-      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "desc": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.\n\nThe company has described Interests as",
-      "pubDate": "Sat, 19 Dec 2026 12:27:04 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-69cb70ab0f8e",
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\n\nThe pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
-      "pubDate": "Sat, 19 Dec 2026 12:19:06 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-e4bd3c77f133",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "desc": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
-      "pubDate": "Fri, 18 Dec 2026 23:15:31 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-d6407a8ed0ca",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "desc": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\nThe list of exploited vulnerabilities is below -\n\n\n  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
-      "pubDate": "Fri, 18 Dec 2026 23:14:35 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-146888",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-146888"
-        ],
         "ips": [],
         "hashes": []
       },
@@ -576,6 +575,32 @@
       "ts": 0
     },
     {
+      "id": "Securi-e17030b81714",
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "desc": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.\nThe post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek.",
+      "pubDate": "Tue, 22 Dec 2026 07:06:58 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-145459",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-145459"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Securi-5a860e08a58b",
       "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
       "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
@@ -747,13 +772,122 @@
       "ts": 0
     },
     {
-      "id": "Securi-8d2b959d54af",
-      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-      "desc": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.\nThe post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek.",
-      "pubDate": "Sun, 20 Dec 2026 11:00:00 +0000",
-      "source": "SecurityWeek",
+      "id": "GBHack-30cae1f33ca1",
+      "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
+      "link": "https://gbhackers.com/apple-warns-of-iphone-zero-day-vulnerability/",
+      "desc": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 to fix a vulnerability in its MobileBackup component that could allow arbitrary code execution. The company said it was aware of a report that the flaw, tracked as CVE-2026-145459, may have been exploited in an extremely sophisticated attack against specific individuals running iOS versions earlier than 27.3. [&#8230;]\nThe post Apple Warns of iPhone ",
+      "pubDate": "Tue, 22 Dec 2026 04:57:08 +0000",
+      "source": "GBHackers",
       "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-145459",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-145459"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-6a25a318224c",
+      "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
+      "link": "https://gbhackers.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
+      "desc": "Ramat Gan, Israel, December 21st, 2026, CyberNewswire Likely the same operator behind the UserWay widget incident, Reflectiz assesses Reflectiz, the Agentic Offensive Security Platform for Websites, today disclosed an active supply chain attack on ArrowPOS, an online ordering vendor for restaurant brands. Attackers added a single 196-byte line to a shared JavaScript file. On cart [&#8230;]\nThe pos",
+      "pubDate": "Tue, 22 Dec 2026 01:33:05 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-2b673e7fa5bb",
+      "title": "macOS syslogd Flaw Allows Malicious Apps to Gain Root Privileges",
+      "link": "https://gbhackers.com/macos-syslogd-flaw/",
+      "desc": "Apple has patched a vulnerability in the macOS system logging daemon that could allow a malicious app running under a standard user account to gain root privileges. Tracked as CVE-2026-113929, the flaw affects syslogd, a background service that handles system logs. The flaw is a local privilege escalation, which means an attacker already needs code [&#8230;]\nThe post macOS syslogd Flaw Allows Mali",
+      "pubDate": "Mon, 21 Dec 2026 13:20:49 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-113929",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-113929"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-cf2176b379ef",
+      "title": "Microsoft CEO Warns AI Enables Hackers to Launch Nation-State-Level Cyberattacks",
+      "link": "https://gbhackers.com/microsoft-ceo-warns-ai/",
+      "desc": "Microsoft Chairman and CEO Satya Nadella warned that artificial intelligence agents are lowering the barrier to persistent cyberattacks, putting some capabilities once associated with nation-state operators within reach of less-resourced attackers. Nadella argued that AI is speeding up vulnerability discovery and exploitation faster than organizations can deploy fixes. His comparison concerned wha",
+      "pubDate": "Mon, 21 Dec 2026 13:04:54 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-4e89aaf1d817",
+      "title": "Hacked Website Targets iPhones With Exploit Code and Windows Users With Fake Cloudflare Checks.",
+      "link": "https://gbhackers.com/iphone-exploit-code/",
+      "desc": "A compromised website has been seen serving the Coruna iOS exploit kit to iPhone users. The same site also pushes a ClickFix lure to Windows visitors, which starts a multi-stage PowerShell infection chain. The campaign shows how one hacked site can target two platforms at once. Google Threat Intelligence Group (GTIG) disclosed Coruna in March [&#8230;]\nThe post Hacked Website Targets iPhones With ",
+      "pubDate": "Mon, 21 Dec 2026 12:30:01 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-67a6911d34c7",
+      "title": "LawfulRAT Malware Lets Hackers Secretly Control Macs and Hijack Logged-In Accounts",
+      "link": "https://gbhackers.com/lawfulrat-malware-attack-2/",
+      "desc": "A newly documented macOS remote access trojan, LawfulRAT, combines a full infostealer with live, hidden control of an infected Mac. The name comes from an encrypted label in which the developers call their remote control feature a &#8220;lawful support session.&#8221; Jamf says nothing else in the sample supports that description. The sample is a 3.2 [&#8230;]\nThe post LawfulRAT Malware Lets Hacke",
+      "pubDate": "Mon, 21 Dec 2026 11:50:49 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -842,88 +976,12 @@
       "ts": 0
     },
     {
-      "id": "GBHack-5d4a3b1730da",
-      "title": "Samba Releases Security Updates for 15 Vulnerabilities Allowing Domain Takeover and RCE",
-      "link": "https://gbhackers.com/samba-releases-security-updates-for-15-vulnerabilities/",
-      "desc": "The Samba Team published security updates on December 17, 2026, addressing 15 vulnerabilities. The release includes a high-severity memory allocation flaw linked to a separate heap overflow in the LDAP service on Samba Active Directory domain controllers. That overflow is reachable before authentication, meaning an attacker does not need a domain account to reach the [&#8230;]\nThe post Samba Relea",
-      "pubDate": "Mon, 21 Dec 2026 09:20:08 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-9a4a33ce712f",
-      "title": "Fake Claude Code and Codex Install Pages on Bing Could Steal Passwords and Hijack Accounts",
-      "link": "https://gbhackers.com/fake-ai-installation-pages/",
-      "desc": "A single operator is running a search-poisoning campaign that puts fake install pages for at least 12 developer and AI tools at the top of Bing&#8217;s organic results. The tools include Claude Code, Codex CLI, Gemini CLI, Qwen Code, OpenCode, OpenClaw, Hermes Agent, Ollama, Node.js, Chocolatey, Cyberduck and Joplin. Push Security researchers call the technique [&#8230;]\nThe post Fake Claude Code ",
-      "pubDate": "Mon, 21 Dec 2026 09:19:38 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-db3c33d93bcf",
-      "title": "Microsoft to Require Mandatory Security Testing and Certification for Windows Drivers",
-      "link": "https://gbhackers.com/microsoft-to-require-mandatory-security-testing/",
-      "desc": "Microsoft will require new production drivers for retail Windows devices to pass Hardware Lab Kit (HLK) testing and obtain signing through the Windows Hardware Compatibility Program (WHCP) beginning in the second half of 2027. The change will reserve attestation signing for testing and prerelease validation. It applies to new signing submissions and will not revoke [&#8230;]\nThe post Microsoft to ",
-      "pubDate": "Mon, 21 Dec 2026 09:05:08 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-9a35fddecb01",
-      "title": "Fake AI Coding Skills Deliver Password-Stealing Malware and Threaten Developer Credentials",
-      "link": "https://gbhackers.com/fake-ai-coding-skills/",
-      "desc": "A Windows trojan campaign called TrojanPony has been spreading through counterfeit &#8220;improved&#8221; versions of popular AI coding agent skills and plugins. It has been active since at least July 2026. AIR Security disclosed it on November 26, and StepSecurity follow-up analysis shows the malicious code is still widely available. The GitHub account 0xwilliamortiz, which published [&#8230;]\nTh",
-      "pubDate": "Mon, 21 Dec 2026 08:48:37 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-cdddce0ef483",
-      "title": "Rolex Australia Confirms Data Breach After Hackers Gain Access to Internal Systems",
-      "link": "https://gbhackers.com/rolex-confirms-data-breach/",
-      "desc": "Rolex Australia has confirmed a data breach after an unknown third party gained unauthorized access to internal systems and exported data that may include customer information. The company said the affected data may include first and last names, phone numbers, postal addresses and email addresses. Rolex Australia said no passwords or banking data were accessed, [&#8230;]\nThe post Rolex Australia C",
-      "pubDate": "Mon, 21 Dec 2026 06:42:45 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-48f752bcb5eb",
+      "title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
+      "link": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
+      "desc": "Guitar Center confirms a data breach affecting nearly 4.4 million people, exposing payment card numbers, financial account information and account codes.",
+      "pubDate": "Mon, 21 Dec 2026 22:30:37 +0000",
+      "source": "HackRead",
       "cat": "breaches",
       "sev": "high",
       "tags": [],
@@ -937,12 +995,164 @@
       "ts": 0
     },
     {
-      "id": "GBHack-4fe9e49a9dea",
-      "title": "Eurostar Hacked via Third-Party Supplier, Exposing Passengers to Data Theft Risks",
-      "link": "https://gbhackers.com/eurostar-hacked-via-third-party-supplier/",
-      "desc": "Eurostar has confirmed a security incident involving a supplier’s software application that may have exposed passengers’ personal information and booking details. The high-speed rail operator disclosed the incident on December 20, 2026, three days after it occurred. A company spokesperson told that no customer payment information, passport details or passwords were compromised. Eurostar Hacked Acc",
-      "pubDate": "Mon, 21 Dec 2026 05:35:00 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-ca6a9a465cc4",
+      "title": "How AI Is Changing Phishing Training",
+      "link": "https://hackread.com/how-ai-is-changing-phishing-training/",
+      "desc": "Learn how AI is changing phishing training, from realistic attack simulations and voice impersonation to employee awareness and verification practices.",
+      "pubDate": "Mon, 21 Dec 2026 22:00:00 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-febceea8de32",
+      "title": "How to Buy Crypto Safely Online: A Security Checklist for First-Time Buyers",
+      "link": "https://hackread.com/how-to-buy-crypto-security-checklist-first-time-buyers/",
+      "desc": "Online scams targeting cryptocurrency users remain a major concern, particularly during the holiday season. While blockchain technology offers&#8230;",
+      "pubDate": "Mon, 21 Dec 2026 20:27:35 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-5394601de829",
+      "title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
+      "link": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+      "desc": "French investment firm Ardian confirms a CRM data breach as WhiteArmor hackers claim to have stolen 581GB of sensitive data and demand $10M in Bitcoin.",
+      "pubDate": "Mon, 21 Dec 2026 18:39:31 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-d92a9513d360",
+      "title": "Best Static Analysis Tools for C# and .NET Enterprise Applications (2026)",
+      "link": "https://hackread.com/best-static-analysis-tools-c-net-enterprise-applications/",
+      "desc": "Compare the six best static analysis tools for C# and .NET in 2026, covering enterprise security, code quality,&#8230;",
+      "pubDate": "Mon, 21 Dec 2026 17:10:09 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-971a29f0fc2a",
+      "title": "What Happens to Agentic AI Security When Nobody Owns the Agent?",
+      "link": "https://hackread.com/what-happens-to-agentic-ai-security-owning-agent/",
+      "desc": "Agentic AI security starts with named owners. Learn how to limit agent permissions, trace actions and revoke its credentials when an agent is retired.",
+      "pubDate": "Mon, 21 Dec 2026 16:20:35 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-5c0765de7626",
+      "title": "Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions",
+      "link": "https://hackread.com/apple-fake-meta-muse-apps-steal-facebook-sessions/",
+      "desc": "Apple approved five fake Meta Muse apps that could steal Facebook sessions even after users completed two-factor authentication, a researcher reports.",
+      "pubDate": "Mon, 21 Dec 2026 15:44:10 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-086cde6177ee",
+      "title": "Ivan Montik on how to identify and develop future business leaders",
+      "link": "https://hackread.com/ivan-montik-how-to-develop-future-business-leaders/",
+      "desc": "Ivan Montik explains how to identify future business leaders, prepare employees for promotion and give the new CEO space to make day-to-day decisions.",
+      "pubDate": "Mon, 21 Dec 2026 14:50:51 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-c77345699aab",
+      "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
+      "link": "https://hackread.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
+      "desc": "Ramat Gan, Israel, 21st December 2026, CyberNewswire",
+      "pubDate": "Mon, 21 Dec 2026 14:40:50 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-d123ac8c3855",
+      "title": "Google Search Now Requires Sign-In To View Page 4 On Desktop, Even In Incognito",
+      "link": "https://hackread.com/google-search-sign-in-view-page-4-desktop-incognito/",
+      "desc": "Google limits signed-out desktop searches to three pages and asks users to sign in to access more results, even when they use Chrome’s Incognito mode.",
+      "pubDate": "Mon, 21 Dec 2026 11:46:26 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
@@ -2606,6 +2816,44 @@
       "ts": 0
     },
     {
+      "id": "SANSI-01304f0b5044",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+      "link": "https://isc.sans.edu/diary/rss/33648",
+      "desc": "Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses&#x5b;1&#x5d;. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) mo",
+      "pubDate": "Tue, 22 Dec 2026 06:48:16 GMT",
+      "source": "SANS ISC",
+      "cat": "vulns",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "SANSI-8279fd0b1491",
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "link": "https://isc.sans.edu/diary/rss/33646",
+      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "pubDate": "Tue, 22 Dec 2026 02:00:02 GMT",
+      "source": "SANS ISC",
+      "cat": "vulns",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "SANSI-8e71699385a3",
       "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
       "link": "https://isc.sans.edu/diary/rss/33644",
@@ -2747,44 +2995,6 @@
       "source": "SANS ISC",
       "cat": "vulns",
       "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-b2f2d9385824",
-      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
-      "link": "https://isc.sans.edu/diary/rss/33628",
-      "desc": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
-      "pubDate": "Wed, 16 Dec 2026 00:11:40 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-699d791b8a92",
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "link": "https://isc.sans.edu/diary/rss/33626",
-      "desc": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.&#xd;",
-      "pubDate": "Tue, 15 Dec 2026 13:33:19 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
