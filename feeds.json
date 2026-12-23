@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T15:57:32.524536+00:00",
-  "sources_ok": 13,
+  "generated_at": "2026-12-23T21:12:31.169364+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -91,8 +90,72 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 165,
+  "total": 175,
   "articles": [
+    {
+      "id": "TheHa-ca11b618f94e",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "desc": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.\n\nIn total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "pubDate": "Thu, 24 Dec 2026 01:06:16 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-80a1b6891235",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "desc": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+      "pubDate": "Wed, 23 Dec 2026 22:20:51 +0530",
+      "source": "The Hacker News",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-666d76496b64",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "desc": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.\n\nOps Manager is",
+      "pubDate": "Wed, 23 Dec 2026 21:39:00 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-155101",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-155101"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-134fbe730b2a",
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -308,63 +371,6 @@
       "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
       "desc": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
       "pubDate": "Tue, 22 Dec 2026 23:01:20 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-53dc81282c2e",
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
-      "pubDate": "Tue, 22 Dec 2026 20:23:38 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-952fa55fd9ae",
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "desc": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAnthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5.\n\n\"Like previous models, Opus 5.6 and Sonnet 5.6",
-      "pubDate": "Tue, 22 Dec 2026 17:31:04 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-abbf3396f7d0",
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "desc": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
-      "pubDate": "Tue, 22 Dec 2026 17:30:00 +0530",
       "source": "The Hacker News",
       "cat": "threats",
       "sev": "high",
@@ -945,6 +951,203 @@
       "source": "GBHackers",
       "cat": "threats",
       "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-e8b1e7482f02",
+      "title": "Node.js RCE Exploit Found Just Three Days After Flaw Disclosure",
+      "link": "https://hackread.com/node-js-rce-exploit-found-after-flaw-disclosure/",
+      "desc": "ReversingLabs reports a Python attack script targeting Node.js vulnerability CVE-2026-143945, bypassing JSON security limits to enable remote code execution.",
+      "pubDate": "Wed, 23 Dec 2026 17:53:00 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-143945",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-143945"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-bdda4ab967c0",
+      "title": "US Indicts Two ShinyHunters Hackers Over $30M Extortion Scheme",
+      "link": "https://hackread.com/us-indicts-two-shinyhunters-hackers-extortion-scheme/",
+      "desc": "The US DOJ unseals charges against two alleged ShinyHunters hackers over $30 million in extortion demands, corporate data theft and BreachForums operations.",
+      "pubDate": "Tue, 22 Dec 2026 18:44:02 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-87d841ca52e7",
+      "title": "SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs",
+      "link": "https://hackread.com/sugarbabies-dating-site-leak-photos-videos-id-docs/",
+      "desc": "Cybersecurity researcher Jeremiah Fowler found unsecured cloud storage linked to SugarBabies, exposing sensitive user data and creating identity theft and sextortion risks.",
+      "pubDate": "Tue, 22 Dec 2026 12:21:09 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-48f752bcb5eb",
+      "title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
+      "link": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
+      "desc": "Guitar Center confirms a data breach affecting nearly 4.4 million people, exposing payment card numbers, financial account information and account codes.",
+      "pubDate": "Mon, 21 Dec 2026 22:30:37 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-ca6a9a465cc4",
+      "title": "How AI Is Changing Phishing Training",
+      "link": "https://hackread.com/how-ai-is-changing-phishing-training/",
+      "desc": "Learn how AI is changing phishing training, from realistic attack simulations and voice impersonation to employee awareness and verification practices.",
+      "pubDate": "Mon, 21 Dec 2026 22:00:00 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-febceea8de32",
+      "title": "How to Buy Crypto Safely Online: A Security Checklist for First-Time Buyers",
+      "link": "https://hackread.com/how-to-buy-crypto-security-checklist-first-time-buyers/",
+      "desc": "Online scams targeting cryptocurrency users remain a major concern, particularly during the holiday season. While blockchain technology offers&#8230;",
+      "pubDate": "Mon, 21 Dec 2026 20:27:35 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-5394601de829",
+      "title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
+      "link": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+      "desc": "French investment firm Ardian confirms a CRM data breach as WhiteArmor hackers claim to have stolen 581GB of sensitive data and demand $10M in Bitcoin.",
+      "pubDate": "Mon, 21 Dec 2026 18:39:31 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-d92a9513d360",
+      "title": "Best Static Analysis Tools for C# and .NET Enterprise Applications (2026)",
+      "link": "https://hackread.com/best-static-analysis-tools-c-net-enterprise-applications/",
+      "desc": "Compare the six best static analysis tools for C# and .NET in 2026, covering enterprise security, code quality,&#8230;",
+      "pubDate": "Mon, 21 Dec 2026 17:10:09 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-971a29f0fc2a",
+      "title": "What Happens to Agentic AI Security When Nobody Owns the Agent?",
+      "link": "https://hackread.com/what-happens-to-agentic-ai-security-owning-agent/",
+      "desc": "Agentic AI security starts with named owners. Learn how to limit agent permissions, trace actions and revoke its credentials when an agent is retired.",
+      "pubDate": "Mon, 21 Dec 2026 16:20:35 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-5c0765de7626",
+      "title": "Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions",
+      "link": "https://hackread.com/apple-fake-meta-muse-apps-steal-facebook-sessions/",
+      "desc": "Apple approved five fake Meta Muse apps that could steal Facebook sessions even after users completed two-factor authentication, a researcher reports.",
+      "pubDate": "Mon, 21 Dec 2026 15:44:10 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -1716,6 +1919,25 @@
       "ts": 0
     },
     {
+      "id": "Sophos-8705310192d3",
+      "title": "Make yourself small before the holidays",
+      "link": "https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays",
+      "desc": "&lt;p&gt;What NSPM-19 means for security teams outside the federal perimeter, and what to do today, over the break, and in January&lt;/p&gt;Categories: Security Operations",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "source": "Sophos SecOps",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Sophos-e6643fd62369",
       "title": "Cybersecurity’s Pandemic Moment: The Growing Strain on Incident Response Capacity",
       "link": "https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity",
@@ -1975,25 +2197,6 @@
       "link": "https://www.sophos.com/en-us/blog/sophos-achieves-its-best-ever-results-in-the-mitre-attck-enterprise-2025-evaluation",
       "desc": "&lt;p&gt;A major milestone: Sophos XDR delivers 100% detection&lt;sup&gt;1&lt;/sup&gt; coverage in the latest ATT&amp;amp;CK Evaluation.&lt;/p&gt;Categories: Products &amp; Services, Security OperationsTags: MITRE ATT&amp;CK, Sophos Endpoint, Sophos EDR, Sophos XDR",
       "pubDate": "Wed, 10 Dec 2025 00:00:00 GMT",
-      "source": "Sophos SecOps",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Sophos-e9decf7362ce",
-      "title": "Introducing Sophos Intelix for Microsoft 365 Copilot",
-      "link": "https://www.sophos.com/en-us/blog/introducing-sophos-intelix-for-microsoft-365-copilot",
-      "desc": "Bringing Sophos threat intelligence directly into Microsoft 365 Copilot.Categories: Products &amp; Services, Security OperationsTags: Featured, Microsoft, Microsoft 365 Copilot, Microsoft Copilot, Microsoft Defender, Microsoft Intelligent Security Association (MISA), Microsoft Security Copilot, Sophos Intelix, Sophos X-Ops",
-      "pubDate": "Fri, 05 Dec 2025 06:58:44 GMT",
       "source": "Sophos SecOps",
       "cat": "threats",
       "sev": "medium",
@@ -2979,6 +3182,25 @@
       "ts": 0
     },
     {
+      "id": "HaveIB-c3db836311cd",
+      "title": "Stanley Black & Decker - 4,571,203 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+      "desc": "In December 2026, the Redwire extortion group claimed to have breached tool manufacturer Stanley Black & Decker, the parent company of brands including DeWalt, Craftsman and Black+Decker. Redwire subsequently published over 7M support tickets and 9M customer records allegedly sourced from the company's global Zendesk support platform. The data contained 4.6M unique email addresses along with names",
+      "pubDate": "Wed, 23 Dec 2026 18:38:13 Z",
+      "source": "HaveIBeenPwned",
+      "cat": "breaches",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "HaveIB-b3ba391ffc21",
       "title": "Nestlé - 1,048,287 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/Nestle",
@@ -3231,25 +3453,6 @@
       "link": "https://haveibeenpwned.com/Breach/SberSpasibo",
       "desc": "In March 2023, data allegedly taken from СберСпасибо (SberSpasibo), the loyalty program of Russian bank Сбербанк (Sberbank), was published online. The data contained records relating to 48M users, including 3.3M unique email addresses alongside phone numbers and dates of birth. Data also included bank card numbers stored as unsalted SHA-1 hashes, plus loyalty program details such as membership dat",
       "pubDate": "Wed, 11 Nov 2026 01:44:58 Z",
-      "source": "HaveIBeenPwned",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HaveIB-995fa5a7cc19",
-      "title": "Harvard - 850,537 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/Harvard",
-      "desc": "In November 2025, Harvard University suffered a data breach later linked to a ShinyHunters \"pay or leak\" extortion attempt. The data contained 851k unique email addresses relating to the university's alumni and fundraising systems, along with extensive profile information for donors, alumni, parents and some faculty, staff and students. In Harvard's disclosure notice, the university stated that th",
-      "pubDate": "Tue, 03 Nov 2026 07:24:50 Z",
       "source": "HaveIBeenPwned",
       "cat": "breaches",
       "sev": "high",
