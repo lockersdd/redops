@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T21:15:59.319397+00:00",
-  "sources_ok": 13,
+  "generated_at": "2026-12-23T01:35:30.672510+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -91,7 +90,7 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 165,
+  "total": 175,
   "articles": [
     {
       "id": "TheHa-752e19462dc7",
@@ -957,6 +956,196 @@
       "desc": "Thousands of AI coding skills linked to a Windows infostealer campaign climbed the skillssh Hot and Trending rankings, placing lookalike packages ahead of legitimate tools. The campaign, dubbed LeaderboardCoup, accounted for roughly 9,100 listings across two waves. Researchers confirmed that thousands carried the loader, but they could not verify whether the directory’s unusually high install [&#8",
       "pubDate": "Tue, 22 Dec 2026 09:31:14 +0000",
       "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-bdda4ab967c0",
+      "title": "US Indicts Two ShinyHunters Hackers Over $30M Extortion Scheme",
+      "link": "https://hackread.com/us-indicts-two-shinyhunters-hackers-extortion-scheme/",
+      "desc": "The US DOJ unseals charges against two alleged ShinyHunters hackers over $30 million in extortion demands, corporate data theft and BreachForums operations.",
+      "pubDate": "Tue, 22 Dec 2026 18:44:02 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-87d841ca52e7",
+      "title": "SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs",
+      "link": "https://hackread.com/sugarbabies-dating-site-leak-photos-videos-id-docs/",
+      "desc": "Cybersecurity researcher Jeremiah Fowler found unsecured cloud storage linked to SugarBabies, exposing sensitive user data and creating identity theft and sextortion risks.",
+      "pubDate": "Tue, 22 Dec 2026 12:21:09 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-48f752bcb5eb",
+      "title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
+      "link": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
+      "desc": "Guitar Center confirms a data breach affecting nearly 4.4 million people, exposing payment card numbers, financial account information and account codes.",
+      "pubDate": "Mon, 21 Dec 2026 22:30:37 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-ca6a9a465cc4",
+      "title": "How AI Is Changing Phishing Training",
+      "link": "https://hackread.com/how-ai-is-changing-phishing-training/",
+      "desc": "Learn how AI is changing phishing training, from realistic attack simulations and voice impersonation to employee awareness and verification practices.",
+      "pubDate": "Mon, 21 Dec 2026 22:00:00 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-febceea8de32",
+      "title": "How to Buy Crypto Safely Online: A Security Checklist for First-Time Buyers",
+      "link": "https://hackread.com/how-to-buy-crypto-security-checklist-first-time-buyers/",
+      "desc": "Online scams targeting cryptocurrency users remain a major concern, particularly during the holiday season. While blockchain technology offers&#8230;",
+      "pubDate": "Mon, 21 Dec 2026 20:27:35 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-5394601de829",
+      "title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
+      "link": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+      "desc": "French investment firm Ardian confirms a CRM data breach as WhiteArmor hackers claim to have stolen 581GB of sensitive data and demand $10M in Bitcoin.",
+      "pubDate": "Mon, 21 Dec 2026 18:39:31 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-d92a9513d360",
+      "title": "Best Static Analysis Tools for C# and .NET Enterprise Applications (2026)",
+      "link": "https://hackread.com/best-static-analysis-tools-c-net-enterprise-applications/",
+      "desc": "Compare the six best static analysis tools for C# and .NET in 2026, covering enterprise security, code quality,&#8230;",
+      "pubDate": "Mon, 21 Dec 2026 17:10:09 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-971a29f0fc2a",
+      "title": "What Happens to Agentic AI Security When Nobody Owns the Agent?",
+      "link": "https://hackread.com/what-happens-to-agentic-ai-security-owning-agent/",
+      "desc": "Agentic AI security starts with named owners. Learn how to limit agent permissions, trace actions and revoke its credentials when an agent is retired.",
+      "pubDate": "Mon, 21 Dec 2026 16:20:35 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-5c0765de7626",
+      "title": "Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions",
+      "link": "https://hackread.com/apple-fake-meta-muse-apps-steal-facebook-sessions/",
+      "desc": "Apple approved five fake Meta Muse apps that could steal Facebook sessions even after users completed two-factor authentication, a researcher reports.",
+      "pubDate": "Mon, 21 Dec 2026 15:44:10 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-086cde6177ee",
+      "title": "Ivan Montik on how to identify and develop future business leaders",
+      "link": "https://hackread.com/ivan-montik-how-to-develop-future-business-leaders/",
+      "desc": "Ivan Montik explains how to identify future business leaders, prepare employees for promotion and give the new CEO space to make day-to-day decisions.",
+      "pubDate": "Mon, 21 Dec 2026 14:50:51 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
