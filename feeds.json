@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T15:52:16.738762+00:00",
-  "sources_ok": 13,
+  "generated_at": "2026-12-24T21:06:41.099718+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -91,8 +90,27 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 165,
+  "total": 175,
   "articles": [
+    {
+      "id": "TheHa-015da7ee58d4",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "desc": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\n\nThe software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-62629e79179b",
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -370,25 +388,6 @@
       "source": "The Hacker News",
       "cat": "breaches",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-f5834fd74f08",
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "desc": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?\n\nAdd the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
-      "pubDate": "Wed, 23 Dec 2026 17:13:04 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -780,6 +779,44 @@
       "ts": 0
     },
     {
+      "id": "GBHack-2064425df57f",
+      "title": "Hackers Can Hijack Truckers’ Phone Calls to Help Steal Cargo Without Touching a Truck",
+      "link": "https://gbhackers.com/truckers-phone-calls-hijacking/",
+      "desc": "An active campaign against European freight firms. It combines call-diverting Android spyware, a Windows loader, and a live phishing console, all running from one operator-controlled AWS server. The page credits the app to &#8220;Furet Company&#8221; and shows an inflated 4.8-star rating from 36K reviews. It resolved to 13.63.66[.]26 and served cargo-portal.apk under a TLS certificate [&#8230;]\nTh",
+      "pubDate": "Thu, 24 Dec 2026 12:21:12 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-f9e193c860c1",
+      "title": "WA Sync Malware Steals WhatsApp Sessions, Browser Cookies and Saved Passwords",
+      "link": "https://gbhackers.com/wa-sync-malware-steals-whatsapp-sessions/",
+      "desc": "An active WhatsApp account theft campaign targeting small and midsize businesses across Asia-Pacific, primarily in Southeast Asia. Attackers send fake invoices and other business documents through WhatsApp, then use a legitimate remote management agent to deploy two malware families. WA Extractor targets WhatsApp Web sessions, while WA Sync also collects browser cookies and saved passwords, [&#823",
+      "pubDate": "Thu, 24 Dec 2026 12:20:16 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-2838b6ded06f",
       "title": "Hackers Exploit WordPress File Upload Plugins to Deploy Web Shells Using a University Firewall",
       "link": "https://gbhackers.com/hackers-exploit-wordpress-file-upload-plugins/",
@@ -939,12 +976,12 @@
       "ts": 0
     },
     {
-      "id": "GBHack-62df44b33ebb",
-      "title": "Sony Warns PlayStation Users to Secure Their Accounts Amid PS5 Account Hijacking Reports",
-      "link": "https://gbhackers.com/sony-warns-playstation-users-ps5-account-hijacking-reports/",
-      "desc": "Sony is urging PlayStation users to review their account security after reports of PlayStation Network account hijacking, including a case in which a player said he had already enabled a passkey. The notice appeared by email and in the PlayStation App on December 22. It recommends switching to passkey sign-in, keeping account information private and [&#8230;]\nThe post Sony Warns PlayStation Users ",
-      "pubDate": "Thu, 24 Dec 2026 05:31:31 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-8e00d97727c1",
+      "title": "6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools",
+      "link": "https://hackread.com/best-shadow-ai-detection-tools/",
+      "desc": "A developer installs a coding agent on a work laptop, connects it to a local MCP server, and&#8230;",
+      "pubDate": "Thu, 24 Dec 2026 16:28:53 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
@@ -958,14 +995,173 @@
       "ts": 0
     },
     {
-      "id": "GBHack-0cb6b1fa949b",
-      "title": "Hackers Steal GitHub Actions Secrets and Distribute Windows Malware Through Project Releases",
-      "link": "https://gbhackers.com/github-actions-secrets/",
-      "desc": "A compromise of the PyPI package pyxcp to a wider malware distribution operation on GitHub. The operation combines credential theft from GitHub Actions, trojanized release assets and abuse of PyPI trusted publishing. It uncovered credential theft and Windows malware distribution across a maintainer&#8217;s GitHub repositories, and the same binary turned up in dozens of unrelated [&#8230;]\nThe post",
-      "pubDate": "Thu, 24 Dec 2026 05:28:52 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
+      "id": "HackRe-337e3fd8f101",
+      "title": "Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August",
+      "link": "https://hackread.com/akamai-mitigated-ddos-attacks-rockstar-games/",
+      "desc": "Akamai blocked over 1,000 DDoS attacks against Rockstar Games since August 2026, while delivering nearly 2 exabytes of GTA VI downloads to console users.",
+      "pubDate": "Thu, 24 Dec 2026 06:20:20 +0000",
+      "source": "HackRead",
+      "cat": "threats",
       "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-e8b1e7482f02",
+      "title": "Node.js RCE Exploit Found Just Three Days After Flaw Disclosure",
+      "link": "https://hackread.com/node-js-rce-exploit-found-after-flaw-disclosure/",
+      "desc": "ReversingLabs reports a Python attack script targeting Node.js vulnerability CVE-2026-143945, bypassing JSON security limits to enable remote code execution.",
+      "pubDate": "Wed, 23 Dec 2026 17:53:00 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-143945",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-143945"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-bdda4ab967c0",
+      "title": "US Indicts Two ShinyHunters Hackers Over $30M Extortion Scheme",
+      "link": "https://hackread.com/us-indicts-two-shinyhunters-hackers-extortion-scheme/",
+      "desc": "The US DOJ unseals charges against two alleged ShinyHunters hackers over $30 million in extortion demands, corporate data theft and BreachForums operations.",
+      "pubDate": "Tue, 22 Dec 2026 18:44:02 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-87d841ca52e7",
+      "title": "SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs",
+      "link": "https://hackread.com/sugarbabies-dating-site-leak-photos-videos-id-docs/",
+      "desc": "Cybersecurity researcher Jeremiah Fowler found unsecured cloud storage linked to SugarBabies, exposing sensitive user data and creating identity theft and sextortion risks.",
+      "pubDate": "Tue, 22 Dec 2026 12:21:09 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-48f752bcb5eb",
+      "title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
+      "link": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
+      "desc": "Guitar Center confirms a data breach affecting nearly 4.4 million people, exposing payment card numbers, financial account information and account codes.",
+      "pubDate": "Mon, 21 Dec 2026 22:30:37 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-ca6a9a465cc4",
+      "title": "How AI Is Changing Phishing Training",
+      "link": "https://hackread.com/how-ai-is-changing-phishing-training/",
+      "desc": "Learn how AI is changing phishing training, from realistic attack simulations and voice impersonation to employee awareness and verification practices.",
+      "pubDate": "Mon, 21 Dec 2026 22:00:00 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-febceea8de32",
+      "title": "How to Buy Crypto Safely Online: A Security Checklist for First-Time Buyers",
+      "link": "https://hackread.com/how-to-buy-crypto-security-checklist-first-time-buyers/",
+      "desc": "Online scams targeting cryptocurrency users remain a major concern, particularly during the holiday season. While blockchain technology offers&#8230;",
+      "pubDate": "Mon, 21 Dec 2026 20:27:35 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-5394601de829",
+      "title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
+      "link": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+      "desc": "French investment firm Ardian confirms a CRM data breach as WhiteArmor hackers claim to have stolen 581GB of sensitive data and demand $10M in Bitcoin.",
+      "pubDate": "Mon, 21 Dec 2026 18:39:31 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-d92a9513d360",
+      "title": "Best Static Analysis Tools for C# and .NET Enterprise Applications (2026)",
+      "link": "https://hackread.com/best-static-analysis-tools-c-net-enterprise-applications/",
+      "desc": "Compare the six best static analysis tools for C# and .NET in 2026, covering enterprise security, code quality,&#8230;",
+      "pubDate": "Mon, 21 Dec 2026 17:10:09 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -3000,6 +3196,25 @@
       "ts": 0
     },
     {
+      "id": "HaveIB-0d5ebcd4eca8",
+      "title": "CCIJP - 84,944 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/CCIJP",
+      "desc": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum. Responsible for issuing press cards to professional journalists in France, the CCIJP confirmed that a compromised account had been used to access other users' data. The breach exposed over 156k records of current, former and retired journalists, including 85k ",
+      "pubDate": "Thu, 24 Dec 2026 16:26:38 Z",
+      "source": "HaveIBeenPwned",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "HaveIB-c3db836311cd",
       "title": "Stanley Black & Decker - 4,571,203 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
@@ -3252,25 +3467,6 @@
       "link": "https://haveibeenpwned.com/Breach/YouHack",
       "desc": "In May 2013, the Russian-language hacking forum YouHack suffered a data breach that was later redistributed as part of a larger corpus of data. The breach exposed 107k forum members' email addresses, usernames, IP addresses and MD5 password hashes, most of which were unsalted. Forum posts also contained email address and password pairs belonging to other victims, bringing the total to 7.2M unique ",
       "pubDate": "Wed, 11 Nov 2026 07:29:19 Z",
-      "source": "HaveIBeenPwned",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HaveIB-b64c2548b2f3",
-      "title": "СберСпасибо (SberSpasibo) - 3,288,711 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/SberSpasibo",
-      "desc": "In March 2023, data allegedly taken from СберСпасибо (SberSpasibo), the loyalty program of Russian bank Сбербанк (Sberbank), was published online. The data contained records relating to 48M users, including 3.3M unique email addresses alongside phone numbers and dates of birth. Data also included bank card numbers stored as unsalted SHA-1 hashes, plus loyalty program details such as membership dat",
-      "pubDate": "Wed, 11 Nov 2026 01:44:58 Z",
       "source": "HaveIBeenPwned",
       "cat": "breaches",
       "sev": "high",
