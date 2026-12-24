@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T01:42:58.214516+00:00",
-  "sources_ok": 14,
+  "generated_at": "2026-12-24T08:27:24.039195+00:00",
+  "sources_ok": 13,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,8 +20,9 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": true,
-      "articles": 10
+      "ok": false,
+      "articles": 0,
+      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
     },
     "Exploit-DB": {
       "ok": true,
@@ -90,8 +91,53 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 175,
+  "total": 165,
   "articles": [
+    {
+      "id": "TheHa-d8707f59b7b4",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "desc": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "pubDate": "Thu, 24 Dec 2026 12:02:03 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-db334abf9421",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+      "pubDate": "Thu, 24 Dec 2026 11:18:28 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-156441",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-156441"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-ca11b618f94e",
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -347,44 +393,6 @@
       "ts": 0
     },
     {
-      "id": "TheHa-752e19462dc7",
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "desc": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off.\n\nThe attacker also read or",
-      "pubDate": "Tue, 22 Dec 2026 23:12:41 +0530",
-      "source": "The Hacker News",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-83df2e780341",
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "desc": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
-      "pubDate": "Tue, 22 Dec 2026 23:01:20 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
       "id": "Krebs-74e53a55e4ea",
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -575,6 +583,25 @@
       "ts": 0
     },
     {
+      "id": "Securi-69b98f540fb3",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "desc": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.\nThe post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek.",
+      "pubDate": "Thu, 24 Dec 2026 06:29:15 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Securi-5be21c8c6956",
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
@@ -746,14 +773,154 @@
       "ts": 0
     },
     {
-      "id": "Securi-eb331e958c67",
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "desc": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.\nThe post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
-      "pubDate": "Tue, 22 Dec 2026 12:26:58 +0000",
-      "source": "SecurityWeek",
+      "id": "GBHack-a5078073b7ff",
+      "title": "WA Sync and WA Extractor Malware Steal WhatsApp Sessions, Browser Cookies and Saved Passwords",
+      "link": "https://gbhackers.com/wa-sync-and-wa-extractor-malware/",
+      "desc": "Acronis Threat Research Unit (TRU) has uncovered an active WhatsApp account-theft operation aimed at small and medium businesses in Asia-Pacific, mainly Southeast Asia. A single operator or small team abuses a legitimate remote-management product to hijack corporate accounts and send fake invoices to trusted contacts. Earlier tools in the same line date from February 2026, [&#8230;]\nThe post WA Sy",
+      "pubDate": "Thu, 24 Dec 2026 07:00:03 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-bfa9328396d1",
+      "title": "Microsoft Finds Agentic AI Attackers Exfiltrated 19.25 Million Financial Records in Minutes",
+      "link": "https://gbhackers.com/agentic-ai-attack/",
+      "desc": "Research has exposed how threat actors running Agentic Offensive Frameworks (AOFs) left their servers open to the internet. The exposed work files, configurations, and agent conversations show how operators delegate tasks, what they target, and what the operations cost. One recovered ARTEX task summary describes an export of about 19.25 million records from six production [&#8230;]\nThe post Micros",
+      "pubDate": "Thu, 24 Dec 2026 06:13:46 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-2821437e2002",
+      "title": "Critical Node.js JSON.parse Vulnerability Allows Hackers to Execute Code Remotely",
+      "link": "https://gbhackers.com/critical-node-js-json-parse-vulnerability/",
+      "desc": "The Node.js Project has fixed a critical memory corruption vulnerability in JSON.parse() that can allow unauthenticated attackers to crash applications or execute arbitrary code on a server. Tracked as CVE-2026-143945, the flaw affects every Node.js 26 release through 26.15.0. Organizations running the affected branch should upgrade to Node.js 26.15.1 or later and restart their applications. [&#82",
+      "pubDate": "Thu, 24 Dec 2026 05:43:28 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-143945",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-143945"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-62df44b33ebb",
+      "title": "Sony Warns PlayStation Users to Secure Their Accounts Amid PS5 Account Hijacking Reports",
+      "link": "https://gbhackers.com/sony-warns-playstation-users-ps5-account-hijacking-reports/",
+      "desc": "Sony is urging PlayStation users to review their account security after reports of PlayStation Network account hijacking, including a case in which a player said he had already enabled a passkey. The notice appeared by email and in the PlayStation App on December 22. It recommends switching to passkey sign-in, keeping account information private and [&#8230;]\nThe post Sony Warns PlayStation Users ",
+      "pubDate": "Thu, 24 Dec 2026 05:31:31 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-0cb6b1fa949b",
+      "title": "Hackers Steal GitHub Actions Secrets and Distribute Windows Malware Through Project Releases",
+      "link": "https://gbhackers.com/github-actions-secrets/",
+      "desc": "A compromise of the PyPI package pyxcp to a wider malware distribution operation on GitHub. The operation combines credential theft from GitHub Actions, trojanized release assets and abuse of PyPI trusted publishing. It uncovered credential theft and Windows malware distribution across a maintainer&#8217;s GitHub repositories, and the same binary turned up in dozens of unrelated [&#8230;]\nThe post",
+      "pubDate": "Thu, 24 Dec 2026 05:28:52 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-21b7a6efbbb3",
+      "title": "Linux Kernel Discloses 548 Security Vulnerabilities Affecting Networking, Drivers and File Systems",
+      "link": "https://gbhackers.com/linux-kernel-discloses-548-security-vulnerabilities/",
+      "desc": "Linux kernel maintainer Greg Kroah-Hartman published 548 vulnerability disclosures on December 22, 2026, covering networking, device drivers, file systems, and core kernel services. The Linux kernel CVE announcement archive lists fixes for out-of-bounds reads, use-after-free bugs, locking races, and resource handling errors. The figure describes the disclosure batch, not the number of vulnerabilit",
+      "pubDate": "Thu, 24 Dec 2026 05:20:05 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-c6a6bd705da3",
+      "title": "Casio Warns 1.35 Million Customer Records May Have Been Exposed in Yotpo Data Breach",
+      "link": "https://gbhackers.com/casio-warns-1-35-million-customer-records-exposed/",
+      "desc": "Casio Computer Co., Ltd. warned that 1,350,867 customer records may have been exposed after an unauthorized party accessed servers operated by Yotpo, an external service provider. The records relate to online stores run by Casio and its group companies in Japan, the United States, and the United Kingdom. Casio did not confirm that all potentially [&#8230;]\nThe post Casio Warns 1.35 Million Custome",
+      "pubDate": "Thu, 24 Dec 2026 04:59:12 +0000",
+      "source": "GBHackers",
       "cat": "breaches",
       "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-c8937f60bd38",
+      "title": "Six Malicious Chrome Extensions Hijack Steam Sessions and Manipulate Players Into Fraudulent Trades",
+      "link": "https://gbhackers.com/six-malicious-chrome-extensions/",
+      "desc": "Six Chrome extensions posing as Rust companion tools steal Steam session cookies. They also run a fake &#8220;bot check&#8221; that pressures players into confirming trades that hand over their inventories. Socket&#8217;s Threat Research Team documented the campaign. Rust has more than 260,000 peak concurrent players, and SteamDB lists an all-time peak of 262,284 on January [&#8230;]\nThe post Six ",
+      "pubDate": "Thu, 24 Dec 2026 04:45:58 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -792,362 +959,6 @@
       "source": "GBHackers",
       "cat": "threats",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-11ff8004000d",
-      "title": "Hackers Exploit Critical ServiceNow AI Platform Zero-Day to Execute Arbitrary Code",
-      "link": "https://gbhackers.com/servicenow-ai-platform-zero-day/",
-      "desc": "ServiceNow confirmed that attackers exploited a critical zero-day vulnerability in its AI Platform before the company fixed it. The flaw, tracked as CVE-2026-138442, allows an unauthenticated attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. ServiceNow described the exploitation as limited and said it directly notified customers it identified as [&#",
-      "pubDate": "Wed, 23 Dec 2026 13:05:37 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-138442",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-138442"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-d39e2c1d7b4d",
-      "title": "Meta’s WhatsApp Muse AI Agent Exposes Users to Privacy and Prompt Injection Risks",
-      "link": "https://gbhackers.com/metas-whatsapp-muse-ai-agent-exposes-users/",
-      "desc": "Dutch consumer advocacy group Consumentenbond has advised against using Meta’s Muse AI agent after several days of testing, citing privacy risks for users and their contacts, unclear approval prompts, and the potential for prompt injection. Muse became available in the Netherlands on December 7, 2026, including through WhatsApp. Unlike a chatbot that only answers questions, [&#8230;]\nThe post Meta",
-      "pubDate": "Wed, 23 Dec 2026 12:55:38 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-f23d621c7b03",
-      "title": "Fujifilm Shuts Down Cloud Services Following Unauthorized Access Attempt",
-      "link": "https://gbhackers.com/fujifilm-shuts-down-cloud-services/",
-      "desc": "Fujifilm Business Innovation temporarily suspended or restricted several cloud services after detecting unauthorized activity in the authentication infrastructure. The company took the affected services offline or limited access at approximately 1 a.m. Japan Standard Time on December 18, 2026. A December 21 notice described an unauthorized access attempt, while a December 23 update confirmed that ",
-      "pubDate": "Wed, 23 Dec 2026 11:46:41 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-de021546d963",
-      "title": "Meta Rolls Out Post-Quantum End-to-End Encryption for WhatsApp Messages",
-      "link": "https://gbhackers.com/post-quantum-end-to-end-encryption-for-whatsapp-messages/",
-      "desc": "Meta has begun rolling out hybrid post-quantum end-to-end encryption for WhatsApp, starting with one-to-one messages on mobile and web. The company disclosed the phased rollout on December 21 and expects to extend protection to more features and platforms in the first half of 2027. The WhatsApp update is part of a broader migration, with Meta [&#8230;]\nThe post Meta Rolls Out Post-Quantum End-to-E",
-      "pubDate": "Wed, 23 Dec 2026 11:30:10 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-bc72cda60def",
-      "title": "French Bank Crédit Mutuel Arkéa Cyberattack Losses Could Reach €220 Million",
-      "link": "https://gbhackers.com/french-bank-credit-mutuel-arkea-cyberattack/",
-      "desc": "French prosecutors have put the preliminary cost of a cyberattack on Crédit Mutuel Arkéa at €220 million, more than double the roughly €100 million the lender reported missing in November. The Paris public prosecutor’s office confirmed it had supplied the figure to French business daily Les Echos. However, it cautioned that it was not a [&#8230;]\nThe post French Bank Crédit Mutuel Arkéa Cyberattac",
-      "pubDate": "Wed, 23 Dec 2026 11:15:56 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-2ad355c5ffa4",
-      "title": "Hackers Abuse ARTEX AI Framework to Automate Credential Theft and Enterprise Network Intrusions",
-      "link": "https://gbhackers.com/hackers-abuse-artex-ai-framework/",
-      "desc": "An offline review of an ARTEX operator’s files shows how attackers can use an AI-enabled penetration testing framework to pursue multiple intrusion attempts and collect credentials in parallel. Rapid7’s research examined 645 files totaling about 203 MiB, including 3,554 finding records dated November 30 through December 5, 2026. Researchers identified 310 distinct strings that appeared [&#8230;]\nT",
-      "pubDate": "Wed, 23 Dec 2026 10:53:28 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-cca04f34aece",
-      "title": "Hackers Abuse ManageEngine Software to Harvest Chrome and Edge Browser Data",
-      "link": "https://gbhackers.com/manageengine-software-abuse/",
-      "desc": "A ValleyRAT campaign now installs the legitimate ManageEngine Endpoint Central agent on infected Windows machines. It then drops a Go-based stealer that collects Chrome and Edge data. LevelBlue&#8217;s Global Security Operations Center (GSOC) says it has detected numerous cases since the second half of 2026. The latest wave starts with spam email aimed mainly at [&#8230;]\nThe post Hackers Abuse Ma",
-      "pubDate": "Wed, 23 Dec 2026 09:53:14 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-2d5de5a4dd84",
-      "title": "Hackers Can Trick DNS Servers Into Trusting Fake Internet Addresses",
-      "link": "https://gbhackers.com/dns-trust-exploitation/",
-      "desc": "Researchers have shown that DNSSEC protections can hold within each standard yet fail where the standards meet in a resolver&#8217;s cache. The result is a cache-poisoning attack in which a signed child zone&#8217;s registrant makes vulnerable resolvers return forged answers for nonexistent names in the parent zone, with the authenticated data (AD) bit set. Resolvers [&#8230;]\nThe post Hackers Can",
-      "pubDate": "Wed, 23 Dec 2026 09:28:06 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-e8b1e7482f02",
-      "title": "Node.js RCE Exploit Found Just Three Days After Flaw Disclosure",
-      "link": "https://hackread.com/node-js-rce-exploit-found-after-flaw-disclosure/",
-      "desc": "ReversingLabs reports a Python attack script targeting Node.js vulnerability CVE-2026-143945, bypassing JSON security limits to enable remote code execution.",
-      "pubDate": "Wed, 23 Dec 2026 17:53:00 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-143945",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-143945"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-bdda4ab967c0",
-      "title": "US Indicts Two ShinyHunters Hackers Over $30M Extortion Scheme",
-      "link": "https://hackread.com/us-indicts-two-shinyhunters-hackers-extortion-scheme/",
-      "desc": "The US DOJ unseals charges against two alleged ShinyHunters hackers over $30 million in extortion demands, corporate data theft and BreachForums operations.",
-      "pubDate": "Tue, 22 Dec 2026 18:44:02 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-87d841ca52e7",
-      "title": "SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs",
-      "link": "https://hackread.com/sugarbabies-dating-site-leak-photos-videos-id-docs/",
-      "desc": "Cybersecurity researcher Jeremiah Fowler found unsecured cloud storage linked to SugarBabies, exposing sensitive user data and creating identity theft and sextortion risks.",
-      "pubDate": "Tue, 22 Dec 2026 12:21:09 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-48f752bcb5eb",
-      "title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
-      "link": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
-      "desc": "Guitar Center confirms a data breach affecting nearly 4.4 million people, exposing payment card numbers, financial account information and account codes.",
-      "pubDate": "Mon, 21 Dec 2026 22:30:37 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-ca6a9a465cc4",
-      "title": "How AI Is Changing Phishing Training",
-      "link": "https://hackread.com/how-ai-is-changing-phishing-training/",
-      "desc": "Learn how AI is changing phishing training, from realistic attack simulations and voice impersonation to employee awareness and verification practices.",
-      "pubDate": "Mon, 21 Dec 2026 22:00:00 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-febceea8de32",
-      "title": "How to Buy Crypto Safely Online: A Security Checklist for First-Time Buyers",
-      "link": "https://hackread.com/how-to-buy-crypto-security-checklist-first-time-buyers/",
-      "desc": "Online scams targeting cryptocurrency users remain a major concern, particularly during the holiday season. While blockchain technology offers&#8230;",
-      "pubDate": "Mon, 21 Dec 2026 20:27:35 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-5394601de829",
-      "title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
-      "link": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
-      "desc": "French investment firm Ardian confirms a CRM data breach as WhiteArmor hackers claim to have stolen 581GB of sensitive data and demand $10M in Bitcoin.",
-      "pubDate": "Mon, 21 Dec 2026 18:39:31 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-d92a9513d360",
-      "title": "Best Static Analysis Tools for C# and .NET Enterprise Applications (2026)",
-      "link": "https://hackread.com/best-static-analysis-tools-c-net-enterprise-applications/",
-      "desc": "Compare the six best static analysis tools for C# and .NET in 2026, covering enterprise security, code quality,&#8230;",
-      "pubDate": "Mon, 21 Dec 2026 17:10:09 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-971a29f0fc2a",
-      "title": "What Happens to Agentic AI Security When Nobody Owns the Agent?",
-      "link": "https://hackread.com/what-happens-to-agentic-ai-security-owning-agent/",
-      "desc": "Agentic AI security starts with named owners. Learn how to limit agent permissions, trace actions and revoke its credentials when an agent is retired.",
-      "pubDate": "Mon, 21 Dec 2026 16:20:35 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-5c0765de7626",
-      "title": "Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions",
-      "link": "https://hackread.com/apple-fake-meta-muse-apps-steal-facebook-sessions/",
-      "desc": "Apple approved five fake Meta Muse apps that could steal Facebook sessions even after users completed two-factor authentication, a researcher reports.",
-      "pubDate": "Mon, 21 Dec 2026 15:44:10 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
