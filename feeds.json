@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T16:19:17.437344+00:00",
-  "sources_ok": 13,
+  "generated_at": "2026-12-25T21:27:27.632966+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -91,8 +90,65 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 165,
+  "total": 175,
   "articles": [
+    {
+      "id": "TheHa-dddccfbb2484",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "desc": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+      "pubDate": "Fri, 25 Dec 2026 23:58:52 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-8e9bf524cc69",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "desc": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.\n\n\"Earlier this morning we detected a deposit processing bug that was exploited",
+      "pubDate": "Fri, 25 Dec 2026 22:49:21 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-bc688fa4134f",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "desc": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.\n\nUpdating the usual",
+      "pubDate": "Fri, 25 Dec 2026 21:23:47 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-e6e8a5d0666b",
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -334,70 +390,6 @@
       "iocs": {
         "cves": [
           "CVE-2026-156441"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-ca11b618f94e",
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "desc": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.\n\nIn total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
-      "pubDate": "Thu, 24 Dec 2026 01:06:16 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-80a1b6891235",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "desc": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
-      "pubDate": "Wed, 23 Dec 2026 22:20:51 +0530",
-      "source": "The Hacker News",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-666d76496b64",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "desc": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.\n\nOps Manager is",
-      "pubDate": "Wed, 23 Dec 2026 21:39:00 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-155101",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-155101"
         ],
         "ips": [],
         "hashes": []
@@ -787,6 +779,63 @@
       "ts": 0
     },
     {
+      "id": "GBHack-935da95475a3",
+      "title": "The Cabal Hackers Abuse ARTEX and Stolen AI Tokens to Breach Enterprises",
+      "link": "https://gbhackers.com/the-cabal-hackers-abuse-artex/",
+      "desc": "The Cabal, a data extortion group that surfaced in November 2026, claims it used the ARTEX artificial intelligence framework and stolen AI tokens in an attack on DoorDash. In a December 22 threat intelligence report, KELA identified two suspected teenage operators and assessed that AI automation and purchased access helped the group target larger enterprises [&#8230;]\nThe post The Cabal Hackers Ab",
+      "pubDate": "Fri, 25 Dec 2026 14:05:39 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-e3c881539d6b",
+      "title": "KFC Japan Data Breach Could Impact 17.45 Million App Users",
+      "link": "https://gbhackers.com/kfc-japan-data-breach/",
+      "desc": "KFC Japan is investigating a potential data breach involving up to 17.45 million app members after an unauthorized third party accessed a cloud analytics service operated by an external vendor. The figure represents the number of members whose information is under review, not a confirmed count of people whose data was stolen. KFC Japan Data [&#8230;]\nThe post KFC Japan Data Breach Could Impact 17.",
+      "pubDate": "Fri, 25 Dec 2026 13:48:49 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-d80532681c50",
+      "title": "Lazarus Hackers Deploy Rewritten BLINDINGCAN Backdoor to Steal Browser Passwords and Cookies",
+      "link": "https://gbhackers.com/lazarus-hackers-deploy-rewritten-blindingcan-backdoor/",
+      "desc": "Lazarus hackers deployed a rewritten BLINDINGCAN backdoor on a Windows machine in Japan in November 2026, using it to install tools that stole saved browser passwords and session cookies. Gen Threat Labs traced the intrusion from an already-persistent Windows service to three malicious loaders, multiple keylogger builds, and two browser data-collection tools. Researchers did not [&#8230;]\nThe post",
+      "pubDate": "Fri, 25 Dec 2026 13:34:09 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-b70bf589b567",
       "title": "Bank of India Suspends Online Banking and Fund Transfers After Suspected Cyberattack",
       "link": "https://gbhackers.com/bank-of-india-cyberattack/",
@@ -920,31 +969,12 @@
       "ts": 0
     },
     {
-      "id": "GBHack-414a72a8d65b",
-      "title": "Palo Alto Networks to Acquire Terra Security to Strengthen Agentic Offensive Security",
-      "link": "https://gbhackers.com/palo-alto-networks-to-acquire-terra-security/",
-      "desc": "Palo Alto Networks announced that it intends to acquire Terra Security. This company uses AI agents to test enterprise defenses. The proposed deal would bring Terra’s continuous penetration testing and red teaming capabilities into the Cortex security operations platform. Palo Alto Networks expects the transaction to close in its fiscal third quarter of 2027, subject [&#8230;]\nThe post Palo Alto N",
-      "pubDate": "Thu, 24 Dec 2026 09:39:02 +0000",
-      "source": "GBHackers",
-      "cat": "redteam",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-1d1db8c59a69",
-      "title": "Firewalls by Price in 2027: 10 Compared on Value",
-      "link": "https://gbhackers.com/firewall-pricing-comparison/",
-      "desc": "Firewall pricing is a trap for the unwary, because the number on the quote is rarely the number you pay. The appliance is the entry fee; the recurring security subscription threat prevention, filtering, URL categorisation, updates is where the real money goes, often dwarfing the hardware over a three- or five-year life. Add support tiers, [&#8230;]\nThe post Firewalls by Price in 2027: 10 Compared ",
-      "pubDate": "Thu, 24 Dec 2026 07:52:55 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-8e00d97727c1",
+      "title": "6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools",
+      "link": "https://hackread.com/best-shadow-ai-detection-tools/",
+      "desc": "A developer installs a coding agent on a work laptop, connects it to a local MCP server, and&#8230;",
+      "pubDate": "Thu, 24 Dec 2026 16:28:53 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
@@ -958,12 +988,171 @@
       "ts": 0
     },
     {
-      "id": "GBHack-b6499c1f2f37",
-      "title": "Beyond Fortinet: 10 Firewall Alternatives Compared for 2027",
-      "link": "https://gbhackers.com/fortinet-alternatives/",
-      "desc": "Fortinet earned its place in thousands of networks honestly strong performance, broad features, and pricing that undercut the premium names. But plenty of teams reach a point where they want to look elsewhere, and the reasons are consistent: a preference for best-in-class prevention over all-round value, a wish to consolidate on a different vendor’s ecosystem, [&#8230;]\nThe post Beyond Fortinet: 1",
-      "pubDate": "Thu, 24 Dec 2026 07:50:46 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-337e3fd8f101",
+      "title": "Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August",
+      "link": "https://hackread.com/akamai-mitigated-ddos-attacks-rockstar-games/",
+      "desc": "Akamai blocked over 1,000 DDoS attacks against Rockstar Games since August 2026, while delivering nearly 2 exabytes of GTA VI downloads to console users.",
+      "pubDate": "Thu, 24 Dec 2026 06:20:20 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-e8b1e7482f02",
+      "title": "Node.js RCE Exploit Found Just Three Days After Flaw Disclosure",
+      "link": "https://hackread.com/node-js-rce-exploit-found-after-flaw-disclosure/",
+      "desc": "ReversingLabs reports a Python attack script targeting Node.js vulnerability CVE-2026-143945, bypassing JSON security limits to enable remote code execution.",
+      "pubDate": "Wed, 23 Dec 2026 17:53:00 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-143945",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-143945"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-bdda4ab967c0",
+      "title": "US Indicts Two ShinyHunters Hackers Over $30M Extortion Scheme",
+      "link": "https://hackread.com/us-indicts-two-shinyhunters-hackers-extortion-scheme/",
+      "desc": "The US DOJ unseals charges against two alleged ShinyHunters hackers over $30 million in extortion demands, corporate data theft and BreachForums operations.",
+      "pubDate": "Tue, 22 Dec 2026 18:44:02 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-87d841ca52e7",
+      "title": "SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs",
+      "link": "https://hackread.com/sugarbabies-dating-site-leak-photos-videos-id-docs/",
+      "desc": "Cybersecurity researcher Jeremiah Fowler found unsecured cloud storage linked to SugarBabies, exposing sensitive user data and creating identity theft and sextortion risks.",
+      "pubDate": "Tue, 22 Dec 2026 12:21:09 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-48f752bcb5eb",
+      "title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
+      "link": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
+      "desc": "Guitar Center confirms a data breach affecting nearly 4.4 million people, exposing payment card numbers, financial account information and account codes.",
+      "pubDate": "Mon, 21 Dec 2026 22:30:37 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-ca6a9a465cc4",
+      "title": "How AI Is Changing Phishing Training",
+      "link": "https://hackread.com/how-ai-is-changing-phishing-training/",
+      "desc": "Learn how AI is changing phishing training, from realistic attack simulations and voice impersonation to employee awareness and verification practices.",
+      "pubDate": "Mon, 21 Dec 2026 22:00:00 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-febceea8de32",
+      "title": "How to Buy Crypto Safely Online: A Security Checklist for First-Time Buyers",
+      "link": "https://hackread.com/how-to-buy-crypto-security-checklist-first-time-buyers/",
+      "desc": "Online scams targeting cryptocurrency users remain a major concern, particularly during the holiday season. While blockchain technology offers&#8230;",
+      "pubDate": "Mon, 21 Dec 2026 20:27:35 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-5394601de829",
+      "title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
+      "link": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+      "desc": "French investment firm Ardian confirms a CRM data breach as WhiteArmor hackers claim to have stolen 581GB of sensitive data and demand $10M in Bitcoin.",
+      "pubDate": "Mon, 21 Dec 2026 18:39:31 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-d92a9513d360",
+      "title": "Best Static Analysis Tools for C# and .NET Enterprise Applications (2026)",
+      "link": "https://hackread.com/best-static-analysis-tools-c-net-enterprise-applications/",
+      "desc": "Compare the six best static analysis tools for C# and .NET in 2026, covering enterprise security, code quality,&#8230;",
+      "pubDate": "Mon, 21 Dec 2026 17:10:09 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
