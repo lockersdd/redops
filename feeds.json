@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:19:10.725994+00:00",
+  "generated_at": "2026-12-26T15:06:41.838290+00:00",
   "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
@@ -92,6 +92,25 @@
   },
   "total": 175,
   "articles": [
+    {
+      "id": "TheHa-2c645a01bb35",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "desc": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.\n\nIn a small number of cases, the breach also led",
+      "pubDate": "Sat, 26 Dec 2026 14:17:44 +0530",
+      "source": "The Hacker News",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-d9e25f3aec3a",
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
@@ -358,32 +377,6 @@
       "tags": [],
       "iocs": {
         "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-5273dee8d4ca",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "desc": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
-      "pubDate": "Thu, 24 Dec 2026 14:54:16 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-107101",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-107101"
-        ],
         "ips": [],
         "hashes": []
       },
@@ -772,6 +765,63 @@
       "ts": 0
     },
     {
+      "id": "GBHack-3e8530f692f4",
+      "title": "Hackers Combine Agentic AI Frameworks With Traditional Hacking Tools to Automate Cyberattacks",
+      "link": "https://gbhackers.com/agentic-ai-frameworks/",
+      "desc": "Threat actors are using agentic AI to accelerate cyberattacks without replacing the scanners, tunneling utilities, and remote-access tooling that defenders already track. ExtraHop Threat Labs found recognizable offensive tools on 237 of 756 servers associated with agentic offensive frameworks. The findings complement reported ARTEX intrusions, in which responders observed initial access in under f",
+      "pubDate": "Sat, 26 Dec 2026 06:26:11 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-632c88d9d367",
+      "title": "Coinbase Confirms Christmas Day Exploit, Estimated $85.6 Million Stolen",
+      "link": "https://gbhackers.com/coinbase-confirms-christmas-day-exploit/",
+      "desc": "Coinbase confirmed on December 25 that an attacker exploited a defect in its deposit-processing software to steal corporate funds. Chief Security Officer Jeff Lunglhofer said the exchange detected the issue on Christmas morning and patched it. Coinbase said customer funds and corporate operations were unaffected. Blockchain analytics firm Lookonchain estimated the theft at $85.6 million, [&#8230;]",
+      "pubDate": "Sat, 26 Dec 2026 06:07:43 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-0e1f78b58e4f",
+      "title": "New Rekoobe Backdoor Targets Linux Systems to Execute Remote Commands",
+      "link": "https://gbhackers.com/rekoobe-backdoor-linux-systems-2/",
+      "desc": "An incident response investigation uncovered a new variant of the Rekoobe Linux backdoor. In its December 18, 2026, report, the team described a 64-bit Executable and Linkable Format (ELF) implant derived from the open-source Tiny Shell backdoor. The recovered sample listened on TCP port 35895 across all IPv4 interfaces, giving an authenticated operator an interactive [&#8230;]\nThe post New Rekoob",
+      "pubDate": "Sat, 26 Dec 2026 05:49:59 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-5518809c6bdf",
       "title": "Hackers Exploit Microsoft IIS Vulnerability to Compromise 110+ Servers in 34 Hours.",
       "link": "https://gbhackers.com/microsoft-iis-vulnerability/",
@@ -905,52 +955,14 @@
       "ts": 0
     },
     {
-      "id": "GBHack-0c66386121dc",
-      "title": "Apple AirDrop Flaw Lets Hackers Take Control of iPhones Without User Interaction",
-      "link": "https://gbhackers.com/apple-airdrop-flaw/",
-      "desc": "Security researchers demonstrated that an AirDrop authentication flaw could let an attacker take control of a nearby iPhone without the owner touching it, even with AirDrop set to Contacts Only. Calif researcher Stefan Esser disclosed the findings on December 24, 2026, after testing a five-stage attack on an iPhone 18 Pro running iOS 27.3. Apple [&#8230;]\nThe post Apple AirDrop Flaw Lets Hackers T",
-      "pubDate": "Fri, 25 Dec 2026 05:22:21 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-f5dc01e9d866",
+      "title": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
+      "link": "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/",
+      "desc": "CloudSEK identifies the MOTT.ADB botnet targeting Android phones and TV boxes through exposed ADB services, with 2,720 victim IPs in 83 countries.",
+      "pubDate": "Sat, 26 Dec 2026 10:50:55 +0000",
+      "source": "HackRead",
       "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-ee5bedee2b31",
-      "title": "Rsyslog OpenSSL Flaw Allows Attackers to Inject Forged Log Records",
-      "link": "https://gbhackers.com/rsyslog-openssl-flaw/",
-      "desc": "Rsyslog has patched a vulnerability in its OpenSSL network stream driver that can allow unauthorized peers to submit forged log records to affected collectors. The flaw, tracked as GHSA-cgw2-vc9c-p4g9, affects versions through 8.2612.21 and was fixed in daily stable release 8.2612.22. The project rated the issue medium severity with a CVSS 3.1 score of 5.9 [&#8230;]\nThe post Rsyslog OpenSSL Flaw A",
-      "pubDate": "Fri, 25 Dec 2026 05:01:59 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-2064425df57f",
-      "title": "Hackers Can Hijack Truckers’ Phone Calls to Help Steal Cargo Without Touching a Truck",
-      "link": "https://gbhackers.com/truckers-phone-calls-hijacking/",
-      "desc": "An active campaign against European freight firms. It combines call-diverting Android spyware, a Windows loader, and a live phishing console, all running from one operator-controlled AWS server. The page credits the app to &#8220;Furet Company&#8221; and shows an inflated 4.8-star rating from 36K reviews. It resolved to 13.63.66[.]26 and served cargo-portal.apk under a TLS certificate [&#8230;]\nTh",
-      "pubDate": "Thu, 24 Dec 2026 12:21:12 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
+      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -1129,25 +1141,6 @@
       "source": "HackRead",
       "cat": "breaches",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-d92a9513d360",
-      "title": "Best Static Analysis Tools for C# and .NET Enterprise Applications (2026)",
-      "link": "https://hackread.com/best-static-analysis-tools-c-net-enterprise-applications/",
-      "desc": "Compare the six best static analysis tools for C# and .NET in 2026, covering enterprise security, code quality,&#8230;",
-      "pubDate": "Mon, 21 Dec 2026 17:10:09 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
