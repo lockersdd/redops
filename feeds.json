@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:33:57.331196+00:00",
+  "generated_at": "2026-12-26T08:19:10.725994+00:00",
   "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
@@ -92,6 +92,25 @@
   },
   "total": 175,
   "articles": [
+    {
+      "id": "TheHa-d9e25f3aec3a",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "desc": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+      "pubDate": "Sat, 26 Dec 2026 12:16:11 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-b1f679b8a78f",
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -365,25 +384,6 @@
         "cves": [
           "CVE-2026-107101"
         ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-d8707f59b7b4",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "desc": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
-      "pubDate": "Thu, 24 Dec 2026 12:02:03 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
         "ips": [],
         "hashes": []
       },
@@ -772,6 +772,44 @@
       "ts": 0
     },
     {
+      "id": "GBHack-5518809c6bdf",
+      "title": "Hackers Exploit Microsoft IIS Vulnerability to Compromise 110+ Servers in 34 Hours.",
+      "link": "https://gbhackers.com/microsoft-iis-vulnerability/",
+      "desc": "Multiple threat actors compromised 115 Microsoft Internet Information Services (IIS) servers across more than 80 organizations in 34 hours, according to Check Point Research’s December 16 analysis. Check Point Research’s December 16 analysis found that the first malicious command in its telemetry ran at 09:14 UTC on December 9, 2026, the day a public proof [&#8230;]\nThe post Hackers Exploit Micros",
+      "pubDate": "Sat, 26 Dec 2026 05:30:53 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-253ea93a5d58",
+      "title": "Adminer SQL Injection Vulnerability Lets Hackers Execute SQL Commands With Admin Privileges",
+      "link": "https://gbhackers.com/adminer-sql-injection-vulnerability/",
+      "desc": "Adminer 6.3.4 patches a critical pre-authentication remote code execution flaw in the PHP database management tool. The issue, tracked as GHSA-ppcf-545x-q33p, affects the vrana/adminer Composer package through version 6.3.3. An attacker who can reach the login page needs neither valid database credentials nor an Adminer account. Unlike SQL injection, the flaw does not execute queries [&#8230;]\nThe",
+      "pubDate": "Sat, 26 Dec 2026 05:18:19 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-935da95475a3",
       "title": "The Cabal Hackers Abuse ARTEX and Stolen AI Tokens to Breach Enterprises",
       "link": "https://gbhackers.com/the-cabal-hackers-abuse-artex/",
@@ -910,44 +948,6 @@
       "link": "https://gbhackers.com/truckers-phone-calls-hijacking/",
       "desc": "An active campaign against European freight firms. It combines call-diverting Android spyware, a Windows loader, and a live phishing console, all running from one operator-controlled AWS server. The page credits the app to &#8220;Furet Company&#8221; and shows an inflated 4.8-star rating from 36K reviews. It resolved to 13.63.66[.]26 and served cargo-portal.apk under a TLS certificate [&#8230;]\nTh",
       "pubDate": "Thu, 24 Dec 2026 12:21:12 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-f9e193c860c1",
-      "title": "WA Sync Malware Steals WhatsApp Sessions, Browser Cookies and Saved Passwords",
-      "link": "https://gbhackers.com/wa-sync-malware-steals-whatsapp-sessions/",
-      "desc": "An active WhatsApp account theft campaign targeting small and midsize businesses across Asia-Pacific, primarily in Southeast Asia. Attackers send fake invoices and other business documents through WhatsApp, then use a legitimate remote management agent to deploy two malware families. WA Extractor targets WhatsApp Web sessions, while WA Sync also collects browser cookies and saved passwords, [&#823",
-      "pubDate": "Thu, 24 Dec 2026 12:20:16 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-2838b6ded06f",
-      "title": "Hackers Exploit WordPress File Upload Plugins to Deploy Web Shells Using a University Firewall",
-      "link": "https://gbhackers.com/hackers-exploit-wordpress-file-upload-plugins/",
-      "desc": "An attacker used an OPNsense firewall on an Indonesian university network to run a mass exploitation campaign against WordPress sites, deploying working web shells on six sites across five organizations. A seventh site executed a test file but rejected the web shell, while another 12 hostnames stored attacker files without executing them. The firewall hosted [&#8230;]\nThe post Hackers Exploit Word",
-      "pubDate": "Thu, 24 Dec 2026 09:58:12 +0000",
       "source": "GBHackers",
       "cat": "threats",
       "sev": "high",
