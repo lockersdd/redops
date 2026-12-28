@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:29:49.605824+00:00",
+  "generated_at": "2026-12-28T08:46:44.122372+00:00",
   "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
@@ -92,6 +92,108 @@
   },
   "total": 175,
   "articles": [
+    {
+      "id": "TheHa-2d7482033b66",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "desc": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+      "pubDate": "Mon, 28 Dec 2026 11:16:55 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-0dcf4285b9ed",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "desc": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+      "pubDate": "Mon, 28 Dec 2026 10:04:56 +0530",
+      "source": "The Hacker News",
+      "cat": "breaches",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-efb9af2fff84",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "desc": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.\n\nThe vulnerability, tracked as",
+      "pubDate": "Mon, 28 Dec 2026 09:46:20 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-00e41db64d8d",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "desc": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.\n\nHaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+      "pubDate": "Mon, 28 Dec 2026 09:19:24 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-d3e291085f47",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "desc": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.\n\nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "pubDate": "Mon, 28 Dec 2026 08:34:29 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-160591",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-160591"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-2c645a01bb35",
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -279,101 +381,6 @@
       "source": "The Hacker News",
       "cat": "breaches",
       "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-15313b4d88a4",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "desc": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-      "pubDate": "Fri, 25 Dec 2026 11:16:28 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-015da7ee58d4",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "desc": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\n\nThe software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-      "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-62629e79179b",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "desc": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.\n\nGuardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
-      "pubDate": "Thu, 24 Dec 2026 19:39:37 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-13e8db3059b5",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "desc": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied.\n\nThat leaves the",
-      "pubDate": "Thu, 24 Dec 2026 19:36:20 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-8e3f27d3b1d8",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "desc": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
-      "pubDate": "Thu, 24 Dec 2026 14:54:19 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -575,6 +582,63 @@
       "ts": 0
     },
     {
+      "id": "Securi-bff6b214b4bf",
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "desc": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.\nThe post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek.",
+      "pubDate": "Mon, 28 Dec 2026 07:50:08 +0000",
+      "source": "SecurityWeek",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-48cb62f06805",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "desc": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28.\nThe post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek.",
+      "pubDate": "Mon, 28 Dec 2026 07:27:09 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "Securi-df7ee5bf06b6",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "desc": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.\nThe post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek.",
+      "pubDate": "Mon, 28 Dec 2026 05:41:08 +0000",
+      "source": "SecurityWeek",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Securi-01136d5c1ead",
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
       "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
@@ -708,13 +772,13 @@
       "ts": 0
     },
     {
-      "id": "Securi-e16d11eb52c0",
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "desc": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.\nThe post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.",
-      "pubDate": "Wed, 23 Dec 2026 11:49:58 +0000",
-      "source": "SecurityWeek",
-      "cat": "breaches",
+      "id": "GBHack-065de80127d0",
+      "title": "AmcaStealer Malware Bypasses Chrome App-Bound Encryption to Steal Passwords and Cookies",
+      "link": "https://gbhackers.com/amcastealer-malware/",
+      "desc": "A new Electron-based infostealer disguised as a Microsoft system service is defeating Chrome&#8217;s App-Bound Encryption (ABE). AmcaStealer first appeared on 4 December 2026. Its Python payload tries five separate methods to recover the browser keys that protect saved passwords, cookies and cards. AmcaStealer ships as an electron-builder portable installer that unpacks to a WinSysSvc folder [&#82",
+      "pubDate": "Mon, 28 Dec 2026 05:28:58 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -727,14 +791,14 @@
       "ts": 0
     },
     {
-      "id": "Securi-e9804445914d",
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-      "desc": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.\nThe post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
-      "pubDate": "Wed, 23 Dec 2026 09:22:29 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "critical",
+      "id": "GBHack-6fef911f2b77",
+      "title": "Researchers Uncover HYFLOCK Ransomware Tools Targeting Mexico’s Energy Infrastructure",
+      "link": "https://gbhackers.com/hyflock-ransomware-2/",
+      "desc": "An exposed server holding intrusion tooling aimed at environments tied to Mexico&#8217;s energy sector, labeled CNIH and SENER. The material includes code to map internal networks, test credentials, enumerate shares, and prepare command execution on Windows servers access and databases. The files point to deliberate preparation for an attack, but no technical link to HYFLOCK [&#8230;]\nThe post Res",
+      "pubDate": "Mon, 28 Dec 2026 05:05:28 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -746,13 +810,13 @@
       "ts": 0
     },
     {
-      "id": "Securi-5f514688f59d",
-      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-      "desc": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.\nThe post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek.",
-      "pubDate": "Wed, 23 Dec 2026 09:15:10 +0000",
-      "source": "SecurityWeek",
-      "cat": "breaches",
+      "id": "GBHack-9a061799e66a",
+      "title": "Hackers Deploy New Rust Malware to Spy on Windows Users and Control Their PCs",
+      "link": "https://gbhackers.com/rust-based-malware/",
+      "desc": "A previously undocumented Rust-based remote access agent is now the final payload in the latest UAC-0184 campaign. It replaces Remcos, the tool that ended every wave the researcher unpacked from March to June 2026. Each archive holds shortcut files disguised as documents. Three Ukrainian-themed lures reference property inspections, and two Russian-language lures reference a title [&#8230;]\nThe pos",
+      "pubDate": "Mon, 28 Dec 2026 04:27:19 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -887,63 +951,6 @@
       "source": "GBHackers",
       "cat": "breaches",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-d80532681c50",
-      "title": "Lazarus Hackers Deploy Rewritten BLINDINGCAN Backdoor to Steal Browser Passwords and Cookies",
-      "link": "https://gbhackers.com/lazarus-hackers-deploy-rewritten-blindingcan-backdoor/",
-      "desc": "Lazarus hackers deployed a rewritten BLINDINGCAN backdoor on a Windows machine in Japan in November 2026, using it to install tools that stole saved browser passwords and session cookies. Gen Threat Labs traced the intrusion from an already-persistent Windows service to three malicious loaders, multiple keylogger builds, and two browser data-collection tools. Researchers did not [&#8230;]\nThe post",
-      "pubDate": "Fri, 25 Dec 2026 13:34:09 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-b70bf589b567",
-      "title": "Bank of India Suspends Online Banking and Fund Transfers After Suspected Cyberattack",
-      "link": "https://gbhackers.com/bank-of-india-cyberattack/",
-      "desc": "Bank of India temporarily suspended several digital banking services on December 24 after detecting an attempted cybersecurity incident in the transaction flow of its Universal Application. The state-owned lender halted online fund transfers and blocked customers from adding new beneficiaries across its retail internet banking, mobile banking, and corporate internet banking platforms. It said the ",
-      "pubDate": "Fri, 25 Dec 2026 13:08:52 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-3fe0ad16bee6",
-      "title": "Hackers Compromise 300+ Payment Pages Across 8 Countries to Steal Credit Card Data",
-      "link": "https://gbhackers.com/hackers-compromise-300-payment-pages/",
-      "desc": "Hackers planted a credit card skimmer on more than 300 payment pages across eight countries, targeting portals people use to pay parking fines, utility bills and property taxes. Guardio Labs named the operation PartyLine and linked it to PaperCut. This November 2026 compromise exposed about 80 US newspaper checkouts through a shared payment form. Researchers [&#8230;]\nThe post Hackers Compromise 3",
-      "pubDate": "Fri, 25 Dec 2026 05:49:18 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -2510,6 +2517,25 @@
       "ts": 0
     },
     {
+      "id": "Malwar-8c280724b41c",
+      "title": "A week in security (December 21 – December 27)",
+      "link": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2",
+      "desc": "Last week on Malwarebytes Labs: Stay safe!",
+      "pubDate": "Mon, 28 Dec 2026 08:01:00 GMT",
+      "source": "Malwarebytes",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Malwar-5611e740427d",
       "title": "How to set up your new phone safely this Christmas",
       "link": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
@@ -2765,25 +2791,6 @@
       "source": "Malwarebytes",
       "cat": "malware",
       "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Malwar-b4b935a7100c",
-      "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
-      "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
-      "desc": "Following a data breach at Hostelworld, affected customers report receiving scam WhatsApp messages containing their booking details.",
-      "pubDate": "Thu, 17 Dec 2026 11:51:00 GMT",
-      "source": "Malwarebytes",
-      "cat": "malware",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
