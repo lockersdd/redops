@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:27:35.876278+00:00",
+  "generated_at": "2026-12-30T21:36:27.193793+00:00",
   "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
@@ -92,6 +92,58 @@
   },
   "total": 175,
   "articles": [
+    {
+      "id": "TheHa-94d8efba4669",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "desc": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+      "pubDate": "Wed, 30 Dec 2026 20:48:58 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-19490",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-19490"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-30ebb2e86fd0",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "desc": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\n\n  CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "pubDate": "Wed, 30 Dec 2026 20:37:26 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-162355",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-162355"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-c46e6c7d773e",
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -361,44 +413,6 @@
       "ts": 0
     },
     {
-      "id": "TheHa-65d89752dd19",
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "desc": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update.\n\nThe developers left the key in place on",
-      "pubDate": "Tue, 29 Dec 2026 09:37:44 +0530",
-      "source": "The Hacker News",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-c1665ed5994c",
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "desc": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted.\n\nThe service stores secrets that",
-      "pubDate": "Tue, 29 Dec 2026 09:18:40 +0530",
-      "source": "The Hacker News",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
       "id": "Krebs-059a6457f346",
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
       "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -589,6 +603,25 @@
       "ts": 0
     },
     {
+      "id": "Securi-a6f002171336",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "desc": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.\nThe post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek.",
+      "pubDate": "Wed, 30 Dec 2026 17:34:33 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Securi-2e0cabfb4e1e",
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
       "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
@@ -746,25 +779,6 @@
       "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
       "desc": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.\nThe post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
       "pubDate": "Tue, 29 Dec 2026 10:25:43 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Securi-c29ecfb5ecc0",
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-      "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-      "desc": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.\nThe post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek.",
-      "pubDate": "Tue, 29 Dec 2026 08:42:00 +0000",
       "source": "SecurityWeek",
       "cat": "threats",
       "sev": "critical",
@@ -2823,6 +2837,25 @@
       "ts": 0
     },
     {
+      "id": "SANSI-f26314d765dc",
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "link": "https://isc.sans.edu/diary/rss/33662",
+      "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J&#x21;&#xd; &#xd; At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I can make this run on sentence go, to break grammar and cause any AI to have a fit and scream to correct",
+      "pubDate": "Wed, 30 Dec 2026 15:45:03 GMT",
+      "source": "SANS ISC",
+      "cat": "vulns",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "SANSI-cd777a3cef1c",
       "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
       "link": "https://isc.sans.edu/diary/rss/33660",
@@ -2983,25 +3016,6 @@
       "source": "SANS ISC",
       "cat": "vulns",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-979e70c09a12",
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "link": "https://isc.sans.edu/diary/rss/33642",
-      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "pubDate": "Mon, 21 Dec 2026 02:05:17 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -3191,6 +3205,25 @@
       "pubDate": "2026-12-16T12:02:57Z",
       "source": "Schneier",
       "cat": "tools",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HaveIB-de2a08b95159",
+      "title": "Vail Resorts - 8,945,406 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/Vail",
+      "desc": "In December 2026, ski resort operator Vail Resorts confirmed a data breach. The company had been named by the Inception extortion group, which subsequently published the data on its leak site. The breach exposed 8.9M unique email addresses. Other data varied by individual and included names, contact details, dates of birth, survey responses, Epic Pass purchases and partial credit card data. Some g",
+      "pubDate": "Wed, 30 Dec 2026 14:30:42 Z",
+      "source": "HaveIBeenPwned",
+      "cat": "breaches",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -3455,25 +3488,6 @@
       "link": "https://haveibeenpwned.com/Breach/TooLost",
       "desc": "In November 2026, an unauthorised party claimed to have obtained data from the music distributor for independent artists, Too Lost. The data contained 724k unique email addresses belonging to artists, their collaborators and fans. Some records also contained bcrypt password hashes, while a small subset included partial credit card data (last 4 digits and card type), identity verification informati",
       "pubDate": "Fri, 20 Nov 2026 19:17:16 Z",
-      "source": "HaveIBeenPwned",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HaveIB-e999135fbbdb",
-      "title": "Careers360 - 3,609,421 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/Careers360",
-      "desc": "In November 2026, data allegedly taken from the Indian education and careers platform Careers360 appeared on a public hacking forum. The 22M records included 3.6M unique email addresses alongside names, phone numbers, genders and caste categories, and most also contained students' entrance exam results, including ranks and marks.",
-      "pubDate": "Fri, 20 Nov 2026 03:44:54 Z",
       "source": "HaveIBeenPwned",
       "cat": "breaches",
       "sev": "high",
