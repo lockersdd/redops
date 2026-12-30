@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:13:33.451836+00:00",
+  "generated_at": "2026-12-30T07:00:58.118367+00:00",
   "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
@@ -92,6 +92,51 @@
   },
   "total": 175,
   "articles": [
+    {
+      "id": "TheHa-7b5b9e8d8da5",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+      "pubDate": "Wed, 30 Dec 2026 10:48:45 +0530",
+      "source": "The Hacker News",
+      "cat": "breaches",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2020-15175",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2020-15175"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-606c937401a7",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "desc": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
+      "pubDate": "Wed, 30 Dec 2026 08:08:42 +0530",
+      "source": "The Hacker News",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-99548055b5ff",
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -343,44 +388,6 @@
       "source": "The Hacker News",
       "cat": "threats",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-9c9d9cb32383",
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "desc": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.\n\nThe last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
-      "pubDate": "Tue, 29 Dec 2026 08:47:05 +0530",
-      "source": "The Hacker News",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-7cdb6d5f50db",
-      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-      "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-      "desc": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\n\nThe bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server.\n\nThe only release with",
-      "pubDate": "Tue, 29 Dec 2026 08:31:25 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -772,6 +779,103 @@
       "ts": 0
     },
     {
+      "id": "GBHack-fe1d3f598385",
+      "title": "26-Year-Old Linux glibc Flaw Allows Attackers to Gain Root Privileges",
+      "link": "https://gbhackers.com/26-year-old-linux-glibc-flaw/",
+      "desc": "A 26-year-old flaw in the GNU C Library lets attackers with an existing foothold on affected Linux systems gain root privileges without a password. Tracked as CVE-2026-136270, the vulnerability affects upstream glibc versions 2.2 through 2.44 and carries a CVSS 3.1 score of 7.8. The glibc project disclosed the issue on December 8, 2026, and [&#8230;]\nThe post 26-Year-Old Linux glibc Flaw Allows At",
+      "pubDate": "Wed, 30 Dec 2026 05:07:06 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-136270",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-136270"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-e428d45a7dbd",
+      "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
+      "link": "https://gbhackers.com/bytedance-ui-tars-vulnerability/",
+      "desc": "Attackers are exploiting a maximum-severity flaw in ByteDance&#8217;s open-source UI-TARS-desktop. It lets anyone who can reach an exposed MCP server run commands on a developer&#8217;s machine without credentials. Pluto Security researchers found the bug. VulnCheck assigned CVE-2026-81735 and added it to its Known Exploited Vulnerabilities (KEV) catalog. ByteDance UI-TARS Vulnerability UI-TARS-de",
+      "pubDate": "Tue, 29 Dec 2026 19:11:15 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-81735",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-81735"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-77b3283b8468",
+      "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+      "link": "https://gbhackers.com/linux-firewall-flaw/",
+      "desc": "Researchers at Ikotas Labs have disclosed BunkerBuster, a Linux kernel IPv6 flaw tracked as CVE-2026-157642. It lets a remote attacker reach services that a host firewall explicitly blocks from external access. Linux Firewall Flaw The Linux host firewall checks fields such as the protocol and destination port to decide whether to allow a packet. When [&#8230;]\nThe post 13-Year-Old Linux Flaw Lets ",
+      "pubDate": "Tue, 29 Dec 2026 18:37:13 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-157642",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-157642"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-b851b5b5ea33",
+      "title": "GROWI Flaw Lets Suspended Users Regain Access to Private Company Pages Without Approval",
+      "link": "https://gbhackers.com/growi-security-flaw/",
+      "desc": "A high-severity authorization flaw in GROWI, the open-source wiki platform, lets blocked users reactivate their own accounts without any administrator action. The maintainers published the advisory (GHSA-fv4h-6phg-fmv2) on December 28, 2026. They rate it High, with a CVSS score of 8.1. GROWI Security Flaw The invitation activation API did not check that the caller was [&#8230;]\nThe post GROWI Flaw",
+      "pubDate": "Tue, 29 Dec 2026 18:12:08 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-571f0ded33cb",
       "title": "Hacker Breaches Google Gemini to Steal Two Gemini 4 AI Model Codes",
       "link": "https://gbhackers.com/hacker-breaches-google-gemini-to-steal-two-gemini-4-ai-model-codes/",
@@ -882,82 +986,6 @@
       "source": "GBHackers",
       "cat": "threats",
       "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-9345240de8da",
-      "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
-      "link": "https://gbhackers.com/post-quantum-cryptography-migration-guide/",
-      "desc": "New York, United States, December 27th, 2026, CyberNewswire Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to post-quantum cryptography. The guide includes a read-only audit prompt and a companion skill for artificial intelligence (AI) coding agents. &#8220;What are we sending over the wire today that [&#8230",
-      "pubDate": "Mon, 28 Dec 2026 12:54:58 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-4f0d28ef2468",
-      "title": "CaravanCrawler AI Agents Scan 9,378 Hosts and Gain Access to 37 Systems Across Uzbekistan",
-      "link": "https://gbhackers.com/caravancrawler-ai-agents/",
-      "desc": "An AI-driven intrusion campaign against Uzbekistan. The operator, tracked as CaravanCrawler, ran an open-source penetration-testing framework against the country&#8217;s whole internet-facing address space. The operator also left the framework&#8217;s working files on an open web server. That gave analysts a rare view of the instructions, agent decisions and recorded results. The folder held the e",
-      "pubDate": "Mon, 28 Dec 2026 12:44:47 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-d9ec565d57e6",
-      "title": "Hackers Spread ValleyRAT Through Telegram Messages to Spy on Windows Users",
-      "link": "https://gbhackers.com/valleyrat-malware-campaign/",
-      "desc": "A Silver Fox-linked campaign in October 2026 that delivers the ValleyRAT backdoor through Telegram phishing messages. The victim was in Belarus, a country earlier Silver Fox operations had not targeted. Earlier activity hit several Asian countries and Russia. The victim received a Telegram message with an archive named &#8220;срочный заказ на закупку.zip&#8221;, which means &#8220;urgent [&#8230;]",
-      "pubDate": "Mon, 28 Dec 2026 11:14:43 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-797c704d7823",
-      "title": "New CoreServices Android RAT Disguised as File Manager Enables Remote Phone Control and SMS Theft",
-      "link": "https://gbhackers.com/coreservices-android-rat/",
-      "desc": "A previously undocumented Android remote access trojan is being distributed as a utility app called File Manager. Researcher Anurag (@Malwarehunterr) found it during threat hunting on December 26. The sample, CoreServices.apk, gives operators near-complete control of an infected phone through a web-based command-and-control panel and a built-in APK builder. The package installs under the display [",
-      "pubDate": "Mon, 28 Dec 2026 09:44:35 +0000",
-      "source": "GBHackers",
-      "cat": "malware",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
