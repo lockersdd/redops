@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T18:37:35.688506+00:00",
-  "sources_ok": 13,
+  "generated_at": "2026-12-30T00:13:33.451836+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -91,7 +90,7 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 165,
+  "total": 175,
   "articles": [
     {
       "id": "TheHa-99548055b5ff",
@@ -393,6 +392,25 @@
       "ts": 0
     },
     {
+      "id": "Krebs-059a6457f346",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "desc": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+      "pubDate": "Tue, 29 Dec 2026 23:17:21 +0000",
+      "source": "Krebs on Security",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Krebs-74e53a55e4ea",
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -553,25 +571,6 @@
       "source": "Krebs on Security",
       "cat": "threats",
       "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Krebs-31451a083382",
-      "title": "Want to Rent an Internet Address at the White House?",
-      "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-      "desc": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
-      "pubDate": "Thu, 05 Nov 2026 04:36:17 +0000",
-      "source": "Krebs on Security",
-      "cat": "threats",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -773,6 +772,25 @@
       "ts": 0
     },
     {
+      "id": "GBHack-571f0ded33cb",
+      "title": "Hacker Breaches Google Gemini to Steal Two Gemini 4 AI Model Codes",
+      "link": "https://gbhackers.com/hacker-breaches-google-gemini-to-steal-two-gemini-4-ai-model-codes/",
+      "desc": "A hacker abused an employee credential to enter a Google testing environment on December 24 and 25, then copied code from two Gemini 4 AI models. Google confirmed the theft on December 29, 2026. The affected models are Gemini 4 Hydrogen and Gemini 4 Carbon. Both are live products, not experimental builds. Google has since [&#8230;]\nThe post Hacker Breaches Google Gemini to Steal Two Gemini 4 AI Mo",
+      "pubDate": "Tue, 29 Dec 2026 16:55:12 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-c95aecefdf2b",
       "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
       "link": "https://gbhackers.com/citrix-cloud-data-breach/",
@@ -951,12 +969,183 @@
       "ts": 0
     },
     {
-      "id": "GBHack-d4b59690ed1d",
-      "title": "Choosing a Healthcare WAF in 2027: 10 Top Solutions",
-      "link": "https://gbhackers.com/waf-for-healthcare/",
-      "desc": "Healthcare has quietly become a web-and-API business. Patient portals, telehealth platforms, appointment and billing systems, and the FHIR APIs that stitch records between providers all face the internet, and every one of them is a door to protected health information that HIPAA guards and criminals prize. A web application firewall for this world has to [&#8230;]\nThe post Choosing a Healthcare WA",
-      "pubDate": "Mon, 28 Dec 2026 07:26:19 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-1832235b17f1",
+      "title": "The Best Cloud Container Runtime Protection Tools (and How Each Responds to Threats)",
+      "link": "https://hackread.com/best-cloud-container-runtime-protection-threats/",
+      "desc": "On November 5, 2026, OpenSSH released a fix for the authentication bypass vulnerability known as SSHole, which affects&#8230;",
+      "pubDate": "Tue, 29 Dec 2026 17:22:11 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-834262b2c6ea",
+      "title": "AI threat detection: how it works and where it falls short for SOC teams",
+      "link": "https://hackread.com/ai-threat-detection-how-it-works-soc-teams/",
+      "desc": "Explore AI threat detection methods, limitations, and deployment strategies to improve attack visibility, reduce alert fatigue, and strengthen SOC operations.",
+      "pubDate": "Mon, 28 Dec 2026 16:24:06 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-e319351e8908",
+      "title": "eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys",
+      "link": "https://hackread.com/ecurrency-ecr-wallet-verify-official-apps-protect-keys/",
+      "desc": "How to protect your eCurrency (ECR) wallet from phishing and fake apps eCurrency is a Layer-1 blockchain built&#8230;",
+      "pubDate": "Mon, 28 Dec 2026 15:26:28 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-c5a63060519a",
+      "title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
+      "link": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/",
+      "desc": "Sompo Japan’s second vendor breach puts up to 27.57 million records at risk, including personal details, insurance policy numbers and health information.",
+      "pubDate": "Mon, 28 Dec 2026 15:16:14 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-ecd6b789ee0d",
+      "title": "Passkeys Explained: A Faster, Safer Way to Log Into Your Crypto Account",
+      "link": "https://hackread.com/passkeys-explained-safer-way-log-crypto-account/",
+      "desc": "Passkeys replace passwords and one-time codes with a login tied to your own device. Here is how they work and how to set them up safely.",
+      "pubDate": "Mon, 28 Dec 2026 14:32:52 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-1baa479408e3",
+      "title": "Vodafone Data Breach Affects Up to 25,000 UK Customers",
+      "link": "https://hackread.com/vodafone-data-breach-25000-uk-customers/",
+      "desc": "Vodafone confirms a data breach affecting up to 25,000 UK customers, exposing bank account details, contact information and recent device purchases.",
+      "pubDate": "Mon, 28 Dec 2026 10:14:39 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-e0efdc23f4c7",
+      "title": "Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework",
+      "link": "https://hackread.com/hackers-exploit-microsoft-iis-vulnerability-nukerat/",
+      "desc": "NukeRAT, an open-source command-and-control (C2) framework released on GitHub in November, has already appeared in attacks exploiting a&#8230;",
+      "pubDate": "Mon, 28 Dec 2026 09:38:54 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-4dffb0af6b1e",
+      "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+      "link": "https://hackread.com/cryptography-consulting-releases-guide-to-help-organizations-migrate-to-post-quantum-cryptography/",
+      "desc": "New York, United States, 27th December 2026, CyberNewswire",
+      "pubDate": "Sun, 27 Dec 2026 08:30:53 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-f5dc01e9d866",
+      "title": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
+      "link": "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/",
+      "desc": "CloudSEK identifies the MOTT.ADB botnet targeting Android phones and TV boxes through exposed ADB services, with 2,720 victim IPs in 83 countries.",
+      "pubDate": "Sat, 26 Dec 2026 10:50:55 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-8e00d97727c1",
+      "title": "6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools",
+      "link": "https://hackread.com/best-shadow-ai-detection-tools/",
+      "desc": "A developer installs a coding agent on a work laptop, connects it to a local MCP server, and&#8230;",
+      "pubDate": "Thu, 24 Dec 2026 16:28:53 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "medium",
       "tags": [],
