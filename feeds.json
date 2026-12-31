@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T02:17:01.303012+00:00",
-  "sources_ok": 13,
+  "generated_at": "2026-12-31T09:44:45.237719+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -91,8 +90,110 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 165,
+  "total": 175,
   "articles": [
+    {
+      "id": "TheHa-75d2a1adf149",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "desc": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.\n\nThere is no evidence that the incident had any material impact, with no source code, customer or",
+      "pubDate": "Thu, 31 Dec 2026 14:21:31 +0530",
+      "source": "The Hacker News",
+      "cat": "breaches",
+      "sev": "critical",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-fa6a7ce411a0",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe Trellix HX Console flaws added to the KEV catalog are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An",
+      "pubDate": "Thu, 31 Dec 2026 14:18:35 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "critical",
+      "tags": [
+        {
+          "t": "CVE-2026-107101",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-107101"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-d8ce0a64dae7",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "desc": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+      "pubDate": "Thu, 31 Dec 2026 14:04:19 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-7c116ddffe6e",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "desc": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.\n\nDeprecation means the agency now advises moving off the two",
+      "pubDate": "Thu, 31 Dec 2026 07:47:50 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "TheHa-088983384a89",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "desc": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\n\nNo login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+      "pubDate": "Thu, 31 Dec 2026 06:48:44 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-01e859b09212",
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -305,115 +406,6 @@
       "ts": 0
     },
     {
-      "id": "TheHa-ae0e8b4d14c5",
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "desc": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-      "pubDate": "Tue, 29 Dec 2026 18:16:39 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-157642",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-157642"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-779e970870c6",
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "desc": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.\n\nIt has been described as a shortcoming arising from the use of unvalidated external",
-      "pubDate": "Tue, 29 Dec 2026 18:01:15 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-9f1c717ac05a",
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "desc": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
-      "pubDate": "Tue, 29 Dec 2026 17:45:11 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-e8898406ed96",
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -",
-      "pubDate": "Tue, 29 Dec 2026 17:33:05 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-7816d4d1e526",
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "desc": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
-      "pubDate": "Tue, 29 Dec 2026 13:20:25 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-81735",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-81735"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
       "id": "Krebs-059a6457f346",
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
       "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -604,6 +596,25 @@
       "ts": 0
     },
     {
+      "id": "Securi-b209856d978f",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "desc": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next.\nThe post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek.",
+      "pubDate": "Thu, 31 Dec 2026 08:33:19 +0000",
+      "source": "SecurityWeek",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Securi-a6f002171336",
       "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
       "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
@@ -775,14 +786,14 @@
       "ts": 0
     },
     {
-      "id": "Securi-5fe9ff5cc58d",
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "desc": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.\nThe post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
-      "pubDate": "Tue, 29 Dec 2026 10:25:43 +0000",
-      "source": "SecurityWeek",
-      "cat": "threats",
-      "sev": "critical",
+      "id": "GBHack-92acbb7f7220",
+      "title": "AI Pull Request and Code-Fix Tools: The Top 10 for 2027",
+      "link": "https://gbhackers.com/best-ai-pull-request-and-code-fix-tools-top-10/",
+      "desc": "Security teams have a saying: nobody ever got breached by a finding, only by a finding that stayed open. The same holds for reliability bugs and stale dependencies. Organisations are rarely short of knowledge about what is wrong with their code. They are short of hours to put it right, and the queue grows every [&#8230;]\nThe post AI Pull Request and Code-Fix Tools: The Top 10 for 2027 appeared fir",
+      "pubDate": "Thu, 31 Dec 2026 07:30:33 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -794,37 +805,11 @@
       "ts": 0
     },
     {
-      "id": "GBHack-fc1e5a446778",
-      "title": "Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication",
-      "link": "https://gbhackers.com/critical-unifi-os-vulnerability/",
-      "desc": "Ubiquiti has disclosed a critical UniFi OS vulnerability that could let an attacker with network access bypass authentication and gain unauthorized access to an affected host device. Tracked as CVE-2026-162357, the session isolation flaw carries a CVSS v3.1 score of 9.0. Ubiquiti describes the issue in Security Advisory Bulletin 075, dated December 30, 2026, and [&#8230;]\nThe post Critical UniFi O",
-      "pubDate": "Wed, 30 Dec 2026 14:29:35 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-162357",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-162357"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-282068b50224",
-      "title": "Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely",
-      "link": "https://gbhackers.com/fake-chrome-updater/",
-      "desc": "Jamf Threat Labs has uncovered RPG Stealer, a Developer ID-signed macOS infostealer and remote access tool that poses as a Google Chrome updater. It steals credentials and wallets, and it also gives operators hidden control of the victim&#8217;s browser sessions. Fake Chrome Updater Victims are told to paste a curl command into Terminal. The command [&#8230;]\nThe post Hackers Use Fake Chrome Updat",
-      "pubDate": "Wed, 30 Dec 2026 13:37:58 +0000",
+      "id": "GBHack-7c410eded27b",
+      "title": "10 AI Code Review Tools Worth Paying For in 2027",
+      "link": "https://gbhackers.com/best-ai-code-review-tools-top-10-ranked-and-compared/",
+      "desc": "Every engineering team has met the bot that comments on everything. It flags a missing docstring, questions a variable name, suggests an optional chaining operator, and somewhere in the pile is the one remark that mattered a race condition nobody noticed. By the third week the team has muted it. That failure mode, not a [&#8230;]\nThe post 10 AI Code Review Tools Worth Paying For in 2027 appeared f",
+      "pubDate": "Thu, 31 Dec 2026 07:27:34 +0000",
       "source": "GBHackers",
       "cat": "threats",
       "sev": "medium",
@@ -839,113 +824,11 @@
       "ts": 0
     },
     {
-      "id": "GBHack-e6f644ca5d1f",
-      "title": "RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud",
-      "link": "https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/",
-      "desc": "The Reserve Bank of India has directed banks to simulate more than two dozen cyberattack and financial fraud scenarios to assess how well they can protect customer data, funds and critical payment services. Reuters reported on December 30 that the central bank issued a confidential written advisory the previous week, citing three people familiar with [&#8230;]\nThe post RBI Directs Indian Banks to ",
-      "pubDate": "Wed, 30 Dec 2026 11:54:09 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-5a0a306ec743",
-      "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services",
-      "link": "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/",
-      "desc": "Researchers disclosed BunkerBuster on December 28, 2026, a Linux kernel vulnerability that can let remote attackers reach services blocked by a host firewall. Tracked as CVE-2026-157642, the flaw affects IPv6 traffic on vulnerable systems. With support from OpenAI, the researchers reproduced the bypass on Ubuntu and Arch Linux. They showed that a restricted service was [&#8230;]\nThe post BunkerBus",
-      "pubDate": "Wed, 30 Dec 2026 11:42:41 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-157642",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-157642"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-6dac429d5a3b",
-      "title": "Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection",
-      "link": "https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/",
-      "desc": "Microsoft has warned that websites blocked by Defender for Endpoint Web Protection can still open on iPhones running iOS 27 when Apple’s Connectivity Assist is enabled. The issue can leave phishing pages, malicious websites, and destinations blocked by company policy accessible even when Defender reports a block. The Microsoft 365 Message Center advisory, published December [&#8230;]\nThe post Micr",
-      "pubDate": "Wed, 30 Dec 2026 11:34:56 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-3b697157288e",
-      "title": "Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs",
-      "link": "https://gbhackers.com/malicious-browser-extensions-3/",
-      "desc": "FortiGuard Labs has documented a multistage campaign that installs a malicious browser extension and a remote-access module. Together they steal banking credentials, cookies and one-time passwords (OTPs), mainly from Brazilian targets. The attackers pose as Microsoft components throughout the chain. Fortinet Uncovers Malicious Chrome and Edge Extensions The attack starts with heavily obfuscated JS",
-      "pubDate": "Wed, 30 Dec 2026 10:54:23 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-02f4f7bfa100",
-      "title": "Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore",
-      "link": "https://gbhackers.com/jio-payments-bank-suffers-cyberattack/",
-      "desc": "Jio Financial Services confirmed a cyberattack affecting a third-party system used by its wholly owned subsidiary, Jio Payments Bank. Media reports citing a police complaint said unidentified attackers moved approximately ₹3.63 crore through more than 100 unauthorized transfers in 17 minutes on December 19, 2026. The parent company confirmed the vendor incident in a December [&#8230;]\nThe post Jio",
-      "pubDate": "Wed, 30 Dec 2026 09:15:41 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-e19d3e9d786a",
-      "title": "Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely",
-      "link": "https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/",
-      "desc": "Attackers chained up to four zero-day vulnerabilities to execute code remotely on internet-facing PaperCut Application Servers before fixes became available. PaperCut released NG and MF versions 26.0.8 and 25.0.15 on December 29, 2026, following a small number of targeted attacks. In its security bulletin, the company said it had not confirmed a subsequent wave and [&#8230;]\nThe post Hackers Explo",
-      "pubDate": "Wed, 30 Dec 2026 07:01:21 +0000",
+      "id": "GBHack-9c0dc822dd5b",
+      "title": "Best AI Coding Agents in 2027: Top 10 Ranked and Compared",
+      "link": "https://gbhackers.com/ai-coding-agents-2/",
+      "desc": "Ask ten engineers which AI coding agent is best and you will get ten confident, incompatible answers because each of them is solving a different problem. One wants an agent that can untangle a legacy monolith. Another wants speed inside the editor. A third wants something open source that will run against a local model [&#8230;]\nThe post Best AI Coding Agents in 2027: Top 10 Ranked and Compared ap",
+      "pubDate": "Thu, 31 Dec 2026 07:24:19 +0000",
       "source": "GBHackers",
       "cat": "threats",
       "sev": "critical",
@@ -960,11 +843,125 @@
       "ts": 0
     },
     {
-      "id": "GBHack-7513729f067f",
-      "title": "Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution",
-      "link": "https://gbhackers.com/critical-laravel-livewire-vulnerability/",
-      "desc": "Livewire maintainers have patched a critical vulnerability that could let unauthenticated attackers execute arbitrary PHP code on affected Laravel servers. The GitHub security advisory, published December 29, 2026, tracks the flaw as GHSA-cj62-77f8-5j8p. It affects versions 4.3.2 through 4.4.13 of the livewire/livewire Composer package. Version 4.4.14 contains the fix. The advisory lists no known ",
-      "pubDate": "Wed, 30 Dec 2026 06:39:13 +0000",
+      "id": "GBHack-453e2d03ad91",
+      "title": "New Tarantula Stealer Malware Steals Passwords, Browser Cookies and Telegram Sessions",
+      "link": "https://gbhackers.com/tarantula-stealer-malware/",
+      "desc": "Information stealers now run like SaaS products, and Tarantula Stealer shows it clearly. The vendor&#8217;s 24-hour free trial, built a sample through the operator panel as a customer would, and reverse-engineered it. The vendor advertises on a public Telegram channel. The pitch is an on-demand stealer that is fully undetectable (FUD) against Windows Defender on [&#8230;]\nThe post New Tarantula St",
+      "pubDate": "Thu, 31 Dec 2026 05:31:05 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-d5c43aa87161",
+      "title": "Amatera Malware Steals Data in 57 Seconds and Deploys Four Additional Payloads",
+      "link": "https://gbhackers.com/amatera-malware-attack/",
+      "desc": "Amatera, the rebranded ACR Stealer, uploaded about 2.45 MB of harvested data in 57 seconds. It then installed four more implants within three minutes. Researchers watched the whole chain unfold on a domain-joined Windows 10 workstation in a Deception pro environment. The stealer began executing at 10:28:12 UTC and resolved its C2, ipv4.cgroupset[.]cfd, through DNS-over-HTTPS [&#8230;]\nThe post Ama",
+      "pubDate": "Thu, 31 Dec 2026 05:06:19 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-439f90f1d88f",
+      "title": "Voided Cybercrime Forum Breach Exposes 14,435 Accounts and 10,402 Private Messages",
+      "link": "https://gbhackers.com/voided-forum-data-breach/",
+      "desc": "On December 28, 2026, an actor using the handle dlresv published a database dump of Voided, an English-language cracking forum built around combolists. The release covers 14,435 accounts and the forum&#8217;s private message store. It came five days after the same actor claimed a dump of DarkForums. That forum&#8217;s administrator later acknowledged a breach through [&#8230;]\nThe post Voided Cybe",
+      "pubDate": "Thu, 31 Dec 2026 05:02:48 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-09ad605c72f6",
+      "title": "NSA Warns of Cryptographic Weaknesses in ECC, DSA, and Diffie-Hellman Algorithms",
+      "link": "https://gbhackers.com/nsa-warns-of-cryptographic-weaknesses-in-ecc/",
+      "desc": "The National Security Agency and four other U.S. agencies urged organizations on December 30 to accelerate their transition to post-quantum cryptography. The joint statement calls for immediate action on the Digital Signature Algorithm, deprecated Diffie-Hellman groups, and pairing-based elliptic curve cryptography. It also recommends moving quickly away from widely used elliptic curve configurati",
+      "pubDate": "Thu, 31 Dec 2026 04:59:29 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-88ac4169efd7",
+      "title": "Zoho Confirms Customer Data Breach Following Social Engineering Attack",
+      "link": "https://gbhackers.com/zoho-confirms-customer-data-breach/",
+      "desc": "Zoho confirmed that attackers copied customer records after a social engineering attack compromised two employee work accounts. The company said one of the accounts was used to access its customer records system and copy information. The company said customer login credentials and business data stored in Zoho applications were not compromised. Zoho said it blocked [&#8230;]\nThe post Zoho Confirms ",
+      "pubDate": "Thu, 31 Dec 2026 04:49:00 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-651e0253faf2",
+      "title": "iPhone Malware Steals Passwords and Crypto Wallets, Hides Servers in Nike and Facebook Logos",
+      "link": "https://gbhackers.com/iphone-malware/",
+      "desc": "An iPhone data stealer is hiding its command-and-control (C2) server lists inside the pixels of stolen Nike, Facebook and Telegram logos. iVerify says the technique means blocking today&#8217;s servers is no longer enough. iPhone Malware Steals Passwords and Crypto Wallets iVerify tracks the stealer as P7. It steals saved passwords, cryptocurrency wallet data and WeChat [&#8230;]\nThe post iPhone M",
+      "pubDate": "Wed, 30 Dec 2026 18:39:00 +0000",
+      "source": "GBHackers",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-d94c93be3444",
+      "title": "Hackers Can Use ARTEX AI Agents to Resume Attacks Without Repeating Earlier Work",
+      "link": "https://gbhackers.com/artex-ai-agents-2/",
+      "desc": "ARTEX AI is an open-source, AI-driven penetration-testing framework. Its design lets autonomous agents keep a persistent memory of an engagement, so operations can resume without redoing earlier work. A technical analysis of the codebase examines how that memory works. It also covers the &#8220;lessons&#8221; mechanism that carries knowledge between engagements. ARTEX AI Agents Help Hackers [&#823",
+      "pubDate": "Wed, 30 Dec 2026 17:35:00 +0000",
       "source": "GBHackers",
       "cat": "threats",
       "sev": "critical",
@@ -979,24 +976,188 @@
       "ts": 0
     },
     {
-      "id": "GBHack-aa1d61eb0ad3",
-      "title": "Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution",
-      "link": "https://gbhackers.com/critical-tp-link-omada-controller-flaw/",
-      "desc": "TP-Link disclosed six vulnerabilities in its Omada Controller on December 29, 2026, including a critical flaw that allows an unauthenticated attacker to execute arbitrary code on an affected controller. Tracked as CVE-2026-126502, the vulnerability received a CVSS v4.0 score of 9.3. The TP-Link security advisory lists fixes for Windows and Linux software deployments and for [&#8230;]\nThe post Crit",
-      "pubDate": "Wed, 30 Dec 2026 06:23:08 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-8dc9d14a3869",
+      "title": "New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates",
+      "link": "https://hackread.com/new-rpg-stealer-mac-malware-google-chrome-updates/",
+      "desc": "New RPG Stealer macOS malware uses fake Chrome updates to steal passwords, cryptocurrency wallet data and developer credentials, and hijack sessions.",
+      "pubDate": "Thu, 31 Dec 2026 01:50:37 +0000",
+      "source": "HackRead",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-f92e2f3d2a56",
+      "title": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
+      "link": "https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/",
+      "desc": "Google confirms that an attacker exploited an employee credential vulnerability to steal code from Gemini 4 Hydrogen and Carbon. User data was unaffected.",
+      "pubDate": "Thu, 31 Dec 2026 01:01:38 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-02310a5ca3ce",
+      "title": "The Best Cloud Container Runtime Protection Tools (How Each Responds to Threats)",
+      "link": "https://hackread.com/best-cloud-container-runtime-protection-threats/",
+      "desc": "Compare six cloud container runtime protection tools for Kubernetes security, automated threat detection, process termination and incident response.",
+      "pubDate": "Tue, 29 Dec 2026 17:22:11 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-834262b2c6ea",
+      "title": "AI threat detection: how it works and where it falls short for SOC teams",
+      "link": "https://hackread.com/ai-threat-detection-how-it-works-soc-teams/",
+      "desc": "Explore AI threat detection methods, limitations, and deployment strategies to improve attack visibility, reduce alert fatigue, and strengthen SOC operations.",
+      "pubDate": "Mon, 28 Dec 2026 16:24:06 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-e319351e8908",
+      "title": "eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys",
+      "link": "https://hackread.com/ecurrency-ecr-wallet-verify-official-apps-protect-keys/",
+      "desc": "How to protect your eCurrency (ECR) wallet from phishing and fake apps eCurrency is a Layer-1 blockchain built&#8230;",
+      "pubDate": "Mon, 28 Dec 2026 15:26:28 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-c5a63060519a",
+      "title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
+      "link": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/",
+      "desc": "Sompo Japan’s second vendor breach puts up to 27.57 million records at risk, including personal details, insurance policy numbers and health information.",
+      "pubDate": "Mon, 28 Dec 2026 15:16:14 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-ecd6b789ee0d",
+      "title": "Passkeys Explained: A Faster, Safer Way to Log Into Your Crypto Account",
+      "link": "https://hackread.com/passkeys-explained-safer-way-log-crypto-account/",
+      "desc": "Passkeys replace passwords and one-time codes with a login tied to your own device. Here is how they work and how to set them up safely.",
+      "pubDate": "Mon, 28 Dec 2026 14:32:52 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-1baa479408e3",
+      "title": "Vodafone Data Breach Affects Up to 25,000 UK Customers",
+      "link": "https://hackread.com/vodafone-data-breach-25000-uk-customers/",
+      "desc": "Vodafone confirms a data breach affecting up to 25,000 UK customers, exposing bank account details, contact information and recent device purchases.",
+      "pubDate": "Mon, 28 Dec 2026 10:14:39 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-e0efdc23f4c7",
+      "title": "Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework",
+      "link": "https://hackread.com/hackers-exploit-microsoft-iis-vulnerability-nukerat/",
+      "desc": "NukeRAT, an open-source command-and-control (C2) framework released on GitHub in November, has already appeared in attacks exploiting a&#8230;",
+      "pubDate": "Mon, 28 Dec 2026 09:38:54 +0000",
+      "source": "HackRead",
       "cat": "threats",
       "sev": "critical",
-      "tags": [
-        {
-          "t": "CVE-2026-126502",
-          "cls": "cve"
-        }
-      ],
+      "tags": [],
       "iocs": {
-        "cves": [
-          "CVE-2026-126502"
-        ],
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-4dffb0af6b1e",
+      "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+      "link": "https://hackread.com/cryptography-consulting-releases-guide-to-help-organizations-migrate-to-post-quantum-cryptography/",
+      "desc": "New York, United States, 27th December 2026, CyberNewswire",
+      "pubDate": "Sun, 27 Dec 2026 08:30:53 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
         "ips": [],
         "hashes": []
       },
