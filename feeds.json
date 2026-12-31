@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T21:36:27.193793+00:00",
-  "sources_ok": 14,
+  "generated_at": "2026-12-31T02:17:01.303012+00:00",
+  "sources_ok": 13,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,8 +20,9 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": true,
-      "articles": 10
+      "ok": false,
+      "articles": 0,
+      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
     },
     "Exploit-DB": {
       "ok": true,
@@ -90,8 +91,27 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 175,
+  "total": 165,
   "articles": [
+    {
+      "id": "TheHa-01e859b09212",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "desc": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+      "pubDate": "Thu, 31 Dec 2026 06:44:13 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-94d8efba4669",
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -386,25 +406,6 @@
         "cves": [
           "CVE-2026-81735"
         ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-ad46acca6ac3",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "desc": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-      "pubDate": "Tue, 29 Dec 2026 09:48:04 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
         "ips": [],
         "hashes": []
       },
@@ -793,6 +794,32 @@
       "ts": 0
     },
     {
+      "id": "GBHack-fc1e5a446778",
+      "title": "Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication",
+      "link": "https://gbhackers.com/critical-unifi-os-vulnerability/",
+      "desc": "Ubiquiti has disclosed a critical UniFi OS vulnerability that could let an attacker with network access bypass authentication and gain unauthorized access to an affected host device. Tracked as CVE-2026-162357, the session isolation flaw carries a CVSS v3.1 score of 9.0. Ubiquiti describes the issue in Security Advisory Bulletin 075, dated December 30, 2026, and [&#8230;]\nThe post Critical UniFi O",
+      "pubDate": "Wed, 30 Dec 2026 14:29:35 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-162357",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-162357"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-282068b50224",
       "title": "Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely",
       "link": "https://gbhackers.com/fake-chrome-updater/",
@@ -970,222 +997,6 @@
         "cves": [
           "CVE-2026-126502"
         ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-20eb6997db82",
-      "title": "ConfusedTCP: 14-Year-Old Linux Kernel Flaw Lets Attackers Remotely Crash Servers",
-      "link": "https://gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw/",
-      "desc": "A Linux kernel vulnerability dubbed ConfusedTCP allows remote attackers to crash unpatched servers that run both IPv4 and IPv6 and expose a TCP port. Publicly disclosed on December 29, 2026, the flaw is tracked as CVE-2026-157840 and carries a reported CVSS 3.1 score of 8.1. It affects the kernel networking stack rather than the application [&#8230;]\nThe post ConfusedTCP: 14-Year-Old Linux Kernel ",
-      "pubDate": "Wed, 30 Dec 2026 05:48:59 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [
-        {
-          "t": "CVE-2026-157840",
-          "cls": "cve"
-        }
-      ],
-      "iocs": {
-        "cves": [
-          "CVE-2026-157840"
-        ],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-1832235b17f1",
-      "title": "The Best Cloud Container Runtime Protection Tools (and How Each Responds to Threats)",
-      "link": "https://hackread.com/best-cloud-container-runtime-protection-threats/",
-      "desc": "On November 5, 2026, OpenSSH released a fix for the authentication bypass vulnerability known as SSHole, which affects&#8230;",
-      "pubDate": "Tue, 29 Dec 2026 17:22:11 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-834262b2c6ea",
-      "title": "AI threat detection: how it works and where it falls short for SOC teams",
-      "link": "https://hackread.com/ai-threat-detection-how-it-works-soc-teams/",
-      "desc": "Explore AI threat detection methods, limitations, and deployment strategies to improve attack visibility, reduce alert fatigue, and strengthen SOC operations.",
-      "pubDate": "Mon, 28 Dec 2026 16:24:06 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-e319351e8908",
-      "title": "eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys",
-      "link": "https://hackread.com/ecurrency-ecr-wallet-verify-official-apps-protect-keys/",
-      "desc": "How to protect your eCurrency (ECR) wallet from phishing and fake apps eCurrency is a Layer-1 blockchain built&#8230;",
-      "pubDate": "Mon, 28 Dec 2026 15:26:28 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-c5a63060519a",
-      "title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
-      "link": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/",
-      "desc": "Sompo Japan’s second vendor breach puts up to 27.57 million records at risk, including personal details, insurance policy numbers and health information.",
-      "pubDate": "Mon, 28 Dec 2026 15:16:14 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-ecd6b789ee0d",
-      "title": "Passkeys Explained: A Faster, Safer Way to Log Into Your Crypto Account",
-      "link": "https://hackread.com/passkeys-explained-safer-way-log-crypto-account/",
-      "desc": "Passkeys replace passwords and one-time codes with a login tied to your own device. Here is how they work and how to set them up safely.",
-      "pubDate": "Mon, 28 Dec 2026 14:32:52 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-1baa479408e3",
-      "title": "Vodafone Data Breach Affects Up to 25,000 UK Customers",
-      "link": "https://hackread.com/vodafone-data-breach-25000-uk-customers/",
-      "desc": "Vodafone confirms a data breach affecting up to 25,000 UK customers, exposing bank account details, contact information and recent device purchases.",
-      "pubDate": "Mon, 28 Dec 2026 10:14:39 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-e0efdc23f4c7",
-      "title": "Hackers Exploit Microsoft IIS Vulnerability to Deploy NukeRAT C2 Framework",
-      "link": "https://hackread.com/hackers-exploit-microsoft-iis-vulnerability-nukerat/",
-      "desc": "NukeRAT, an open-source command-and-control (C2) framework released on GitHub in November, has already appeared in attacks exploiting a&#8230;",
-      "pubDate": "Mon, 28 Dec 2026 09:38:54 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-4dffb0af6b1e",
-      "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
-      "link": "https://hackread.com/cryptography-consulting-releases-guide-to-help-organizations-migrate-to-post-quantum-cryptography/",
-      "desc": "New York, United States, 27th December 2026, CyberNewswire",
-      "pubDate": "Sun, 27 Dec 2026 08:30:53 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-f5dc01e9d866",
-      "title": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
-      "link": "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/",
-      "desc": "CloudSEK identifies the MOTT.ADB botnet targeting Android phones and TV boxes through exposed ADB services, with 2,720 victim IPs in 83 countries.",
-      "pubDate": "Sat, 26 Dec 2026 10:50:55 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-8e00d97727c1",
-      "title": "6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools",
-      "link": "https://hackread.com/best-shadow-ai-detection-tools/",
-      "desc": "A developer installs a coding agent on a work laptop, connects it to a local MCP server, and&#8230;",
-      "pubDate": "Thu, 24 Dec 2026 16:28:53 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
         "ips": [],
         "hashes": []
       },
