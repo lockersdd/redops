@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T17:44:44.766893+00:00",
-  "sources_ok": 13,
+  "generated_at": "2026-12-31T23:15:30.896795+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -91,7 +90,7 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 165,
+  "total": 175,
   "articles": [
     {
       "id": "TheHa-d3c329c54c1e",
@@ -973,6 +972,196 @@
       "source": "GBHackers",
       "cat": "threats",
       "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-d158fe06dd73",
+      "title": "Hackers Use Fake Microsoft Updates to Install Data-Stealing Browser Extensions",
+      "link": "https://hackread.com/hackers-fake-microsoft-updates-data-browser-extensions/",
+      "desc": "Hackers are using fake Microsoft updates to install malicious browser extensions on Windows PCs, targeting banking credentials, session cookies and OTP codes.",
+      "pubDate": "Thu, 31 Dec 2026 17:19:54 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-7610021eb3bb",
+      "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+      "link": "https://hackread.com/artex-cyberattack-disrupts-orlando-health-network/",
+      "desc": "Orlando Health begins restoring IT systems after an ARTEX AI-assisted cyberattack disrupted electronic health records and patient services.",
+      "pubDate": "Thu, 31 Dec 2026 14:22:43 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-8dc9d14a3869",
+      "title": "New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates",
+      "link": "https://hackread.com/new-rpg-stealer-mac-malware-google-chrome-updates/",
+      "desc": "New RPG Stealer macOS malware uses fake Chrome updates to steal passwords, cryptocurrency wallet data and developer credentials, and hijack sessions.",
+      "pubDate": "Thu, 31 Dec 2026 01:50:37 +0000",
+      "source": "HackRead",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-f92e2f3d2a56",
+      "title": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
+      "link": "https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/",
+      "desc": "Google confirms that an attacker exploited an employee credential vulnerability to steal code from Gemini 4 Hydrogen and Carbon. User data was unaffected.",
+      "pubDate": "Thu, 31 Dec 2026 01:01:38 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-02310a5ca3ce",
+      "title": "The Best Cloud Container Runtime Protection Tools (How Each Responds to Threats)",
+      "link": "https://hackread.com/best-cloud-container-runtime-protection-threats/",
+      "desc": "Compare six cloud container runtime protection tools for Kubernetes security, automated threat detection, process termination and incident response.",
+      "pubDate": "Tue, 29 Dec 2026 17:22:11 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-834262b2c6ea",
+      "title": "AI threat detection: how it works and where it falls short for SOC teams",
+      "link": "https://hackread.com/ai-threat-detection-how-it-works-soc-teams/",
+      "desc": "Explore AI threat detection methods, limitations, and deployment strategies to improve attack visibility, reduce alert fatigue, and strengthen SOC operations.",
+      "pubDate": "Mon, 28 Dec 2026 16:24:06 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-e319351e8908",
+      "title": "eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys",
+      "link": "https://hackread.com/ecurrency-ecr-wallet-verify-official-apps-protect-keys/",
+      "desc": "How to protect your eCurrency (ECR) wallet from phishing and fake apps eCurrency is a Layer-1 blockchain built&#8230;",
+      "pubDate": "Mon, 28 Dec 2026 15:26:28 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-c5a63060519a",
+      "title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
+      "link": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/",
+      "desc": "Sompo Japan’s second vendor breach puts up to 27.57 million records at risk, including personal details, insurance policy numbers and health information.",
+      "pubDate": "Mon, 28 Dec 2026 15:16:14 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-ecd6b789ee0d",
+      "title": "Passkeys Explained: A Faster, Safer Way to Log Into Your Crypto Account",
+      "link": "https://hackread.com/passkeys-explained-safer-way-log-crypto-account/",
+      "desc": "Passkeys replace passwords and one-time codes with a login tied to your own device. Here is how they work and how to set them up safely.",
+      "pubDate": "Mon, 28 Dec 2026 14:32:52 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-1baa479408e3",
+      "title": "Vodafone Data Breach Affects Up to 25,000 UK Customers",
+      "link": "https://hackread.com/vodafone-data-breach-25000-uk-customers/",
+      "desc": "Vodafone confirms a data breach affecting up to 25,000 UK customers, exposing bank account details, contact information and recent device purchases.",
+      "pubDate": "Mon, 28 Dec 2026 10:14:39 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
+      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
