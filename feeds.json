@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:21:46.695458+00:00",
+  "generated_at": "2027-01-01T20:16:57.779505+00:00",
   "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
@@ -779,6 +779,51 @@
       "ts": 0
     },
     {
+      "id": "GBHack-8684042fbe5b",
+      "title": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications",
+      "link": "https://gbhackers.com/stolen-foxit-credentials/",
+      "desc": "Foxit has disclosed a data security incident in which attackers accessed customer integration settings and credentials in the Foxit Admin Console. The attackers then signed in to customers&#8217; Microsoft Entra ID applications, according to the company&#8217;s status page. Stolen Foxit Credentials Used to Breach Microsoft Entra ID Apps Foxit found unauthorized access to certain customer [&#8230;]",
+      "pubDate": "Fri, 01 Jan 2027 17:42:29 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "GBHack-189c62acca55",
+      "title": "d0wnp0ur Exploit Kit Targets iOS 27 Safari Vulnerabilities to Hijack iPhone Login Sessions",
+      "link": "https://gbhackers.com/d0wnp0ur-exploit-kit/",
+      "desc": "Attackers are building an iOS 27 exploit kit on live websites, and they are aiming it at Safari session cookies. Report URI and iVerify call the kit d0wnp0ur. It targets iPhones that have not installed the patch for CVE-2026-132519, which Apple fixed two weeks earlier in iOS 27.3. d0wnp0ur Exploit Kit Report URI first saw [&#8230;]\nThe post d0wnp0ur Exploit Kit Targets iOS 27 Safari Vulnerabilitie",
+      "pubDate": "Fri, 01 Jan 2027 14:15:48 +0000",
+      "source": "GBHackers",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-132519",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-132519"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-0bb3006aea33",
       "title": "Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials",
       "link": "https://gbhackers.com/zapier-data-breach/",
@@ -931,14 +976,14 @@
       "ts": 0
     },
     {
-      "id": "GBHack-e2954c2ea6a4",
-      "title": "Hackers Use Google Ads to Deliver iPhone Exploit Kits Through Fake Streaming Sites",
-      "link": "https://gbhackers.com/google-ads-abuse/",
-      "desc": "A financially motivated operator is using Google display ads to push iPhone exploit kits through fake streaming sites. The kits install a data stealer that iVerify tracks as P7. On December 29, 2026, iVerify said thousands of infected iPhones in more than 90 countries and territories were sending stolen data to the operator&#8217;s servers. The [&#8230;]\nThe post Hackers Use Google Ads to Deliver ",
-      "pubDate": "Thu, 31 Dec 2026 11:18:43 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-cb2579f45482",
+      "title": "NSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority Replacement",
+      "link": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement/",
+      "desc": "US agencies urge organisations to replace DSA, outdated Diffie-Hellman and vulnerable elliptic curve algorithms ahead of post-quantum migration..",
+      "pubDate": "Fri, 01 Jan 2027 17:21:00 +0000",
+      "source": "HackRead",
       "cat": "threats",
-      "sev": "high",
+      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -950,14 +995,14 @@
       "ts": 0
     },
     {
-      "id": "GBHack-6f73128a23c0",
-      "title": "Flashpoint Warns State-Backed Cyber Threats Could Disrupt Critical Infrastructure in 2027",
-      "link": "https://gbhackers.com/state-backed-cyber-threats/",
-      "desc": "Flashpoint&#8217;s 2026 year-end analysis finds that geopolitical conflict drove hacktivist and state-linked cyber activity throughout the year. The firm expects the same dynamics, with a greater risk to critical infrastructure, to continue in 2027. The findings are part of its 2026 in Review intelligence series, published December 23, 2026. Flashpoint saw no significant self-identified pro-China ",
-      "pubDate": "Thu, 31 Dec 2026 10:42:20 +0000",
-      "source": "GBHackers",
+      "id": "HackRe-2fbc21b721f8",
+      "title": "German Police Hunt Russian Hacker Olga Evstratova Linked to NoName057(16)",
+      "link": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716/",
+      "desc": "German police seek Russian national Olga Evstratova over her alleged role in developing DDoSia attack software for pro-Russian hackers NoName057(16).",
+      "pubDate": "Fri, 01 Jan 2027 14:34:13 +0000",
+      "source": "HackRead",
       "cat": "threats",
-      "sev": "medium",
+      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -1107,44 +1152,6 @@
       "link": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/",
       "desc": "Sompo Japan’s second vendor breach puts up to 27.57 million records at risk, including personal details, insurance policy numbers and health information.",
       "pubDate": "Mon, 28 Dec 2026 15:16:14 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-ecd6b789ee0d",
-      "title": "Passkeys Explained: A Faster, Safer Way to Log Into Your Crypto Account",
-      "link": "https://hackread.com/passkeys-explained-safer-way-log-crypto-account/",
-      "desc": "Passkeys replace passwords and one-time codes with a login tied to your own device. Here is how they work and how to set them up safely.",
-      "pubDate": "Mon, 28 Dec 2026 14:32:52 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-1baa479408e3",
-      "title": "Vodafone Data Breach Affects Up to 25,000 UK Customers",
-      "link": "https://hackread.com/vodafone-data-breach-25000-uk-customers/",
-      "desc": "Vodafone confirms a data breach affecting up to 25,000 UK customers, exposing bank account details, contact information and recent device purchases.",
-      "pubDate": "Mon, 28 Dec 2026 10:14:39 +0000",
       "source": "HackRead",
       "cat": "breaches",
       "sev": "high",
@@ -2517,6 +2524,25 @@
       "ts": 0
     },
     {
+      "id": "Malwar-fc885e764db1",
+      "title": "The 30-minute New Year security reset",
+      "link": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
+      "desc": "Seven steps you can start in half an hour to help you stay safer online in the new year.",
+      "pubDate": "Fri, 01 Jan 2027 12:10:00 GMT",
+      "source": "Malwarebytes",
+      "cat": "malware",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Malwar-790b90dd83ad",
       "title": "Encryption in 2027: How safe is your data?",
       "link": "https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data",
@@ -2783,14 +2809,14 @@
       "ts": 0
     },
     {
-      "id": "Malwar-5faf9683e806",
-      "title": "A not-so-secret key exposed every Govee smart device on the planet",
-      "link": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
-      "desc": "From smart lights to kettles and water timers, 37.6 million Govee devices were vulnerable to remote takeover.",
-      "pubDate": "Fri, 18 Dec 2026 17:10:47 GMT",
-      "source": "Malwarebytes",
-      "cat": "malware",
-      "sev": "medium",
+      "id": "SANSI-3ee9c3902456",
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "link": "https://isc.sans.edu/diary/rss/33666",
+      "desc": "Introduction&#xd;",
+      "pubDate": "Fri, 01 Jan 2027 13:20:57 GMT",
+      "source": "SANS ISC",
+      "cat": "vulns",
+      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -2962,25 +2988,6 @@
       "source": "SANS ISC",
       "cat": "vulns",
       "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "SANSI-8279fd0b1491",
-      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-      "link": "https://isc.sans.edu/diary/rss/33646",
-      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "pubDate": "Tue, 22 Dec 2026 02:00:02 GMT",
-      "source": "SANS ISC",
-      "cat": "vulns",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
