@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T20:16:57.779505+00:00",
-  "sources_ok": 14,
+  "generated_at": "2027-01-02T01:28:09.185948+00:00",
+  "sources_ok": 13,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,8 +20,9 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": true,
-      "articles": 10
+      "ok": false,
+      "articles": 0,
+      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
     },
     "Exploit-DB": {
       "ok": true,
@@ -90,7 +91,7 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 175,
+  "total": 165,
   "articles": [
     {
       "id": "TheHa-3dd423dbc670",
@@ -779,6 +780,25 @@
       "ts": 0
     },
     {
+      "id": "GBHack-6b4b3c663d45",
+      "title": "Hackers Compromise ProjectDiscovery Nuclei Templates to Deploy Signed Credential Stealer Targeting Cloud Secrets",
+      "link": "https://gbhackers.com/projectdiscovery-nuclei-attack/",
+      "desc": "A pull request from an hour-old GitHub account ran code in the CI of projectdiscovery/nuclei-templates on 1 January 2027 and leaked a personal access token. The token was then used across ProjectDiscovery repositories to push modified GitHub Actions and &#8220;attacker probe templates&#8221;. Those templates were signed and released automatically, so they carried valid signatures. ProjectDiscovery",
+      "pubDate": "Fri, 01 Jan 2027 20:15:36 +0000",
+      "source": "GBHackers",
+      "cat": "breaches",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "GBHack-8684042fbe5b",
       "title": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications",
       "link": "https://gbhackers.com/stolen-foxit-credentials/",
@@ -945,215 +965,6 @@
       "pubDate": "Thu, 31 Dec 2026 12:02:54 +0000",
       "source": "GBHackers",
       "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "GBHack-1cd78dd45e43",
-      "title": "CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut",
-      "link": "https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/",
-      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities Catalog on December 30, 2026. The update covers four PaperCut flaws, three Trellix HX Console flaws, and one Broadcom VMware vCenter flaw. Federal civilian agencies face a January 2, 2027, remediation deadline for six entries and a January [&#8230;]\nThe po",
-      "pubDate": "Thu, 31 Dec 2026 11:52:14 +0000",
-      "source": "GBHackers",
-      "cat": "threats",
-      "sev": "critical",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-cb2579f45482",
-      "title": "NSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority Replacement",
-      "link": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement/",
-      "desc": "US agencies urge organisations to replace DSA, outdated Diffie-Hellman and vulnerable elliptic curve algorithms ahead of post-quantum migration..",
-      "pubDate": "Fri, 01 Jan 2027 17:21:00 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-2fbc21b721f8",
-      "title": "German Police Hunt Russian Hacker Olga Evstratova Linked to NoName057(16)",
-      "link": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716/",
-      "desc": "German police seek Russian national Olga Evstratova over her alleged role in developing DDoSia attack software for pro-Russian hackers NoName057(16).",
-      "pubDate": "Fri, 01 Jan 2027 14:34:13 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-d158fe06dd73",
-      "title": "Hackers Use Fake Microsoft Updates to Install Data-Stealing Browser Extensions",
-      "link": "https://hackread.com/hackers-fake-microsoft-updates-data-browser-extensions/",
-      "desc": "Hackers are using fake Microsoft updates to install malicious browser extensions on Windows PCs, targeting banking credentials, session cookies and OTP codes.",
-      "pubDate": "Thu, 31 Dec 2026 17:19:54 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-7610021eb3bb",
-      "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
-      "link": "https://hackread.com/artex-cyberattack-disrupts-orlando-health-network/",
-      "desc": "Orlando Health begins restoring IT systems after an ARTEX AI-assisted cyberattack disrupted electronic health records and patient services.",
-      "pubDate": "Thu, 31 Dec 2026 14:22:43 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-8dc9d14a3869",
-      "title": "New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates",
-      "link": "https://hackread.com/new-rpg-stealer-mac-malware-google-chrome-updates/",
-      "desc": "New RPG Stealer macOS malware uses fake Chrome updates to steal passwords, cryptocurrency wallet data and developer credentials, and hijack sessions.",
-      "pubDate": "Thu, 31 Dec 2026 01:50:37 +0000",
-      "source": "HackRead",
-      "cat": "malware",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-f92e2f3d2a56",
-      "title": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
-      "link": "https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/",
-      "desc": "Google confirms that an attacker exploited an employee credential vulnerability to steal code from Gemini 4 Hydrogen and Carbon. User data was unaffected.",
-      "pubDate": "Thu, 31 Dec 2026 01:01:38 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-02310a5ca3ce",
-      "title": "The Best Cloud Container Runtime Protection Tools (How Each Responds to Threats)",
-      "link": "https://hackread.com/best-cloud-container-runtime-protection-threats/",
-      "desc": "Compare six cloud container runtime protection tools for Kubernetes security, automated threat detection, process termination and incident response.",
-      "pubDate": "Tue, 29 Dec 2026 17:22:11 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-834262b2c6ea",
-      "title": "AI threat detection: how it works and where it falls short for SOC teams",
-      "link": "https://hackread.com/ai-threat-detection-how-it-works-soc-teams/",
-      "desc": "Explore AI threat detection methods, limitations, and deployment strategies to improve attack visibility, reduce alert fatigue, and strengthen SOC operations.",
-      "pubDate": "Mon, 28 Dec 2026 16:24:06 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-e319351e8908",
-      "title": "eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys",
-      "link": "https://hackread.com/ecurrency-ecr-wallet-verify-official-apps-protect-keys/",
-      "desc": "How to protect your eCurrency (ECR) wallet from phishing and fake apps eCurrency is a Layer-1 blockchain built&#8230;",
-      "pubDate": "Mon, 28 Dec 2026 15:26:28 +0000",
-      "source": "HackRead",
-      "cat": "threats",
-      "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "HackRe-c5a63060519a",
-      "title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
-      "link": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/",
-      "desc": "Sompo Japan’s second vendor breach puts up to 27.57 million records at risk, including personal details, insurance policy numbers and health information.",
-      "pubDate": "Mon, 28 Dec 2026 15:16:14 +0000",
-      "source": "HackRead",
-      "cat": "breaches",
       "sev": "high",
       "tags": [],
       "iocs": {
@@ -2999,6 +2810,25 @@
       "ts": 0
     },
     {
+      "id": "Schnei-4725669a8b3d",
+      "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+      "link": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+      "desc": "Interesting article.\nAs usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.\nBlog moderation policy.",
+      "pubDate": "2027-01-01T22:01:41Z",
+      "source": "Schneier",
+      "cat": "tools",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
       "id": "Schnei-0fe76fe4572c",
       "title": "Dutch Court Bans Meta Smart Glasses",
       "link": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
@@ -3159,25 +2989,6 @@
       "source": "Schneier",
       "cat": "tools",
       "sev": "medium",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "Schnei-5f62f036b7c9",
-      "title": "New Cryptanalytic Results Against ECC",
-      "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "desc": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result, published by Kaiya Zhang, another human cryptographer, just a day earlier.\nThomas Ptacek&#8217;s comments:\nIf this holds this is a huge result. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this a",
-      "pubDate": "2026-12-17T12:06:30Z",
-      "source": "Schneier",
-      "cat": "tools",
-      "sev": "high",
       "tags": [],
       "iocs": {
         "cves": [],
