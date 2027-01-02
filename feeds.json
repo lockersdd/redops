@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T01:28:09.185948+00:00",
-  "sources_ok": 13,
+  "generated_at": "2027-01-02T08:20:47.924336+00:00",
+  "sources_ok": 14,
   "sources_total": 20,
   "source_status": {
     "The Hacker News": {
@@ -20,9 +20,8 @@
       "articles": 10
     },
     "HackRead": {
-      "ok": false,
-      "articles": 0,
-      "error": "Invalid feed: <unknown>:94:2: mismatched tag"
+      "ok": true,
+      "articles": 10
     },
     "Exploit-DB": {
       "ok": true,
@@ -91,8 +90,34 @@
       "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
     }
   },
-  "total": 165,
+  "total": 175,
   "articles": [
+    {
+      "id": "TheHa-5d2a65856c06",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "desc": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.\n\nThe exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based.\n\nSpecifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "pubDate": "Sat, 02 Jan 2027 07:22:58 +0530",
+      "source": "The Hacker News",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [
+        {
+          "t": "CVE-2026-132519",
+          "cls": "cve"
+        }
+      ],
+      "iocs": {
+        "cves": [
+          "CVE-2026-132519"
+        ],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
     {
       "id": "TheHa-3dd423dbc670",
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -363,25 +388,6 @@
       "source": "The Hacker News",
       "cat": "threats",
       "sev": "high",
-      "tags": [],
-      "iocs": {
-        "cves": [],
-        "ips": [],
-        "hashes": []
-      },
-      "mitreTags": [],
-      "cvss": null,
-      "ts": 0
-    },
-    {
-      "id": "TheHa-01e859b09212",
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "desc": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "pubDate": "Thu, 31 Dec 2026 06:44:13 +0530",
-      "source": "The Hacker News",
-      "cat": "threats",
-      "sev": "medium",
       "tags": [],
       "iocs": {
         "cves": [],
@@ -965,6 +971,196 @@
       "pubDate": "Thu, 31 Dec 2026 12:02:54 +0000",
       "source": "GBHackers",
       "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-cb2579f45482",
+      "title": "NSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority Replacement",
+      "link": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement/",
+      "desc": "US agencies urge organisations to replace DSA, outdated Diffie-Hellman and vulnerable elliptic curve algorithms ahead of post-quantum migration..",
+      "pubDate": "Fri, 01 Jan 2027 17:21:00 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-2fbc21b721f8",
+      "title": "German Police Hunt Russian Hacker Olga Evstratova Linked to NoName057(16)",
+      "link": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716/",
+      "desc": "German police seek Russian national Olga Evstratova over her alleged role in developing DDoSia attack software for pro-Russian hackers NoName057(16).",
+      "pubDate": "Fri, 01 Jan 2027 14:34:13 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-d158fe06dd73",
+      "title": "Hackers Use Fake Microsoft Updates to Install Data-Stealing Browser Extensions",
+      "link": "https://hackread.com/hackers-fake-microsoft-updates-data-browser-extensions/",
+      "desc": "Hackers are using fake Microsoft updates to install malicious browser extensions on Windows PCs, targeting banking credentials, session cookies and OTP codes.",
+      "pubDate": "Thu, 31 Dec 2026 17:19:54 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-7610021eb3bb",
+      "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+      "link": "https://hackread.com/artex-cyberattack-disrupts-orlando-health-network/",
+      "desc": "Orlando Health begins restoring IT systems after an ARTEX AI-assisted cyberattack disrupted electronic health records and patient services.",
+      "pubDate": "Thu, 31 Dec 2026 14:22:43 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-8dc9d14a3869",
+      "title": "New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates",
+      "link": "https://hackread.com/new-rpg-stealer-mac-malware-google-chrome-updates/",
+      "desc": "New RPG Stealer macOS malware uses fake Chrome updates to steal passwords, cryptocurrency wallet data and developer credentials, and hijack sessions.",
+      "pubDate": "Thu, 31 Dec 2026 01:50:37 +0000",
+      "source": "HackRead",
+      "cat": "malware",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-f92e2f3d2a56",
+      "title": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
+      "link": "https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/",
+      "desc": "Google confirms that an attacker exploited an employee credential vulnerability to steal code from Gemini 4 Hydrogen and Carbon. User data was unaffected.",
+      "pubDate": "Thu, 31 Dec 2026 01:01:38 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-02310a5ca3ce",
+      "title": "The Best Cloud Container Runtime Protection Tools (How Each Responds to Threats)",
+      "link": "https://hackread.com/best-cloud-container-runtime-protection-threats/",
+      "desc": "Compare six cloud container runtime protection tools for Kubernetes security, automated threat detection, process termination and incident response.",
+      "pubDate": "Tue, 29 Dec 2026 17:22:11 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "medium",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-834262b2c6ea",
+      "title": "AI threat detection: how it works and where it falls short for SOC teams",
+      "link": "https://hackread.com/ai-threat-detection-how-it-works-soc-teams/",
+      "desc": "Explore AI threat detection methods, limitations, and deployment strategies to improve attack visibility, reduce alert fatigue, and strengthen SOC operations.",
+      "pubDate": "Mon, 28 Dec 2026 16:24:06 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-e319351e8908",
+      "title": "eCurrency (ECR) Wallets: How to Verify Official Apps and Protect Your Keys",
+      "link": "https://hackread.com/ecurrency-ecr-wallet-verify-official-apps-protect-keys/",
+      "desc": "How to protect your eCurrency (ECR) wallet from phishing and fake apps eCurrency is a Layer-1 blockchain built&#8230;",
+      "pubDate": "Mon, 28 Dec 2026 15:26:28 +0000",
+      "source": "HackRead",
+      "cat": "threats",
+      "sev": "high",
+      "tags": [],
+      "iocs": {
+        "cves": [],
+        "ips": [],
+        "hashes": []
+      },
+      "mitreTags": [],
+      "cvss": null,
+      "ts": 0
+    },
+    {
+      "id": "HackRe-c5a63060519a",
+      "title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
+      "link": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/",
+      "desc": "Sompo Japan’s second vendor breach puts up to 27.57 million records at risk, including personal details, insurance policy numbers and health information.",
+      "pubDate": "Mon, 28 Dec 2026 15:16:14 +0000",
+      "source": "HackRead",
+      "cat": "breaches",
       "sev": "high",
       "tags": [],
       "iocs": {
